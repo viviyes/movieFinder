@@ -1,10 +1,19 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/about">About</router-link>
-  </nav>
-  <router-view/>
+  <div class="home-1080">
+    <SidebarCom></SidebarCom>
+    <router-view />
+  </div>
 </template>
+
+<script>
+import SidebarCom from './components/SideBar/SidebarCom.vue'
+
+export default {
+  components: {
+    SidebarCom,
+  },
+}
+</script>
 
 <style lang="less">
 #app {
@@ -14,17 +23,14 @@
   text-align: center;
   color: #2c3e50;
 }
-
-nav {
-  padding: 30px;
-
-  a {
-    font-weight: bold;
-    color: #2c3e50;
-
-    &.router-link-exact-active {
-      color: #42b983;
-    }
-  }
+.home-1080 {
+  background-color: #202020;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 1920px;
+  min-width: 970px;
+  margin-left: 110px;
+  z-index: 3;
 }
 </style>

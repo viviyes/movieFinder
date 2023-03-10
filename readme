@@ -3,3 +3,8 @@ hello
 2. change branch to your branch
 3. remember to set up environment (npm install)
 4. commit your code to your branch
+
+
+注意点：
+1. 在main.js中要引入初始化css
+1. 页面宽度为1080px。

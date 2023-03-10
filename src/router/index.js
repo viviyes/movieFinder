@@ -1,20 +1,48 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
-import HomeView from '../views/HomeView.vue'
+// import HomeView from '../views/HomeView.vue'
 
 const routes = [
   {
     path: '/',
     name: 'home',
-    component: HomeView
+    // component: HomeView
+    component: () => import('../views/HomeView.vue')
   },
   {
-    path: '/about',
-    name: 'about',
-    // route level code-splitting
-    // this generates a separate chunk (about.[hash].js) for this route
-    // which is lazy-loaded when the route is visited.
-    component: () => import(/* webpackChunkName: "about" */ '../views/AboutView.vue')
-  }
+    path: '/search',
+    name: 'search',
+    component: () => import('../views/SearchView.vue')
+  },
+  {
+    path: '/recomend',
+    name: 'recomend',
+    component: () => import('../views/MoRecView.vue')
+  },
+  {
+    path: '/register',
+    name: 'register',
+    component: () => import('../views/Register.vue')
+  },
+  {
+    path: '/wishlist',
+    name: 'wishlist',
+    component: () => import('../views/WishlistView.vue')
+  },
+  {
+    path: '/comment',
+    name: 'comment',
+    component: () => import('../views/CommentView.vue')
+  },
+  {
+    path: '/banlist',
+    name: 'banlist',
+    component: () => import('../views/BanlistView.vue')
+  },
+  {
+    path: '/userinfo',
+    name: 'userinfo',
+    component: () => import('../views/UserinfoView.vue')
+  },
 ]
 
 const router = createRouter({
