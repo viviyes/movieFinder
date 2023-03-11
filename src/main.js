@@ -4,6 +4,7 @@ import router from './router'
 import ElementPlus from 'element-plus'
 import 'element-plus/dist/index.css'
 import './assets/css/reset.css'
+import './assets/css/tailwind.css'
 
 
 createApp(App).use(router).use(ElementPlus).mount('#app')

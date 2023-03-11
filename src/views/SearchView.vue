@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h1>
+    <h1 class="text-yellow-300">
         This is search page.
     </h1>
   </div>
@@ -14,7 +14,7 @@ export default {
 
 <style lang="less" scoped>
 h1 {
-  color: white;
+  // color: white;
   font-size: 50px;
 }
 </style>

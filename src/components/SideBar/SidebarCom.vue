@@ -2,13 +2,13 @@
   <div class="left-sidebar">
     <!-- click logo to homepage -->
     <router-link class="sidebar-logo" to="/">
-      <img class="logo-mars" src="../../static/Mars.png" />
+      <img class="logo-mars m-auto" src="../../static/Mars.png" />
       <img class="logo-marsee" src="../../static/Marsee1.png" />
     </router-link>
 
     <ul class="sidebar-buttons">
       <li class="search-button">
-        <router-link to="/search">
+        <router-link to="/search" active-class="active-link">
           <svg
             t="1678435498491"
             class="icon"
@@ -21,7 +21,7 @@
           >
             <path
               d="M932.140361 933.699368c-32.619932 32.832779-85.518722 32.832779-118.160143 0L666.508491 785.285177c-60.631916 39.089273-132.315538 62.448284-209.680557 62.448284-215.337393 0-389.92571-175.666882-389.92571-392.398018C66.902224 238.617609 241.490541 62.936401 456.827935 62.936401c215.362976 0 389.926734 175.681208 389.926734 392.399041 0 77.862345-23.203468 149.993153-62.08194 211.024158l147.46661 148.413168C964.785875 847.630107 964.785875 900.845099 932.140361 933.699368zM456.827935 175.049828c-153.809061 0-278.522458 125.491109-278.522458 280.285614 0 154.805762 124.713396 280.284591 278.522458 280.284591 153.834644 0 278.521434-125.478829 278.521434-280.284591C735.350392 300.540937 610.662579 175.049828 456.827935 175.049828z"
-              fill="#ffffff"
+              fill="#fff"
               p-id="18370"
             />
           </svg>
@@ -29,7 +29,7 @@
       </li>
 
       <li class="recomend-button">
-        <router-link to="/recomend">
+        <router-link to="/recomend" active-class="active-link">
           <svg
             t="1678434938812"
             class="icon"
@@ -76,7 +76,7 @@
       </li>
 
       <li class="register-button">
-        <router-link to="/register">
+        <router-link to="/register" active-class="active-link">
           <svg
             t="1678435300022"
             class="icon"
@@ -112,7 +112,7 @@
       </li>
 
       <li class="wishlist-button">
-        <router-link to="/wishlist">
+        <router-link to="/wishlist" active-class="active-link">
           <svg
             t="1678446701998"
             class="icon"
@@ -133,7 +133,7 @@
       </li>
 
       <li class="comment-button">
-        <router-link to="/comment">
+        <router-link to="/comment" active-class="active-link">
           <svg
             t="1678447131079"
             class="icon"
@@ -154,7 +154,7 @@
       </li>
 
       <li class="banlist-button">
-        <router-link to="/banlist">
+        <router-link to="/banlist" active-class="active-link">
           <svg
             t="1678447429367"
             class="icon"
@@ -250,6 +250,24 @@ export default {}
   }
   .wishlist-button {
     margin-top: -22px;
+  }
+  svg:hover path {
+    fill: #dd5341;
+  }
+  .separator svg:hover path {
+    fill: #515151;
+  }
+  .userinfo-button svg:hover path {
+    fill: #fff;
+  }
+  .userinfo-button svg {
+    transition: all .5s;
+  }
+  .userinfo-button svg:hover {
+    transform: rotate(90deg);
+  }
+  .active-link svg path {
+    fill: #dd5341;
   }
 }
 </style>

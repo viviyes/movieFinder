@@ -1,10 +1,10 @@
 <template>
   <div class="home">
     <div class="right-container">
-      <!-- <div class="casousel-mask"></div> -->
       <div class="block text-center">
         <!-- <span class="demonstration">Switch when indicator is hovered (default)</span> -->
         <el-carousel height="500px">
+          <!-- <div class="casousel-mask"></div> -->
           <el-carousel-item v-for="item in 4" :key="item">
             <h3 class="small justify-center" text="2xl">{{ item }}</h3>
           </el-carousel-item>
@@ -37,7 +37,7 @@ export default {}
     to right,
     rgb(0, 0, 0, 1),
     rgba(255, 253, 253, 0),
-    rgba(0, 0, 0, 1)
+    // rgba(0, 0, 0, 1)
   );
 }
 .demonstration {
