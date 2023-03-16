@@ -1,18 +1,22 @@
 <template>
   <div>
-    <h1>This is Movie recomendation page</h1>
+    <InTheater></InTheater>
   </div>
 </template>
 
 <script>
-export default {
+import {defineAsyncComponent} from 'vue'
 
+const InTheater = defineAsyncComponent(() =>
+  import('../components/MovieReco/InTheater.vue')
+)
+export default {
+  name: 'MoRecoView',
+  components: {
+    InTheater,
+  },
 }
 </script>
 
 <style lang="less" scoped>
-h1{
-    color: white;
-    font-size: 50px;
-}
 </style>

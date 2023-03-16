@@ -39,9 +39,44 @@ const routes = [
     component: () => import('../views/BanlistView.vue')
   },
   {
+    path: '/searchDetail',
+    name: 'searchDetail',
+    component: () => import('../views/SearchDetail.vue')
+  },
+  {
+    path: '/movdetail/:id',
+    name: 'movdetail',
+    component: () => import('../views/MovdetailView.vue')
+  },
+  {
     path: '/userinfo',
     name: 'userinfo',
-    component: () => import('../views/UserinfoView.vue')
+    component: () => import('../views/UserinfoView.vue'),
+    redirect: '/currentUserInf',
+    children:[
+      {
+        path: '/currentUserInf',
+        name: 'currentUserInf',
+        component: () => import('../views/UserInfoViews/CurrentUserInf')
+      },
+      {
+        path: '/historyRecord',
+        name: 'historyRecord',
+        component: () => import('../views/UserInfoViews/HistoryRecord')
+      },
+      {
+        path: '/modifyInfo',
+        name: 'modifyInfo',
+        component: () => import('../views/UserInfoViews/ModifyInfo')
+      },
+      {
+        path: '/myCollection',
+        name: 'myCollection',
+        component: () => import('../views/UserInfoViews/MyCollection')
+      },
+    ]
+
+
   },
 ]
 

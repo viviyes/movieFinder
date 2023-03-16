@@ -1,0 +1,2901 @@
+{
+  "items": [
+    {
+      "id": "tt14209916",
+      "title": "Cocaine Bear",
+      "fullTitle": "Cocaine Bear (2023)",
+      "year": "2023",
+      "releaseState": "24 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BODAwZDQ5ZjEtZDI1My00MTFiLTg0ZjUtOGE2YTBkOTdjODFhXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "95",
+      "runtimeStr": "95 mins",
+      "plot": "An oddball group of cops, criminals, tourists and teens converge on a Georgia forest where a huge black bear goes on a murderous rampage after unintentionally ingesting cocaine.",
+      "contentRating": "R",
+      "imDbRating": "6.4",
+      "imDbRatingCount": "15718",
+      "metacriticRating": "54",
+      "genres": "Comedy, Thriller",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Elizabeth Banks",
+      "directorList": [
+        {
+          "id": "nm0006969",
+          "name": "Elizabeth Banks"
+        }
+      ],
+      "stars": "Keri Russell, Alden Ehrenreich, O'Shea Jackson Jr., Ray Liotta",
+      "starList": [
+        {
+          "id": "nm0005392",
+          "name": "Keri Russell"
+        },
+        {
+          "id": "nm2403277",
+          "name": "Alden Ehrenreich"
+        },
+        {
+          "id": "nm6578009",
+          "name": "O'Shea Jackson Jr."
+        },
+        {
+          "id": "nm0000501",
+          "name": "Ray Liotta"
+        }
+      ]
+    },
+    {
+      "id": "tt10954600",
+      "title": "Ant-Man and the Wasp: Quantumania",
+      "fullTitle": "Ant-Man and the Wasp: Quantumania (2023)",
+      "year": "2023",
+      "releaseState": "17 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BODZhNzlmOGItMWUyYS00Y2Q5LWFlNzMtM2I2NDFkM2ZkYmE1XkEyXkFqcGdeQXVyMTU5OTA4NTIz._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "124",
+      "runtimeStr": "124 mins",
+      "plot": "Scott Lang and Hope Van Dyne, along with Hank Pym and Janet Van Dyne, explore the Quantum Realm, where they interact with strange creatures and embark on an adventure that goes beyond the limits of what they thought was possible.",
+      "contentRating": "PG-13",
+      "imDbRating": "6.5",
+      "imDbRatingCount": "80887",
+      "metacriticRating": "48",
+      "genres": "Action, Adventure, Comedy",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        }
+      ],
+      "directors": "Peyton Reed",
+      "directorList": [
+        {
+          "id": "nm0715636",
+          "name": "Peyton Reed"
+        }
+      ],
+      "stars": "Paul Rudd, Evangeline Lilly, Michael Douglas, Michelle Pfeiffer",
+      "starList": [
+        {
+          "id": "nm0748620",
+          "name": "Paul Rudd"
+        },
+        {
+          "id": "nm1431940",
+          "name": "Evangeline Lilly"
+        },
+        {
+          "id": "nm0000140",
+          "name": "Michael Douglas"
+        },
+        {
+          "id": "nm0000201",
+          "name": "Michelle Pfeiffer"
+        }
+      ]
+    },
+    {
+      "id": "tt13833688",
+      "title": "The Whale",
+      "fullTitle": "The Whale (2022)",
+      "year": "2022",
+      "releaseState": "21 Dec 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDQ4Njg4YTctNGZkYi00NWU1LWI4OTYtNmNjOWMyMjI1NWYzXkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_Ratio0.6986_AL_.jpg",
+      "runtimeMins": "117",
+      "runtimeStr": "117 mins",
+      "plot": "A reclusive, morbidly obese English teacher attempts to reconnect with his estranged teenage daughter.",
+      "contentRating": "R",
+      "imDbRating": "7.8",
+      "imDbRatingCount": "73554",
+      "metacriticRating": "60",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Darren Aronofsky",
+      "directorList": [
+        {
+          "id": "nm0004716",
+          "name": "Darren Aronofsky"
+        }
+      ],
+      "stars": "Brendan Fraser, Sadie Sink, Ty Simpkins, Hong Chau",
+      "starList": [
+        {
+          "id": "nm0000409",
+          "name": "Brendan Fraser"
+        },
+        {
+          "id": "nm5584750",
+          "name": "Sadie Sink"
+        },
+        {
+          "id": "nm1339223",
+          "name": "Ty Simpkins"
+        },
+        {
+          "id": "nm2186865",
+          "name": "Hong Chau"
+        }
+      ]
+    },
+    {
+      "id": "tt11145118",
+      "title": "Creed III",
+      "fullTitle": "Creed III (2023)",
+      "year": "2023",
+      "releaseState": "03 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTc0ZmJiNmItYTYwOC00YTAzLTgxY2MtMzZhNzg4MjczN2RlXkEyXkFqcGdeQXVyMTUwMzM0Njgz._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "116",
+      "runtimeStr": "116 mins",
+      "plot": "Adonis has been thriving in both his career and family life, but when a childhood friend and former boxing prodigy resurfaces, the face-off is more than just a fight.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.4",
+      "imDbRatingCount": "13118",
+      "metacriticRating": "74",
+      "genres": "Drama, Sport",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Sport",
+          "value": "Sport"
+        }
+      ],
+      "directors": "Michael B. Jordan",
+      "directorList": [
+        {
+          "id": "nm0430107",
+          "name": "Michael B. Jordan"
+        }
+      ],
+      "stars": "Michael B. Jordan, Tessa Thompson, Jonathan Majors, Wood Harris",
+      "starList": [
+        {
+          "id": "nm0430107",
+          "name": "Michael B. Jordan"
+        },
+        {
+          "id": "nm1935086",
+          "name": "Tessa Thompson"
+        },
+        {
+          "id": "nm3718007",
+          "name": "Jonathan Majors"
+        },
+        {
+          "id": "nm0365445",
+          "name": "Wood Harris"
+        }
+      ]
+    },
+    {
+      "id": "tt6710474",
+      "title": "Everything Everywhere All at Once",
+      "fullTitle": "Everything Everywhere All at Once (2022)",
+      "year": "2022",
+      "releaseState": "08 Apr 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTdiOTIyZTQtNmQ1OS00NjZlLWIyMTgtYzk5Y2M3ZDVmMDk1XkEyXkFqcGdeQXVyMTAzMDg4NzU0._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "139",
+      "runtimeStr": "139 mins",
+      "plot": "A middle-aged Chinese immigrant is swept up into an insane adventure in which she alone can save existence by exploring other universes and connecting with the lives she could have led.",
+      "contentRating": "R",
+      "imDbRating": "8",
+      "imDbRatingCount": "349875",
+      "metacriticRating": "81",
+      "genres": "Action, Adventure, Comedy",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        }
+      ],
+      "directors": "Daniel Kwan, Daniel Scheinert",
+      "directorList": [
+        {
+          "id": "nm3453283",
+          "name": "Daniel Kwan"
+        },
+        {
+          "id": "nm3215397",
+          "name": "Daniel Scheinert"
+        }
+      ],
+      "stars": "Michelle Yeoh, Stephanie Hsu, Jamie Lee Curtis, Ke Huy Quan",
+      "starList": [
+        {
+          "id": "nm0000706",
+          "name": "Michelle Yeoh"
+        },
+        {
+          "id": "nm3513533",
+          "name": "Stephanie Hsu"
+        },
+        {
+          "id": "nm0000130",
+          "name": "Jamie Lee Curtis"
+        },
+        {
+          "id": "nm0702841",
+          "name": "Ke Huy Quan"
+        }
+      ]
+    },
+    {
+      "id": "tt15679400",
+      "title": "Knock at the Cabin",
+      "fullTitle": "Knock at the Cabin (2023)",
+      "year": "2023",
+      "releaseState": "03 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDA0MzcxZTgtMTAzZC00MGJkLTg3YzItZjMzNjkwOTVlODNlXkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "100",
+      "runtimeStr": "100 mins",
+      "plot": "While vacationing, a girl and her parents are taken hostage by armed strangers who demand that the family make a choice to avert the apocalypse.",
+      "contentRating": "R",
+      "imDbRating": "6.1",
+      "imDbRatingCount": "45749",
+      "metacriticRating": "63",
+      "genres": "Horror, Mystery, Thriller",
+      "genreList": [
+        {
+          "key": "Horror",
+          "value": "Horror"
+        },
+        {
+          "key": "Mystery",
+          "value": "Mystery"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "M. Night Shyamalan",
+      "directorList": [
+        {
+          "id": "nm0796117",
+          "name": "M. Night Shyamalan"
+        }
+      ],
+      "stars": "Dave Bautista, Jonathan Groff, Ben Aldridge, Nikki Amuka-Bird",
+      "starList": [
+        {
+          "id": "nm1176985",
+          "name": "Dave Bautista"
+        },
+        {
+          "id": "nm2676147",
+          "name": "Jonathan Groff"
+        },
+        {
+          "id": "nm3198781",
+          "name": "Ben Aldridge"
+        },
+        {
+          "id": "nm0025458",
+          "name": "Nikki Amuka-Bird"
+        }
+      ]
+    },
+    {
+      "id": "tt7405458",
+      "title": "A Man Called Otto",
+      "fullTitle": "A Man Called Otto (2022)",
+      "year": "2022",
+      "releaseState": "13 Jan 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzg3OTEzMTgtYWU0OC00YTI0LWIxOTAtNmRkNTc0Nzg2YWU1XkEyXkFqcGdeQXVyNjY1MTg4Mzc@._V1_Ratio0.7943_AL_.jpg",
+      "runtimeMins": "126",
+      "runtimeStr": "126 mins",
+      "plot": "Otto is a grump who's given up on life following the loss of his wife and wants to end it all. When a young family moves in nearby, he meets his match in quick-witted Marisol, leading to a friendship that will turn his world around.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.5",
+      "imDbRatingCount": "31293",
+      "metacriticRating": "51",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Marc Forster",
+      "directorList": [
+        {
+          "id": "nm0286975",
+          "name": "Marc Forster"
+        }
+      ],
+      "stars": "Tom Hanks, Mariana Treviño, Rachel Keller, John Higgins",
+      "starList": [
+        {
+          "id": "nm0000158",
+          "name": "Tom Hanks"
+        },
+        {
+          "id": "nm3901455",
+          "name": "Mariana Treviño"
+        },
+        {
+          "id": "nm5043859",
+          "name": "Rachel Keller"
+        },
+        {
+          "id": "nm3769182",
+          "name": "John Higgins"
+        }
+      ]
+    },
+    {
+      "id": "tt8760708",
+      "title": "M3GAN",
+      "fullTitle": "M3GAN (2022)",
+      "year": "2022",
+      "releaseState": "06 Jan 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDk4MTdhYzEtODk3OS00ZDBjLWFhNTQtMDI2ODdjNzQzZTA3XkEyXkFqcGdeQXVyMjMxOTE0ODA@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "102",
+      "runtimeStr": "102 mins",
+      "plot": "A robotics engineer at a toy company builds a life-like doll that begins to take on a life of its own.",
+      "contentRating": "PG-13",
+      "imDbRating": "6.4",
+      "imDbRatingCount": "77640",
+      "metacriticRating": "72",
+      "genres": "Horror, Sci-Fi, Thriller",
+      "genreList": [
+        {
+          "key": "Horror",
+          "value": "Horror"
+        },
+        {
+          "key": "Sci-Fi",
+          "value": "Sci-Fi"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Gerard Johnstone",
+      "directorList": [
+        {
+          "id": "nm2067421",
+          "name": "Gerard Johnstone"
+        }
+      ],
+      "stars": "Allison Williams, Violet McGraw, Ronny Chieng, Amie Donald",
+      "starList": [
+        {
+          "id": "nm4129745",
+          "name": "Allison Williams"
+        },
+        {
+          "id": "nm8627157",
+          "name": "Violet McGraw"
+        },
+        {
+          "id": "nm5307044",
+          "name": "Ronny Chieng"
+        },
+        {
+          "id": "nm13143634",
+          "name": "Amie Donald"
+        }
+      ]
+    },
+    {
+      "id": "tt10098448",
+      "title": "Jesus Revolution",
+      "fullTitle": "Jesus Revolution (2023)",
+      "year": "2023",
+      "releaseState": "24 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjQ4M2JiMTEtNDhiMi00OWM1LTkwMWEtODdjYTQxNWQyOTFiXkEyXkFqcGdeQXVyMjMxOTE0ODA@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "120",
+      "runtimeStr": "120 mins",
+      "plot": "The true story of a national spiritual awakening in the early 1970's and its origins within a community of teenage hippies in Southern California.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.8",
+      "imDbRatingCount": "2980",
+      "metacriticRating": "46",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Jon Erwin, Brent McCorkle",
+      "directorList": [
+        {
+          "id": "nm2296528",
+          "name": "Jon Erwin"
+        },
+        {
+          "id": "nm3634546",
+          "name": "Brent McCorkle"
+        }
+      ],
+      "stars": "Joel Courtney, Jonathan Roumie, Kimberly Williams-Paisley, Anna Grace Barlow",
+      "starList": [
+        {
+          "id": "nm1525807",
+          "name": "Joel Courtney"
+        },
+        {
+          "id": "nm0745751",
+          "name": "Jonathan Roumie"
+        },
+        {
+          "id": "nm0931090",
+          "name": "Kimberly Williams-Paisley"
+        },
+        {
+          "id": "nm2953809",
+          "name": "Anna Grace Barlow"
+        }
+      ]
+    },
+    {
+      "id": "tt11813216",
+      "title": "The Banshees of Inisherin",
+      "fullTitle": "The Banshees of Inisherin (2022)",
+      "year": "2022",
+      "releaseState": "04 Nov 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2NlZDI0ZDktNTg5OS00ZjQ1LWI4MDEtN2I0MDE5NWRiNzA4XkEyXkFqcGdeQXVyMTY5Nzc4MDY@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "114",
+      "runtimeStr": "114 mins",
+      "plot": "Two lifelong friends find themselves at an impasse when one abruptly ends their relationship, with alarming consequences for both of them.",
+      "contentRating": "R",
+      "imDbRating": "7.8",
+      "imDbRatingCount": "157670",
+      "metacriticRating": "87",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Martin McDonagh",
+      "directorList": [
+        {
+          "id": "nm1732981",
+          "name": "Martin McDonagh"
+        }
+      ],
+      "stars": "Colin Farrell, Brendan Gleeson, Kerry Condon, Pat Shortt",
+      "starList": [
+        {
+          "id": "nm0268199",
+          "name": "Colin Farrell"
+        },
+        {
+          "id": "nm0322407",
+          "name": "Brendan Gleeson"
+        },
+        {
+          "id": "nm0174403",
+          "name": "Kerry Condon"
+        },
+        {
+          "id": "nm0795169",
+          "name": "Pat Shortt"
+        }
+      ]
+    },
+    {
+      "id": "tt1630029",
+      "title": "Avatar: The Way of Water",
+      "fullTitle": "Avatar: The Way of Water (2022)",
+      "year": "2022",
+      "releaseState": "16 Dec 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BYjhiNjBlODctY2ZiOC00YjVlLWFlNzAtNTVhNzM1YjI1NzMxXkEyXkFqcGdeQXVyMjQxNTE1MDA@._V1_Ratio0.6986_AL_.jpg",
+      "runtimeMins": "192",
+      "runtimeStr": "192 mins",
+      "plot": "Jake Sully lives with his newfound family formed on the extrasolar moon Pandora. Once a familiar threat returns to finish what was previously started, Jake must work with Neytiri and the army of the Na'vi race to protect their home.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.8",
+      "imDbRatingCount": "312268",
+      "metacriticRating": "67",
+      "genres": "Action, Adventure, Fantasy",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Fantasy",
+          "value": "Fantasy"
+        }
+      ],
+      "directors": "James Cameron",
+      "directorList": [
+        {
+          "id": "nm0000116",
+          "name": "James Cameron"
+        }
+      ],
+      "stars": "Sam Worthington, Zoe Saldana, Sigourney Weaver, Stephen Lang",
+      "starList": [
+        {
+          "id": "nm0941777",
+          "name": "Sam Worthington"
+        },
+        {
+          "id": "nm0757855",
+          "name": "Zoe Saldana"
+        },
+        {
+          "id": "nm0000244",
+          "name": "Sigourney Weaver"
+        },
+        {
+          "id": "nm0002332",
+          "name": "Stephen Lang"
+        }
+      ]
+    },
+    {
+      "id": "tt7322224",
+      "title": "Triangle of Sadness",
+      "fullTitle": "Triangle of Sadness (2022)",
+      "year": "2022",
+      "releaseState": "28 Oct 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDRiZjc0ZDMtMjhlYi00ZjAzLTg0MDQtZDI2NGEyYTBlN2M2XkEyXkFqcGdeQXVyMTA2MDU0NjM5._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "147",
+      "runtimeStr": "147 mins",
+      "plot": "A fashion model celebrity couple join an eventful cruise for the super-rich.",
+      "contentRating": "R",
+      "imDbRating": "7.4",
+      "imDbRatingCount": "97490",
+      "metacriticRating": "63",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Ruben Östlund",
+      "directorList": [
+        {
+          "id": "nm1128037",
+          "name": "Ruben Östlund"
+        }
+      ],
+      "stars": "Harris Dickinson, Charlbi Dean, Dolly de Leon, Zlatko Buric",
+      "starList": [
+        {
+          "id": "nm6170168",
+          "name": "Harris Dickinson"
+        },
+        {
+          "id": "nm4528025",
+          "name": "Charlbi Dean"
+        },
+        {
+          "id": "nm2976018",
+          "name": "Dolly de Leon"
+        },
+        {
+          "id": "nm0121519",
+          "name": "Zlatko Buric"
+        }
+      ]
+    },
+    {
+      "id": "tt14208870",
+      "title": "The Fabelmans",
+      "fullTitle": "The Fabelmans (2022)",
+      "year": "2022",
+      "releaseState": "23 Nov 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZGM1MzczNmQtMjBmYS00NTRhLWI0MzctNTFkZDc4OGUyODdjXkEyXkFqcGdeQXVyMjMxOTE0ODA@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "151",
+      "runtimeStr": "151 mins",
+      "plot": "Growing up in post-World War II era Arizona, young Sammy Fabelman aspires to become a filmmaker as he reaches adolescence, but soon discovers a shattering family secret and explores how the power of films can help him see the truth.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.6",
+      "imDbRatingCount": "68685",
+      "metacriticRating": "84",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Steven Spielberg",
+      "directorList": [
+        {
+          "id": "nm0000229",
+          "name": "Steven Spielberg"
+        }
+      ],
+      "stars": "Michelle Williams, Gabriel LaBelle, Paul Dano, Judd Hirsch",
+      "starList": [
+        {
+          "id": "nm0931329",
+          "name": "Michelle Williams"
+        },
+        {
+          "id": "nm5450413",
+          "name": "Gabriel LaBelle"
+        },
+        {
+          "id": "nm0200452",
+          "name": "Paul Dano"
+        },
+        {
+          "id": "nm0002139",
+          "name": "Judd Hirsch"
+        }
+      ]
+    },
+    {
+      "id": "tt3915174",
+      "title": "Puss in Boots: The Last Wish",
+      "fullTitle": "Puss in Boots: The Last Wish (2022)",
+      "year": "2022",
+      "releaseState": "21 Dec 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjMyMDBjMGUtNDUzZi00N2MwLTg1MjItZTk2MDE1OTZmNTYxXkEyXkFqcGdeQXVyMTQ5NjA0NDM0._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "102",
+      "runtimeStr": "102 mins",
+      "plot": "When Puss in Boots discovers that his passion for adventure has taken its toll and he has burned through eight of his nine lives, he launches an epic journey to restore them by finding the mythical Last Wish.",
+      "contentRating": "PG",
+      "imDbRating": "7.9",
+      "imDbRatingCount": "92995",
+      "metacriticRating": "73",
+      "genres": "Animation, Adventure, Comedy",
+      "genreList": [
+        {
+          "key": "Animation",
+          "value": "Animation"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        }
+      ],
+      "directors": "Joel Crawford, Januel Mercado",
+      "directorList": [
+        {
+          "id": "nm3150455",
+          "name": "Joel Crawford"
+        },
+        {
+          "id": "nm2591093",
+          "name": "Januel Mercado"
+        }
+      ],
+      "stars": "Antonio Banderas, Salma Hayek, Harvey Guillén, Florence Pugh",
+      "starList": [
+        {
+          "id": "nm0000104",
+          "name": "Antonio Banderas"
+        },
+        {
+          "id": "nm0000161",
+          "name": "Salma Hayek"
+        },
+        {
+          "id": "nm2957490",
+          "name": "Harvey Guillén"
+        },
+        {
+          "id": "nm6073955",
+          "name": "Florence Pugh"
+        }
+      ]
+    },
+    {
+      "id": "tt16280138",
+      "title": "Magic Mike's Last Dance",
+      "fullTitle": "Magic Mike's Last Dance (2023)",
+      "year": "2023",
+      "releaseState": "10 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTg4ZWZhODQtNWVhNC00NjA1LWJhZjgtZTFkY2JmNWJlYzU0XkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "112",
+      "runtimeStr": "112 mins",
+      "plot": "Mike takes to the stage again, following a business deal that went bust, leaving him broke and taking bartender gigs in Florida. Mike heads to London with a wealthy socialite who lures him with an offer he can't refuse.",
+      "contentRating": "R",
+      "imDbRating": "5.4",
+      "imDbRatingCount": "6039",
+      "metacriticRating": "52",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Steven Soderbergh",
+      "directorList": [
+        {
+          "id": "nm0001752",
+          "name": "Steven Soderbergh"
+        }
+      ],
+      "stars": "Channing Tatum, Salma Hayek, Ayub Khan-Din, Jemelia George",
+      "starList": [
+        {
+          "id": "nm1475594",
+          "name": "Channing Tatum"
+        },
+        {
+          "id": "nm0000161",
+          "name": "Salma Hayek"
+        },
+        {
+          "id": "nm0451351",
+          "name": "Ayub Khan-Din"
+        },
+        {
+          "id": "nm14546933",
+          "name": "Jemelia George"
+        }
+      ]
+    },
+    {
+      "id": "tt1016150",
+      "title": "All Quiet on the Western Front",
+      "fullTitle": "All Quiet on the Western Front (2022)",
+      "year": "2022",
+      "releaseState": "28 Oct 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BMzM4ZDJhYjYtZGY5Ny00NTk0LWI4ZTYtNjczZDFiMGI2ZjEzXkEyXkFqcGdeQXVyNjc5NjEzNA@@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "148",
+      "runtimeStr": "148 mins",
+      "plot": "A young German soldier's terrifying experiences and distress on the western front during World War I.",
+      "contentRating": "R",
+      "imDbRating": "7.8",
+      "imDbRatingCount": "160860",
+      "metacriticRating": "76",
+      "genres": "Action, Drama, War",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "War",
+          "value": "War"
+        }
+      ],
+      "directors": "Edward Berger",
+      "directorList": [
+        {
+          "id": "nm0074163",
+          "name": "Edward Berger"
+        }
+      ],
+      "stars": "Felix Kammerer, Albrecht Schuch, Aaron Hilmer, Moritz Klaus",
+      "starList": [
+        {
+          "id": "nm0436835",
+          "name": "Felix Kammerer"
+        },
+        {
+          "id": "nm3477129",
+          "name": "Albrecht Schuch"
+        },
+        {
+          "id": "nm6037256",
+          "name": "Aaron Hilmer"
+        },
+        {
+          "id": "nm2714111",
+          "name": "Moritz Klaus"
+        }
+      ]
+    },
+    {
+      "id": "tt13669038",
+      "title": "Women Talking",
+      "fullTitle": "Women Talking (2022)",
+      "year": "2022",
+      "releaseState": "10 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTZmMmQ4OWYtM2JmNC00NzY0LWJhODUtOTRmMWMyOTU4OWQ4XkEyXkFqcGdeQXVyMjkwOTAyMDU@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "104",
+      "runtimeStr": "104 mins",
+      "plot": "Do nothing. Stay and fight. Or leave. In 2010, the women of an isolated religious community grapple with reconciling a brutal reality with their faith.",
+      "contentRating": "PG-13",
+      "imDbRating": "7",
+      "imDbRatingCount": "15436",
+      "metacriticRating": "79",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Sarah Polley",
+      "directorList": [
+        {
+          "id": "nm0001631",
+          "name": "Sarah Polley"
+        }
+      ],
+      "stars": "Rooney Mara, Claire Foy, Jessie Buckley, Frances McDormand",
+      "starList": [
+        {
+          "id": "nm1913734",
+          "name": "Rooney Mara"
+        },
+        {
+          "id": "nm2946516",
+          "name": "Claire Foy"
+        },
+        {
+          "id": "nm2976580",
+          "name": "Jessie Buckley"
+        },
+        {
+          "id": "nm0000531",
+          "name": "Frances McDormand"
+        }
+      ]
+    },
+    {
+      "id": "tt7985704",
+      "title": "Operation Fortune: Ruse de guerre",
+      "fullTitle": "Operation Fortune: Ruse de guerre (2023)",
+      "year": "2023",
+      "releaseState": "03 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNjcxOTJhZTEtMWFiYi00NTkwLTlkMzktZDQwMGQ0ZjM3YWU2XkEyXkFqcGdeQXVyMTAxNzQ1NzI@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "114",
+      "runtimeStr": "114 mins",
+      "plot": "Special agent Orson Fortune and his team of operatives recruit one of Hollywood's biggest movie stars to help them on an undercover mission when the sale of a deadly new weapons technology threatens to disrupt the world order.",
+      "contentRating": "R",
+      "imDbRating": "6.7",
+      "imDbRatingCount": "12720",
+      "metacriticRating": "51",
+      "genres": "Action, Comedy, Thriller",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Guy Ritchie",
+      "directorList": [
+        {
+          "id": "nm0005363",
+          "name": "Guy Ritchie"
+        }
+      ],
+      "stars": "Jason Statham, Aubrey Plaza, Cary Elwes, Hugh Grant",
+      "starList": [
+        {
+          "id": "nm0005458",
+          "name": "Jason Statham"
+        },
+        {
+          "id": "nm2201555",
+          "name": "Aubrey Plaza"
+        },
+        {
+          "id": "nm0000144",
+          "name": "Cary Elwes"
+        },
+        {
+          "id": "nm0000424",
+          "name": "Hugh Grant"
+        }
+      ]
+    },
+    {
+      "id": "tt1745960",
+      "title": "Top Gun: Maverick",
+      "fullTitle": "Top Gun: Maverick (2022)",
+      "year": "2022",
+      "releaseState": "27 May 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWYzOGEwNTgtNWU3NS00ZTQ0LWJkODUtMmVhMjIwMjA1ZmQwXkEyXkFqcGdeQXVyMjkwOTAyMDU@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "130",
+      "runtimeStr": "130 mins",
+      "plot": "After thirty years, Maverick is still pushing the envelope as a top naval aviator, but must confront ghosts of his past when he leads TOP GUN's elite graduates on a mission that demands the ultimate sacrifice from those chosen to fly it.",
+      "contentRating": "PG-13",
+      "imDbRating": "8.3",
+      "imDbRatingCount": "541991",
+      "metacriticRating": "78",
+      "genres": "Action, Drama",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Joseph Kosinski",
+      "directorList": [
+        {
+          "id": "nm2676052",
+          "name": "Joseph Kosinski"
+        }
+      ],
+      "stars": "Tom Cruise, Jennifer Connelly, Miles Teller, Val Kilmer",
+      "starList": [
+        {
+          "id": "nm0000129",
+          "name": "Tom Cruise"
+        },
+        {
+          "id": "nm0000124",
+          "name": "Jennifer Connelly"
+        },
+        {
+          "id": "nm1886602",
+          "name": "Miles Teller"
+        },
+        {
+          "id": "nm0000174",
+          "name": "Val Kilmer"
+        }
+      ]
+    },
+    {
+      "id": "tt3704428",
+      "title": "Elvis",
+      "fullTitle": "Elvis (2022)",
+      "year": "2022",
+      "releaseState": "24 Jun 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzMzNTJjYmMtZTkxNS00MjI4LWI3YmQtOTQ4MDZjZDJlZjQyXkEyXkFqcGdeQXVyNjc0NzQzNTM@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "159",
+      "runtimeStr": "159 mins",
+      "plot": "The life of American music icon Elvis Presley, from his childhood to becoming a rock and movie star in the 1950s while maintaining a complex relationship with his manager, Colonel Tom Parker.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.3",
+      "imDbRatingCount": "189615",
+      "metacriticRating": "64",
+      "genres": "Biography, Drama, Music",
+      "genreList": [
+        {
+          "key": "Biography",
+          "value": "Biography"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Music",
+          "value": "Music"
+        }
+      ],
+      "directors": "Baz Luhrmann",
+      "directorList": [
+        {
+          "id": "nm0525303",
+          "name": "Baz Luhrmann"
+        }
+      ],
+      "stars": "Tom Hanks, Austin Butler, Olivia DeJonge, Helen Thomson",
+      "starList": [
+        {
+          "id": "nm0000158",
+          "name": "Tom Hanks"
+        },
+        {
+          "id": "nm2581521",
+          "name": "Austin Butler"
+        },
+        {
+          "id": "nm4609822",
+          "name": "Olivia DeJonge"
+        },
+        {
+          "id": "nm0861013",
+          "name": "Helen Thomson"
+        }
+      ]
+    },
+    {
+      "id": "tt9051908",
+      "title": "Living",
+      "fullTitle": "Living (2022)",
+      "year": "2022",
+      "releaseState": "04 Nov 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTdiMWI1ZmUtOTk3OS00ZDYxLThjZWYtYjIwNWJkNTkxMmJlXkEyXkFqcGdeQXVyMTQyODg5MjQw._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "102",
+      "runtimeStr": "102 mins",
+      "plot": "In 1950s London, a humorless civil servant decides to take time off work to experience life after receiving a grim diagnosis.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.4",
+      "imDbRatingCount": "8882",
+      "metacriticRating": "81",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Oliver Hermanus",
+      "directorList": [
+        {
+          "id": "nm3564996",
+          "name": "Oliver Hermanus"
+        }
+      ],
+      "stars": "Bill Nighy, Aimee Lou Wood, Alex Sharp, Adrian Rawlins",
+      "starList": [
+        {
+          "id": "nm0631490",
+          "name": "Bill Nighy"
+        },
+        {
+          "id": "nm10228854",
+          "name": "Aimee Lou Wood"
+        },
+        {
+          "id": "nm5189784",
+          "name": "Alex Sharp"
+        },
+        {
+          "id": "nm0712628",
+          "name": "Adrian Rawlins"
+        }
+      ]
+    },
+    {
+      "id": "tt0120338",
+      "title": "Titanic",
+      "fullTitle": "Titanic (1997)",
+      "year": "1997",
+      "releaseState": "19 Dec 1997",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDdmZGU3NDQtY2E5My00ZTliLWIzOTUtMTY4ZGI1YjdiNjk3XkEyXkFqcGdeQXVyNTA4NzY1MzY@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "194",
+      "runtimeStr": "194 mins",
+      "plot": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.9",
+      "imDbRatingCount": "1202703",
+      "metacriticRating": "75",
+      "genres": "Drama, Romance",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "James Cameron",
+      "directorList": [
+        {
+          "id": "nm0000116",
+          "name": "James Cameron"
+        }
+      ],
+      "stars": "Leonardo DiCaprio, Kate Winslet, Billy Zane, Kathy Bates",
+      "starList": [
+        {
+          "id": "nm0000138",
+          "name": "Leonardo DiCaprio"
+        },
+        {
+          "id": "nm0000701",
+          "name": "Kate Winslet"
+        },
+        {
+          "id": "nm0000708",
+          "name": "Billy Zane"
+        },
+        {
+          "id": "nm0000870",
+          "name": "Kathy Bates"
+        }
+      ]
+    },
+    {
+      "id": "tt26537229",
+      "title": "Demon Slayer: Kimetsu No Yaiba - To the Swordsmith Village",
+      "fullTitle": "Demon Slayer: Kimetsu No Yaiba - To the Swordsmith Village (2023)",
+      "year": "2023",
+      "releaseState": "03 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDZiZTZhMzgtYTY0ZC00OGUyLWE2NzgtMmM4MjA1YjUxN2YyXkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "110",
+      "runtimeStr": "110 mins",
+      "plot": "All the Upper Rank Demons assemble at the Infinity Castle after Upper Six Demons' defeat.",
+      "contentRating": "R",
+      "imDbRating": "6.7",
+      "imDbRatingCount": "1283",
+      "metacriticRating": "",
+      "genres": "Animation, Action, Adventure",
+      "genreList": [
+        {
+          "key": "Animation",
+          "value": "Animation"
+        },
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        }
+      ],
+      "directors": "Haruo Sotozaki",
+      "directorList": [
+        {
+          "id": "nm1417038",
+          "name": "Haruo Sotozaki"
+        }
+      ],
+      "stars": "Zach Aguilar, Kira Buckland, Griffin Burns, Ray Chase",
+      "starList": [
+        {
+          "id": "nm6450743",
+          "name": "Zach Aguilar"
+        },
+        {
+          "id": "nm2299231",
+          "name": "Kira Buckland"
+        },
+        {
+          "id": "nm4232585",
+          "name": "Griffin Burns"
+        },
+        {
+          "id": "nm2616557",
+          "name": "Ray Chase"
+        }
+      ]
+    },
+    {
+      "id": "tt9660502",
+      "title": "Close (I)",
+      "fullTitle": "Close (I) (2022)",
+      "year": "2022",
+      "releaseState": "03 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BODJjYmE1ZTEtNzU0Yi00NjI3LWFjMmQtZWZkNjk2NTQxOGMwXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "104",
+      "runtimeStr": "104 mins",
+      "plot": "The intense friendship between two thirteen-year old boys Leo and Remi suddenly gets disrupted. Struggling to understand what has happened, Léo approaches Sophie, Rémi's mother. \"Close\" is a film about friendship and responsibility.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.9",
+      "imDbRatingCount": "13075",
+      "metacriticRating": "81",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Lukas Dhont",
+      "directorList": [
+        {
+          "id": "nm4080113",
+          "name": "Lukas Dhont"
+        }
+      ],
+      "stars": "Eden Dambrine, Gustav De Waele, Émilie Dequenne, Léa Drucker",
+      "starList": [
+        {
+          "id": "nm13465094",
+          "name": "Eden Dambrine"
+        },
+        {
+          "id": "nm13575723",
+          "name": "Gustav De Waele"
+        },
+        {
+          "id": "nm0220183",
+          "name": "Émilie Dequenne"
+        },
+        {
+          "id": "nm0238475",
+          "name": "Léa Drucker"
+        }
+      ]
+    },
+    {
+      "id": "tt3155298",
+      "title": "Luther: The Fallen Sun",
+      "fullTitle": "Luther: The Fallen Sun (2023)",
+      "year": "2023",
+      "releaseState": "10 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BZTQwMWFhYWMtZmE0OS00MmMxLWE3NzAtYjU1NzIyZjdmODNhXkEyXkFqcGdeQXVyNjY1MTg4Mzc@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "129",
+      "runtimeStr": "129 mins",
+      "plot": "Brilliant but disgraced detective John Luther breaks out of prison to hunt down a sadistic serial killer who is terrorising London.",
+      "contentRating": "R",
+      "imDbRating": "7",
+      "imDbRatingCount": "344",
+      "metacriticRating": "54",
+      "genres": "Crime, Drama, Mystery",
+      "genreList": [
+        {
+          "key": "Crime",
+          "value": "Crime"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Mystery",
+          "value": "Mystery"
+        }
+      ],
+      "directors": "Jamie Payne",
+      "directorList": [
+        {
+          "id": "nm0668350",
+          "name": "Jamie Payne"
+        }
+      ],
+      "stars": "Idris Elba, Cynthia Erivo, Andy Serkis, Dermot Crowley",
+      "starList": [
+        {
+          "id": "nm0252961",
+          "name": "Idris Elba"
+        },
+        {
+          "id": "nm7248827",
+          "name": "Cynthia Erivo"
+        },
+        {
+          "id": "nm0785227",
+          "name": "Andy Serkis"
+        },
+        {
+          "id": "nm0189720",
+          "name": "Dermot Crowley"
+        }
+      ]
+    },
+    {
+      "id": "tt8178634",
+      "title": "RRR",
+      "fullTitle": "RRR (2022)",
+      "year": "2022",
+      "releaseState": "25 Mar 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BODUwNDNjYzctODUxNy00ZTA2LWIyYTEtMDc5Y2E5ZjBmNTMzXkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_Ratio0.7464_AL_.jpg",
+      "runtimeMins": "187",
+      "runtimeStr": "187 mins",
+      "plot": "A fictitious story about two legendary revolutionaries and their journey away from home before they started fighting for their country in the 1920s.",
+      "contentRating": "Not Rated",
+      "imDbRating": "7.9",
+      "imDbRatingCount": "138855",
+      "metacriticRating": "83",
+      "genres": "Action, Adventure, Drama",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "S.S. Rajamouli",
+      "directorList": [
+        {
+          "id": "nm1442514",
+          "name": "S.S. Rajamouli"
+        }
+      ],
+      "stars": "N.T. Rama Rao Jr., Ram Charan, Ajay Devgn, Alia Bhatt",
+      "starList": [
+        {
+          "id": "nm1694524",
+          "name": "N.T. Rama Rao Jr."
+        },
+        {
+          "id": "nm2776304",
+          "name": "Ram Charan"
+        },
+        {
+          "id": "nm0222426",
+          "name": "Ajay Devgn"
+        },
+        {
+          "id": "nm1017633",
+          "name": "Alia Bhatt"
+        }
+      ]
+    },
+    {
+      "id": "tt15516726",
+      "title": "Selfiee",
+      "fullTitle": "Selfiee (2023)",
+      "year": "2023",
+      "releaseState": "24 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTg5NmIzNTQtNDZmOC00ODgwLWEwOTEtYWJmMWMwYzg0ZjA0XkEyXkFqcGdeQXVyODY3NzQyNDk@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "148",
+      "runtimeStr": "148 mins",
+      "plot": "Bollywood superstar Vijay Kumar needs to obtain a new driving license from RTO officer Om Prakash Agarwal, a diehard fan of Vijay. A misunderstanding escalates into a feud which is played out in front of the entire country.",
+      "contentRating": "12A",
+      "imDbRating": "6",
+      "imDbRatingCount": "9717",
+      "metacriticRating": "",
+      "genres": "Action, Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Raj Mehta",
+      "directorList": [
+        {
+          "id": "nm3262433",
+          "name": "Raj Mehta"
+        }
+      ],
+      "stars": "Akshay Kumar, Nushrratt Bharuccha, Mrunal Thakur, Emraan Hashmi",
+      "starList": [
+        {
+          "id": "nm0474774",
+          "name": "Akshay Kumar"
+        },
+        {
+          "id": "nm2410391",
+          "name": "Nushrratt Bharuccha"
+        },
+        {
+          "id": "nm7021807",
+          "name": "Mrunal Thakur"
+        },
+        {
+          "id": "nm1431656",
+          "name": "Emraan Hashmi"
+        }
+      ]
+    },
+    {
+      "id": "tt12374656",
+      "title": "Emily",
+      "fullTitle": "Emily (2022)",
+      "year": "2022",
+      "releaseState": "14 Oct 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWViZTkzY2YtZDE5OC00M2NkLWJiY2QtMTdhNmJlYTE4OTVlXkEyXkFqcGdeQXVyMTUzMTg2ODkz._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "130",
+      "runtimeStr": "130 mins",
+      "plot": "\"Emily\" imagines the transformative, exhilarating, and uplifting journey to womanhood of a rebel and a misfit, one of the world's most famous, enigmatic, and provocative writers, who died, too soon, at age 30.",
+      "contentRating": "R",
+      "imDbRating": "6.9",
+      "imDbRatingCount": "3879",
+      "metacriticRating": "75",
+      "genres": "Biography, Drama, Romance",
+      "genreList": [
+        {
+          "key": "Biography",
+          "value": "Biography"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "Frances O'Connor",
+      "directorList": [
+        {
+          "id": "nm0640323",
+          "name": "Frances O'Connor"
+        }
+      ],
+      "stars": "Emma Mackey, Oliver Jackson-Cohen, Fionn Whitehead, Alexandra Dowling",
+      "starList": [
+        {
+          "id": "nm8076281",
+          "name": "Emma Mackey"
+        },
+        {
+          "id": "nm2719825",
+          "name": "Oliver Jackson-Cohen"
+        },
+        {
+          "id": "nm7887725",
+          "name": "Fionn Whitehead"
+        },
+        {
+          "id": "nm5093301",
+          "name": "Alexandra Dowling"
+        }
+      ]
+    },
+    {
+      "id": "tt18079362",
+      "title": "80 for Brady",
+      "fullTitle": "80 for Brady (2023)",
+      "year": "2023",
+      "releaseState": "03 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNzY4MzQ1MTgtNGZiYS00Y2M5LWJmODUtYzIzNWFlOGZjMjk5XkEyXkFqcGdeQXVyMTA3MDk2NDg2._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "98",
+      "runtimeStr": "98 mins",
+      "plot": "A group of friends made it their life-long mission to go to the Super Bowl and meet NFL superstar Tom Brady.",
+      "contentRating": "PG-13",
+      "imDbRating": "5.9",
+      "imDbRatingCount": "2603",
+      "metacriticRating": "53",
+      "genres": "Comedy, Drama, Sport",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Sport",
+          "value": "Sport"
+        }
+      ],
+      "directors": "Kyle Marvin",
+      "directorList": [
+        {
+          "id": "nm5568803",
+          "name": "Kyle Marvin"
+        }
+      ],
+      "stars": "Lily Tomlin, Jane Fonda, Rita Moreno, Sally Field",
+      "starList": [
+        {
+          "id": "nm0005499",
+          "name": "Lily Tomlin"
+        },
+        {
+          "id": "nm0000404",
+          "name": "Jane Fonda"
+        },
+        {
+          "id": "nm0001549",
+          "name": "Rita Moreno"
+        },
+        {
+          "id": "nm0000398",
+          "name": "Sally Field"
+        }
+      ]
+    },
+    {
+      "id": "tt12844910",
+      "title": "Pathaan",
+      "fullTitle": "Pathaan (2023)",
+      "year": "2023",
+      "releaseState": "25 Jan 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2QzM2JiNTMtYjU4Ny00MDZkLTk3MmUtYTRjMzVkZGJlNmYyXkEyXkFqcGdeQXVyMTUzNTgzNzM0._V1_Ratio0.7273_AL_.jpg",
+      "runtimeMins": "146",
+      "runtimeStr": "146 mins",
+      "plot": "An Indian spy takes on the leader of a group of mercenaries who have nefarious plans to target his homeland.",
+      "contentRating": "Not Rated",
+      "imDbRating": "6.4",
+      "imDbRatingCount": "124291",
+      "metacriticRating": "47",
+      "genres": "Action, Adventure, Drama",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Siddharth Anand",
+      "directorList": [
+        {
+          "id": "nm1893457",
+          "name": "Siddharth Anand"
+        }
+      ],
+      "stars": "Shah Rukh Khan, Deepika Padukone, John Abraham, Dimple Kapadia",
+      "starList": [
+        {
+          "id": "nm0451321",
+          "name": "Shah Rukh Khan"
+        },
+        {
+          "id": "nm2138653",
+          "name": "Deepika Padukone"
+        },
+        {
+          "id": "nm1303433",
+          "name": "John Abraham"
+        },
+        {
+          "id": "nm0438092",
+          "name": "Dimple Kapadia"
+        }
+      ]
+    },
+    {
+      "id": "tt6722802",
+      "title": "Marlowe",
+      "fullTitle": "Marlowe (2022)",
+      "year": "2022",
+      "releaseState": "15 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BM2EzNWEwNmYtMGE2NC00Y2NiLTk5NGEtZmRlZDE0Y2M0Yzg5XkEyXkFqcGdeQXVyNTE1NjY5Mg@@._V1_Ratio0.6794_AL_.jpg",
+      "runtimeMins": "109",
+      "runtimeStr": "109 mins",
+      "plot": "In late 1930s Bay City, a brooding, down on his luck detective is hired to find the ex-lover of a glamorous heiress.",
+      "contentRating": "R",
+      "imDbRating": "5.7",
+      "imDbRatingCount": "1474",
+      "metacriticRating": "41",
+      "genres": "Crime, Mystery, Thriller",
+      "genreList": [
+        {
+          "key": "Crime",
+          "value": "Crime"
+        },
+        {
+          "key": "Mystery",
+          "value": "Mystery"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Neil Jordan",
+      "directorList": [
+        {
+          "id": "nm0001403",
+          "name": "Neil Jordan"
+        }
+      ],
+      "stars": "Liam Neeson, Diane Kruger, Jessica Lange, Brenda Rawn",
+      "starList": [
+        {
+          "id": "nm0000553",
+          "name": "Liam Neeson"
+        },
+        {
+          "id": "nm1208167",
+          "name": "Diane Kruger"
+        },
+        {
+          "id": "nm0001448",
+          "name": "Jessica Lange"
+        },
+        {
+          "id": "nm0712682",
+          "name": "Brenda Rawn"
+        }
+      ]
+    },
+    {
+      "id": "tt12311866",
+      "title": "Children of the Corn",
+      "fullTitle": "Children of the Corn (2020)",
+      "year": "2020",
+      "releaseState": "21 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGM3NDViYmUtMjFiOC00MGJhLTlkOTQtNDRmMmEyMmJiYjQ0XkEyXkFqcGdeQXVyNDQwODY1NTY@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "93",
+      "runtimeStr": "93 mins",
+      "plot": "The film describes the events leading up to, and including, the massacre of the adults of a small town in Nebraska by their children, after the adults' irresponsibility ruins the crop and the children's future.",
+      "contentRating": "R",
+      "imDbRating": "3.8",
+      "imDbRatingCount": "330",
+      "metacriticRating": "21",
+      "genres": "Horror",
+      "genreList": [
+        {
+          "key": "Horror",
+          "value": "Horror"
+        }
+      ],
+      "directors": "Kurt Wimmer",
+      "directorList": [
+        {
+          "id": "nm0934483",
+          "name": "Kurt Wimmer"
+        }
+      ],
+      "stars": "Elena Kampouris, Kate Moyer, Callan Mulvey, Bruce Spence",
+      "starList": [
+        {
+          "id": "nm4502102",
+          "name": "Elena Kampouris"
+        },
+        {
+          "id": "nm4280291",
+          "name": "Kate Moyer"
+        },
+        {
+          "id": "nm0612534",
+          "name": "Callan Mulvey"
+        },
+        {
+          "id": "nm0817748",
+          "name": "Bruce Spence"
+        }
+      ]
+    },
+    {
+      "id": "tt5164214",
+      "title": "Ocean's Eight",
+      "fullTitle": "Ocean's Eight (2018)",
+      "year": "2018",
+      "releaseState": "08 Jun 2018",
+      "image": "https://m.media-amazon.com/images/M/MV5BMjAyNDEyMzc4Ml5BMl5BanBnXkFtZTgwMjEzNjM0NTM@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "110",
+      "runtimeStr": "110 mins",
+      "plot": "Debbie Ocean gathers an all-female crew to attempt an impossible heist at New York City's yearly Met Gala.",
+      "contentRating": "PG-13",
+      "imDbRating": "6.3",
+      "imDbRatingCount": "225415",
+      "metacriticRating": "61",
+      "genres": "Action, Comedy, Crime",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Crime",
+          "value": "Crime"
+        }
+      ],
+      "directors": "Gary Ross",
+      "directorList": [
+        {
+          "id": "nm0002657",
+          "name": "Gary Ross"
+        }
+      ],
+      "stars": "Sandra Bullock, Cate Blanchett, Anne Hathaway, Mindy Kaling",
+      "starList": [
+        {
+          "id": "nm0000113",
+          "name": "Sandra Bullock"
+        },
+        {
+          "id": "nm0000949",
+          "name": "Cate Blanchett"
+        },
+        {
+          "id": "nm0004266",
+          "name": "Anne Hathaway"
+        },
+        {
+          "id": "nm1411676",
+          "name": "Mindy Kaling"
+        }
+      ]
+    },
+    {
+      "id": "tt0451279",
+      "title": "Wonder Woman",
+      "fullTitle": "Wonder Woman (2017)",
+      "year": "2017",
+      "releaseState": "02 Jun 2017",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTYzODQzYjQtNTczNC00MzZhLTg1ZWYtZDUxYmQ3ZTY4NzA1XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "141",
+      "runtimeStr": "141 mins",
+      "plot": "When a pilot crashes and tells of conflict in the outside world, Diana, an Amazonian warrior in training, leaves home to fight a war, discovering her full powers and true destiny.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.4",
+      "imDbRatingCount": "667206",
+      "metacriticRating": "76",
+      "genres": "Action, Adventure, Fantasy",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Fantasy",
+          "value": "Fantasy"
+        }
+      ],
+      "directors": "Patty Jenkins",
+      "directorList": [
+        {
+          "id": "nm0420941",
+          "name": "Patty Jenkins"
+        }
+      ],
+      "stars": "Gal Gadot, Chris Pine, Robin Wright, Lucy Davis",
+      "starList": [
+        {
+          "id": "nm2933757",
+          "name": "Gal Gadot"
+        },
+        {
+          "id": "nm1517976",
+          "name": "Chris Pine"
+        },
+        {
+          "id": "nm0000705",
+          "name": "Robin Wright"
+        },
+        {
+          "id": "nm0205063",
+          "name": "Lucy Davis"
+        }
+      ]
+    },
+    {
+      "id": "tt10473036",
+      "title": "The Amazing Maurice",
+      "fullTitle": "The Amazing Maurice (2022)",
+      "year": "2022",
+      "releaseState": "03 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BYWQ4NjQ1NjAtNTc3Yy00ZDVlLThlNmUtMzZjY2E3N2Y4Y2JmXkEyXkFqcGdeQXVyMjMwODE4ODI@._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "93",
+      "runtimeStr": "93 mins",
+      "plot": "This story follows Maurice, a goofy streetwise cat, who has the perfect money-making scam. He finds a dumb-looking kid who plays a pipe and has his very own horde of rats, who are strangely literate.",
+      "contentRating": "PG",
+      "imDbRating": "6.3",
+      "imDbRatingCount": "2692",
+      "metacriticRating": "53",
+      "genres": "Animation, Adventure, Comedy",
+      "genreList": [
+        {
+          "key": "Animation",
+          "value": "Animation"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        }
+      ],
+      "directors": "Toby Genkel, Florian Westermann",
+      "directorList": [
+        {
+          "id": "nm0312881",
+          "name": "Toby Genkel"
+        },
+        {
+          "id": "nm3154064",
+          "name": "Florian Westermann"
+        }
+      ],
+      "stars": "Hugh Laurie, Emilia Clarke, David Thewlis, Himesh Patel",
+      "starList": [
+        {
+          "id": "nm0491402",
+          "name": "Hugh Laurie"
+        },
+        {
+          "id": "nm3592338",
+          "name": "Emilia Clarke"
+        },
+        {
+          "id": "nm0000667",
+          "name": "David Thewlis"
+        },
+        {
+          "id": "nm2797744",
+          "name": "Himesh Patel"
+        }
+      ]
+    },
+    {
+      "id": "tt15257116",
+      "title": "Palm Trees and Power Lines",
+      "fullTitle": "Palm Trees and Power Lines (2022)",
+      "year": "2022",
+      "releaseState": "03 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNTZjOTgwZDktY2IyNy00ZmYyLWJjOWMtODgxYWNmYmQwZjkwXkEyXkFqcGdeQXVyMTAyMjQ3NzQ1._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "110",
+      "runtimeStr": "110 mins",
+      "plot": "A disconnected teenage girl enters a relationship with a man twice her age. She sees him as the solution to all her problems, but his intentions are not what they seem.",
+      "contentRating": "R",
+      "imDbRating": "6.7",
+      "imDbRatingCount": "499",
+      "metacriticRating": "74",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Jamie Dack",
+      "directorList": [
+        {
+          "id": "nm5741167",
+          "name": "Jamie Dack"
+        }
+      ],
+      "stars": "Lily McInerny, Gretchen Mol, Emily Jackson, Quinn Frankel",
+      "starList": [
+        {
+          "id": "nm12223151",
+          "name": "Lily McInerny"
+        },
+        {
+          "id": "nm0001543",
+          "name": "Gretchen Mol"
+        },
+        {
+          "id": "nm2795916",
+          "name": "Emily Jackson"
+        },
+        {
+          "id": "nm12864816",
+          "name": "Quinn Frankel"
+        }
+      ]
+    },
+    {
+      "id": "tt1706620",
+      "title": "Snowpiercer",
+      "fullTitle": "Snowpiercer (2013)",
+      "year": "2013",
+      "releaseState": "11 Jul 2014",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTQ3NzA1MTY3MV5BMl5BanBnXkFtZTgwNzE2Mzg5MTE@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "126",
+      "runtimeStr": "126 mins",
+      "plot": "In a future where a failed climate change experiment has killed all life except for the survivors who boarded the Snowpiercer (a train that travels around the globe), a new class system emerges.",
+      "contentRating": "R",
+      "imDbRating": "7.1",
+      "imDbRatingCount": "367587",
+      "metacriticRating": "84",
+      "genres": "Action, Drama, Sci-Fi",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Sci-Fi",
+          "value": "Sci-Fi"
+        }
+      ],
+      "directors": "Bong Joon Ho",
+      "directorList": [
+        {
+          "id": "nm0094435",
+          "name": "Bong Joon Ho"
+        }
+      ],
+      "stars": "Chris Evans, Jamie Bell, Tilda Swinton, Ed Harris",
+      "starList": [
+        {
+          "id": "nm0262635",
+          "name": "Chris Evans"
+        },
+        {
+          "id": "nm0068260",
+          "name": "Jamie Bell"
+        },
+        {
+          "id": "nm0842770",
+          "name": "Tilda Swinton"
+        },
+        {
+          "id": "nm0000438",
+          "name": "Ed Harris"
+        }
+      ]
+    },
+    {
+      "id": "tt14967472",
+      "title": "Of an Age",
+      "fullTitle": "Of an Age (2022)",
+      "year": "2022",
+      "releaseState": "17 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BMDNkNTRmMzEtYmEzNC00MTI5LWI5Y2QtZWM4Y2FkNzY5YjM1XkEyXkFqcGdeQXVyMTAxNzQ1NzI@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "100",
+      "runtimeStr": "100 mins",
+      "plot": "In the summer of 1999, a 17-year-old Serbian-born Australian amateur ballroom dancer experiences an unexpected and intense 24-hour romance with a friend's older brother.",
+      "contentRating": "R",
+      "imDbRating": "7.6",
+      "imDbRatingCount": "514",
+      "metacriticRating": "69",
+      "genres": "Drama, Romance",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "Goran Stolevski",
+      "directorList": [
+        {
+          "id": "nm3301836",
+          "name": "Goran Stolevski"
+        }
+      ],
+      "stars": "Thom Green, Elias Anton, Matthew Page, Hattie Hook",
+      "starList": [
+        {
+          "id": "nm2964015",
+          "name": "Thom Green"
+        },
+        {
+          "id": "nm7874089",
+          "name": "Elias Anton"
+        },
+        {
+          "id": "nm0656275",
+          "name": "Matthew Page"
+        },
+        {
+          "id": "nm10878310",
+          "name": "Hattie Hook"
+        }
+      ]
+    },
+    {
+      "id": "tt0045152",
+      "title": "Singin' in the Rain",
+      "fullTitle": "Singin' in the Rain (1952)",
+      "year": "1952",
+      "releaseState": "10 Apr 1952",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDRjNGViMjQtOThlMi00MTA3LThkYzQtNzJkYjBkMGE0YzE1XkEyXkFqcGdeQXVyNDYyMDk5MTU@._V1_Ratio0.6794_AL_.jpg",
+      "runtimeMins": "103",
+      "runtimeStr": "103 mins",
+      "plot": "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures in 1920s Hollywood.",
+      "contentRating": "G",
+      "imDbRating": "8.3",
+      "imDbRatingCount": "246281",
+      "metacriticRating": "99",
+      "genres": "Comedy, Musical, Romance",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Musical",
+          "value": "Musical"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "Stanley Donen, Gene Kelly",
+      "directorList": [
+        {
+          "id": "nm0002045",
+          "name": "Stanley Donen"
+        },
+        {
+          "id": "nm0000037",
+          "name": "Gene Kelly"
+        }
+      ],
+      "stars": "Gene Kelly, Donald O'Connor, Debbie Reynolds, Jean Hagen",
+      "starList": [
+        {
+          "id": "nm0000037",
+          "name": "Gene Kelly"
+        },
+        {
+          "id": "nm0640307",
+          "name": "Donald O'Connor"
+        },
+        {
+          "id": "nm0001666",
+          "name": "Debbie Reynolds"
+        },
+        {
+          "id": "nm0353405",
+          "name": "Jean Hagen"
+        }
+      ]
+    },
+    {
+      "id": "tt20848830",
+      "title": "Hunt Her, Kill Her",
+      "fullTitle": "Hunt Her, Kill Her (2022)",
+      "year": "2022",
+      "releaseState": "28 Jun 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZmUxMWYyODEtYTk1Ni00NzVhLWJkMTItYjVhY2FkMGYzNTAzXkEyXkFqcGdeQXVyMTMzMTEzMzc@._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "89",
+      "runtimeStr": "89 mins",
+      "plot": "A janitor in a furniture factory finds herself in a fight for her life when she becomes the target of sinister masked intruders.",
+      "contentRating": "",
+      "imDbRating": "6",
+      "imDbRatingCount": "99",
+      "metacriticRating": "",
+      "genres": "Horror, Thriller",
+      "genreList": [
+        {
+          "key": "Horror",
+          "value": "Horror"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Greg Swinson, Ryan Thiessen",
+      "directorList": [
+        {
+          "id": "nm2431359",
+          "name": "Greg Swinson"
+        },
+        {
+          "id": "nm2428830",
+          "name": "Ryan Thiessen"
+        }
+      ],
+      "stars": "Natalie Terrazzino, JC Oakley III, Larry Bunton, Philip Zimny",
+      "starList": [
+        {
+          "id": "nm9828944",
+          "name": "Natalie Terrazzino"
+        },
+        {
+          "id": "nm9351686",
+          "name": "JC Oakley III"
+        },
+        {
+          "id": "nm13724679",
+          "name": "Larry Bunton"
+        },
+        {
+          "id": "nm13724683",
+          "name": "Philip Zimny"
+        }
+      ]
+    },
+    {
+      "id": "tt13482828",
+      "title": "One Fine Morning",
+      "fullTitle": "One Fine Morning (2022)",
+      "year": "2022",
+      "releaseState": "05 Oct 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZDRmOWEyMzUtODE0NC00MWRmLTkwY2YtMDdkOTcwZmJkMzA2XkEyXkFqcGdeQXVyMTQyODg5MjQw._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "112",
+      "runtimeStr": "112 mins",
+      "plot": "With a father suffering from neurodegenerative disease, a young woman lives with her eight-year-old daughter. While struggling to secure a decent nursing home, she runs into an unavailable friend with whom she embarks on an affair.",
+      "contentRating": "R",
+      "imDbRating": "7",
+      "imDbRatingCount": "1714",
+      "metacriticRating": "86",
+      "genres": "Drama, Romance",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "Mia Hansen-Løve",
+      "directorList": [
+        {
+          "id": "nm0361135",
+          "name": "Mia Hansen-Løve"
+        }
+      ],
+      "stars": "Léa Seydoux, Pascal Greggory, Melvil Poupaud, Nicole Garcia",
+      "starList": [
+        {
+          "id": "nm2244205",
+          "name": "Léa Seydoux"
+        },
+        {
+          "id": "nm0339621",
+          "name": "Pascal Greggory"
+        },
+        {
+          "id": "nm0693799",
+          "name": "Melvil Poupaud"
+        },
+        {
+          "id": "nm0305368",
+          "name": "Nicole Garcia"
+        }
+      ]
+    },
+    {
+      "id": "tt0091419",
+      "title": "Little Shop of Horrors",
+      "fullTitle": "Little Shop of Horrors (1986)",
+      "year": "1986",
+      "releaseState": "19 Dec 1986",
+      "image": "https://m.media-amazon.com/images/M/MV5BYzUxZDI3MjktZmM4YS00MzdjLWE5MzctMmI4M2ViMDgxMmUzXkEyXkFqcGdeQXVyNTAyODkwOQ@@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "94",
+      "runtimeStr": "94 mins",
+      "plot": "A nerdy florist finds his chance for success and romance with the help of a giant man-eating plant who demands to be fed.",
+      "contentRating": "PG-13",
+      "imDbRating": "7.1",
+      "imDbRatingCount": "79473",
+      "metacriticRating": "81",
+      "genres": "Comedy, Horror, Musical",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Horror",
+          "value": "Horror"
+        },
+        {
+          "key": "Musical",
+          "value": "Musical"
+        }
+      ],
+      "directors": "Frank Oz",
+      "directorList": [
+        {
+          "id": "nm0000568",
+          "name": "Frank Oz"
+        }
+      ],
+      "stars": "Rick Moranis, Ellen Greene, Vincent Gardenia, Levi Stubbs",
+      "starList": [
+        {
+          "id": "nm0001548",
+          "name": "Rick Moranis"
+        },
+        {
+          "id": "nm0338746",
+          "name": "Ellen Greene"
+        },
+        {
+          "id": "nm0306696",
+          "name": "Vincent Gardenia"
+        },
+        {
+          "id": "nm0835925",
+          "name": "Levi Stubbs"
+        }
+      ]
+    },
+    {
+      "id": "tt16565742",
+      "title": "Hidden Blade",
+      "fullTitle": "Hidden Blade (2023)",
+      "year": "2023",
+      "releaseState": "17 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BOWM0NzFkMmQtMjc4Ny00NzQwLWJkZTktZWQ5NTUxN2ZlNGMxXkEyXkFqcGdeQXVyNzM3OTIzODg@._V1_Ratio0.6794_AL_.jpg",
+      "runtimeMins": "128",
+      "runtimeStr": "128 mins",
+      "plot": "Follows the story of underground workers who risked their lives to send intelligence and defend the motherland, set after Japan's attack on Pearl Harbor when the Wang Jingwei regime declared war on Britain and the U.S.",
+      "contentRating": "",
+      "imDbRating": "7",
+      "imDbRatingCount": "4524",
+      "metacriticRating": "55",
+      "genres": "Drama, History, Thriller",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "History",
+          "value": "History"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Er Cheng",
+      "directorList": [
+        {
+          "id": "nm2965065",
+          "name": "Er Cheng"
+        }
+      ],
+      "stars": "Tony Chiu-Wai Leung, Yibo Wang, Lei Huang, Hiroyuki Mori",
+      "starList": [
+        {
+          "id": "nm0504897",
+          "name": "Tony Chiu-Wai Leung"
+        },
+        {
+          "id": "nm5886504",
+          "name": "Yibo Wang"
+        },
+        {
+          "id": "nm0399015",
+          "name": "Lei Huang"
+        },
+        {
+          "id": "nm14442731",
+          "name": "Hiroyuki Mori"
+        }
+      ]
+    },
+    {
+      "id": "tt15427980",
+      "title": "Vaathi",
+      "fullTitle": "Vaathi (2023)",
+      "year": "2023",
+      "releaseState": "17 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDkwMjA4NmYtNDI0Zi00NTZhLWI3OTMtMmRmN2Q3NmVmNTBiXkEyXkFqcGdeQXVyMTEzNzg0Mjkx._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "139",
+      "runtimeStr": "139 mins",
+      "plot": "The life of a young man and his struggles against the privatization of education.",
+      "contentRating": "12A",
+      "imDbRating": "7.9",
+      "imDbRatingCount": "2126",
+      "metacriticRating": "",
+      "genres": "Action, Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Venky Atluri",
+      "directorList": [
+        {
+          "id": "nm4951006",
+          "name": "Venky Atluri"
+        }
+      ],
+      "stars": "Dhanush, Samyuktha Menon, Sai Kumar, Tanikella Bharani",
+      "starList": [
+        {
+          "id": "nm1333687",
+          "name": "Dhanush"
+        },
+        {
+          "id": "nm7917727",
+          "name": "Samyuktha Menon"
+        },
+        {
+          "id": "nm0474871",
+          "name": "Sai Kumar"
+        },
+        {
+          "id": "nm0080238",
+          "name": "Tanikella Bharani"
+        }
+      ]
+    },
+    {
+      "id": "tt3197780",
+      "title": "My Happy Ending",
+      "fullTitle": "My Happy Ending (2023)",
+      "year": "2023",
+      "releaseState": "24 Feb 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BMWE0OGY5ZTgtNDRhZC00ZWY4LTkxZDgtYjAxMDU2NzU5MWJlXkEyXkFqcGdeQXVyMTQzNTA5MzYz._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "89",
+      "runtimeStr": "89 mins",
+      "plot": "Follows a famous star who finds herself in a British hospital room with three other women who help her.",
+      "contentRating": "R",
+      "imDbRating": "5.5",
+      "imDbRatingCount": "40",
+      "metacriticRating": "",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Tal Granit, Sharon Maymon",
+      "directorList": [
+        {
+          "id": "nm2318954",
+          "name": "Tal Granit"
+        },
+        {
+          "id": "nm2321422",
+          "name": "Sharon Maymon"
+        }
+      ],
+      "stars": "Andie MacDowell, Tom Cullen, Miriam Margolyes, Tamsin Greig",
+      "starList": [
+        {
+          "id": "nm0000510",
+          "name": "Andie MacDowell"
+        },
+        {
+          "id": "nm3665787",
+          "name": "Tom Cullen"
+        },
+        {
+          "id": "nm0546816",
+          "name": "Miriam Margolyes"
+        },
+        {
+          "id": "nm0340067",
+          "name": "Tamsin Greig"
+        }
+      ]
+    },
+    {
+      "id": "tt0095489",
+      "title": "The Land Before Time",
+      "fullTitle": "The Land Before Time (1988)",
+      "year": "1988",
+      "releaseState": "18 Nov 1988",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDVhZjVmZWYtYTE0OC00MGFjLWI1YWQtZmJhNmE5NzI4ZWE4XkEyXkFqcGdeQXVyMzczMzE2ODM@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "69",
+      "runtimeStr": "69 mins",
+      "plot": "An orphaned brontosaurus teams up with other young dinosaurs in order to reunite with their families in a valley.",
+      "contentRating": "G",
+      "imDbRating": "7.4",
+      "imDbRatingCount": "91944",
+      "metacriticRating": "66",
+      "genres": "Animation, Adventure, Drama",
+      "genreList": [
+        {
+          "key": "Animation",
+          "value": "Animation"
+        },
+        {
+          "key": "Adventure",
+          "value": "Adventure"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Don Bluth",
+      "directorList": [
+        {
+          "id": "nm0089940",
+          "name": "Don Bluth"
+        }
+      ],
+      "stars": "Pat Hingle, Gabriel Damon, Helen Shaver, Bill Erwin",
+      "starList": [
+        {
+          "id": "nm0385757",
+          "name": "Pat Hingle"
+        },
+        {
+          "id": "nm0198925",
+          "name": "Gabriel Damon"
+        },
+        {
+          "id": "nm0001726",
+          "name": "Helen Shaver"
+        },
+        {
+          "id": "nm0259984",
+          "name": "Bill Erwin"
+        }
+      ]
+    },
+    {
+      "id": "tt8672856",
+      "title": "Tu Jhoothi Main Makkaar",
+      "fullTitle": "Tu Jhoothi Main Makkaar (2023)",
+      "year": "2023",
+      "releaseState": "08 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BNmZmYWFiYzAtY2RhMC00MDRiLWI1M2YtNzRkZGNmYTIwZDI4XkEyXkFqcGdeQXVyODE5NzE3OTE@._V1_Ratio0.6890_AL_.jpg",
+      "runtimeMins": "150",
+      "runtimeStr": "150 mins",
+      "plot": "Madness ensues when a 'player' in the world of romantic relationships finds a girl who's a worthy opponent, that believes love is a battle of wits.",
+      "contentRating": "12A",
+      "imDbRating": "6.7",
+      "imDbRatingCount": "1276",
+      "metacriticRating": "",
+      "genres": "Comedy, Romance",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Romance",
+          "value": "Romance"
+        }
+      ],
+      "directors": "Luv Ranjan, Rahul Mody, Anshul Sharma",
+      "directorList": [
+        {
+          "id": "nm3060331",
+          "name": "Luv Ranjan"
+        },
+        {
+          "id": "nm5303169",
+          "name": "Rahul Mody"
+        },
+        {
+          "id": "nm2395487",
+          "name": "Anshul Sharma"
+        }
+      ],
+      "stars": "Ranbir Kapoor, Shraddha Kapoor, Anubhav Singh Bassi, Dimple Kapadia",
+      "starList": [
+        {
+          "id": "nm1633541",
+          "name": "Ranbir Kapoor"
+        },
+        {
+          "id": "nm3601766",
+          "name": "Shraddha Kapoor"
+        },
+        {
+          "id": "nm11811624",
+          "name": "Anubhav Singh Bassi"
+        },
+        {
+          "id": "nm0438092",
+          "name": "Dimple Kapadia"
+        }
+      ]
+    },
+    {
+      "id": "tt13475220",
+      "title": "What We Do Next",
+      "fullTitle": "What We Do Next (2022)",
+      "year": "2022",
+      "releaseState": "14 Apr 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BOGRiMWFjMGYtOTBjMi00YTQ1LTk4Y2ItNGZiYmNhNDRlYmI5XkEyXkFqcGdeQXVyMjkwOTAyMDU@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "77",
+      "runtimeStr": "77 mins",
+      "plot": "When Elsa Mercado is released from prison after serving 16 years for killing her father, an NYC Councilwoman and corporate attorney are forced to grapple with their involvement in the original crime.",
+      "contentRating": "",
+      "imDbRating": "8.2",
+      "imDbRatingCount": "44",
+      "metacriticRating": "",
+      "genres": "Crime, Drama, Thriller",
+      "genreList": [
+        {
+          "key": "Crime",
+          "value": "Crime"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Stephen Belber",
+      "directorList": [
+        {
+          "id": "nm0067619",
+          "name": "Stephen Belber"
+        }
+      ],
+      "stars": "Michelle Veintimilla, Karen Pittman, Corey Stoll, Shannon Cogan",
+      "starList": [
+        {
+          "id": "nm5927737",
+          "name": "Michelle Veintimilla"
+        },
+        {
+          "id": "nm3204288",
+          "name": "Karen Pittman"
+        },
+        {
+          "id": "nm1015684",
+          "name": "Corey Stoll"
+        },
+        {
+          "id": "nm4192921",
+          "name": "Shannon Cogan"
+        }
+      ]
+    },
+    {
+      "id": "tt26427249",
+      "title": "The House of No Man",
+      "fullTitle": "The House of No Man (2023)",
+      "year": "2023",
+      "releaseState": "22 Jan 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTlmYTFkNTMtYWMyYy00NTdlLWEwZTctOWJlYzYzYmQ5OGJlXkEyXkFqcGdeQXVyNDc0Njc1NTY@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "102",
+      "runtimeStr": "102 mins",
+      "plot": "Mrs. Nu (Le Giang) is a domineering matriarch who runs her three-generational household the same way she runs her successful crab noodle soup stall. In short, she runs a tight ship in all ... See full summary",
+      "contentRating": "",
+      "imDbRating": "6.4",
+      "imDbRatingCount": "185",
+      "metacriticRating": "",
+      "genres": "Drama",
+      "genreList": [
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Tran Thanh",
+      "directorList": [
+        {
+          "id": "nm8328802",
+          "name": "Tran Thanh"
+        }
+      ],
+      "stars": "Huynh Uyen An, Le Giang, Song Luan, Ngoc Giau Nghe Si Uu Tu",
+      "starList": [
+        {
+          "id": "nm14491064",
+          "name": "Huynh Uyen An"
+        },
+        {
+          "id": "nm10703308",
+          "name": "Le Giang"
+        },
+        {
+          "id": "nm9227190",
+          "name": "Song Luan"
+        },
+        {
+          "id": "nm8531199",
+          "name": "Ngoc Giau Nghe Si Uu Tu"
+        }
+      ]
+    },
+    {
+      "id": "tt14071694",
+      "title": "Turn Every Page - The Adventures of Robert Caro and Robert Gottlieb",
+      "fullTitle": "Turn Every Page - The Adventures of Robert Caro and Robert Gottlieb (2022)",
+      "year": "2022",
+      "releaseState": "12 Jun 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BY2MwYjRiOGMtMDAzMC00ZThjLThhNDgtMjM0Y2EzYWE2OWM4XkEyXkFqcGdeQXVyMTQyODg5MjQw._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "112",
+      "runtimeStr": "112 mins",
+      "plot": "Follows the iconic Pulitzer Prize-winning author Robert Caro and his editor, the literary giant Robert Gottlieb, in this chronicle of a unique 50-year professional relationship.",
+      "contentRating": "PG",
+      "imDbRating": "8.4",
+      "imDbRatingCount": "108",
+      "metacriticRating": "81",
+      "genres": "Documentary",
+      "genreList": [
+        {
+          "key": "Documentary",
+          "value": "Documentary"
+        }
+      ],
+      "directors": "Lizzie Gottlieb",
+      "directorList": [
+        {
+          "id": "nm2066217",
+          "name": "Lizzie Gottlieb"
+        }
+      ],
+      "stars": "Robert A. Caro, Bill Clinton, Robert Gottlieb, Conan O'Brien",
+      "starList": [
+        {
+          "id": "nm0138935",
+          "name": "Robert A. Caro"
+        },
+        {
+          "id": "nm0001051",
+          "name": "Bill Clinton"
+        },
+        {
+          "id": "nm3339038",
+          "name": "Robert Gottlieb"
+        },
+        {
+          "id": "nm0005277",
+          "name": "Conan O'Brien"
+        }
+      ]
+    },
+    {
+      "id": "tt11273058",
+      "title": "The Spider",
+      "fullTitle": "The Spider (2022)",
+      "year": "2022",
+      "releaseState": "12 May 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BNDk1ZWY2NjEtNmQzZi00NGY1LTk4YmUtMDg1ZTJkNjU5YmIyXkEyXkFqcGdeQXVyMTI1OTkzMzQ5._V1_Ratio0.7464_AL_.jpg",
+      "runtimeMins": "130",
+      "runtimeStr": "130 mins",
+      "plot": "An action thriller that revolves around a dangerous drug dealer, who is able to manufacture new drugs and sells them but falls into many problems and is chased by the police.",
+      "contentRating": "15",
+      "imDbRating": "5",
+      "imDbRatingCount": "136",
+      "metacriticRating": "",
+      "genres": "Action, Drama, Thriller",
+      "genreList": [
+        {
+          "key": "Action",
+          "value": "Action"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        },
+        {
+          "key": "Thriller",
+          "value": "Thriller"
+        }
+      ],
+      "directors": "Ahmad Nader Galal",
+      "directorList": [
+        {
+          "id": "nm1671983",
+          "name": "Ahmad Nader Galal"
+        }
+      ],
+      "stars": "Ahmed el-Sakka, Dhafer L'Abidine, Mona Zaki, Mohamed Mamdouh",
+      "starList": [
+        {
+          "id": "nm1012570",
+          "name": "Ahmed el-Sakka"
+        },
+        {
+          "id": "nm1339304",
+          "name": "Dhafer L'Abidine"
+        },
+        {
+          "id": "nm1012534",
+          "name": "Mona Zaki"
+        },
+        {
+          "id": "nm4937378",
+          "name": "Mohamed Mamdouh"
+        }
+      ]
+    },
+    {
+      "id": "tt10646310",
+      "title": "Wings Over Water",
+      "fullTitle": "Wings Over Water (2022)",
+      "year": "2022",
+      "releaseState": "02 Jan 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BYTI0OTk5ZGQtOWNkZC00M2NkLTlkNjQtMTc0ZDM2ZGFjNjlmXkEyXkFqcGdeQXVyMTczMDYzMjA@._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "45",
+      "runtimeStr": "45 mins",
+      "plot": "A documentary filmed in stunning 3D high definition for IMAX. This film will showcase millions of migratory birds, the importance the wetlands of the upper midwest play in their lives, and ... See full summary",
+      "contentRating": "",
+      "imDbRating": "8.7",
+      "imDbRatingCount": "29",
+      "metacriticRating": "",
+      "genres": "Documentary",
+      "genreList": [
+        {
+          "key": "Documentary",
+          "value": "Documentary"
+        }
+      ],
+      "directors": "Andrew Young",
+      "directorList": [
+        {
+          "id": "nm0949255",
+          "name": "Andrew Young"
+        }
+      ],
+      "stars": "Michael Keaton",
+      "starList": [
+        {
+          "id": "nm0000474",
+          "name": "Michael Keaton"
+        }
+      ]
+    },
+    {
+      "id": "tt22814258",
+      "title": "The Next Morning",
+      "fullTitle": "The Next Morning (2022)",
+      "year": "2022",
+      "releaseState": "16 Dec 2022",
+      "image": "https://m.media-amazon.com/images/M/MV5BZWE2NzljYzEtNmU2MS00MzQxLWE1OWEtNmNiOGNhYTc5OTdjXkEyXkFqcGdeQXVyMTM0MTM3MjQy._V1_Ratio0.6699_AL_.jpg",
+      "runtimeMins": "109",
+      "runtimeStr": "109 mins",
+      "plot": "Children are similar to gods, so how do they become devils?",
+      "contentRating": "",
+      "imDbRating": "9.8",
+      "imDbRatingCount": "25",
+      "metacriticRating": "",
+      "genres": "Crime",
+      "genreList": [
+        {
+          "key": "Crime",
+          "value": "Crime"
+        }
+      ],
+      "directors": "Senthilkumar Alamuthu",
+      "directorList": [
+        {
+          "id": "nm13358286",
+          "name": "Senthilkumar Alamuthu"
+        }
+      ],
+      "stars": "Eram Ali, Susmita Banerjee, Kaakan Debnath, Mina Ghosh",
+      "starList": [
+        {
+          "id": "nm14252034",
+          "name": "Eram Ali"
+        },
+        {
+          "id": "nm14252033",
+          "name": "Susmita Banerjee"
+        },
+        {
+          "id": "nm14252031",
+          "name": "Kaakan Debnath"
+        },
+        {
+          "id": "nm14154377",
+          "name": "Mina Ghosh"
+        }
+      ]
+    },
+    {
+      "id": "tt26750250",
+      "title": "Mitran Da Naa Chalda",
+      "fullTitle": "Mitran Da Naa Chalda (2023)",
+      "year": "2023",
+      "releaseState": "08 Mar 2023",
+      "image": "https://m.media-amazon.com/images/M/MV5BOTdlNjk3MGYtMjE5NC00MGQzLTgyMjktZjA5MTkwMTQxNjg2XkEyXkFqcGdeQXVyMTUwMjM5Njk1._V1_Ratio0.7943_AL_.jpg",
+      "runtimeMins": "124",
+      "runtimeStr": "124 mins",
+      "plot": "An underdog guy who is always bullied during his childhood days because of his stammering. He dropped out of school in his early years, but he learned a lot about legal and court cases ... See full summary",
+      "contentRating": "",
+      "imDbRating": "10",
+      "imDbRatingCount": "6",
+      "metacriticRating": "",
+      "genres": "Comedy, Drama",
+      "genreList": [
+        {
+          "key": "Comedy",
+          "value": "Comedy"
+        },
+        {
+          "key": "Drama",
+          "value": "Drama"
+        }
+      ],
+      "directors": "Pankaj Batra",
+      "directorList": [
+        {
+          "id": "nm3870994",
+          "name": "Pankaj Batra"
+        }
+      ],
+      "stars": "Gippy Grewal, Tania, Raj Shoker, Renu Kaushal",
+      "starList": [
+        {
+          "id": "nm3993149",
+          "name": "Gippy Grewal"
+        },
+        {
+          "id": "nm10406540",
+          "name": "Tania"
+        },
+        {
+          "id": "nm12231305",
+          "name": "Raj Shoker"
+        },
+        {
+          "id": "nm13433104",
+          "name": "Renu Kaushal"
+        }
+      ]
+    }
+  ],
+  "errorMessage": ""
+}

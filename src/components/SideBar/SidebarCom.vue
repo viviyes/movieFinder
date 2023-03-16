@@ -7,6 +7,7 @@
     </router-link>
 
     <ul class="sidebar-buttons">
+      <!-- search button -->
       <li class="search-button">
         <router-link to="/search" active-class="active-link">
           <svg
@@ -28,6 +29,7 @@
         </router-link>
       </li>
 
+      <!-- recommend button -->
       <li class="recomend-button">
         <router-link to="/recomend" active-class="active-link">
           <svg
@@ -75,6 +77,21 @@
         </router-link>
       </li>
 
+      <li class="separator">
+        <svg
+          t="1678440937401"
+          class="icon"
+          viewBox="0 0 1024 1024"
+          version="1.1"
+          xmlns="http://www.w3.org/2000/svg"
+          p-id="22105"
+          width="55"
+        >
+          <path d="M63.6 489.6h896.7v44.8H63.6z" p-id="22106" fill="#515151" />
+        </svg>
+      </li>
+
+      <!-- register button -->
       <li class="register-button">
         <router-link to="/register" active-class="active-link">
           <svg
@@ -97,21 +114,8 @@
         </router-link>
       </li>
 
-      <li class="separator">
-        <svg
-          t="1678440937401"
-          class="icon"
-          viewBox="0 0 1024 1024"
-          version="1.1"
-          xmlns="http://www.w3.org/2000/svg"
-          p-id="22105"
-          width="55"
-        >
-          <path d="M63.6 489.6h896.7v44.8H63.6z" p-id="22106" fill="#515151" />
-        </svg>
-      </li>
 
-      <li class="wishlist-button">
+      <!-- <li class="wishlist-button">
         <router-link to="/wishlist" active-class="active-link">
           <svg
             t="1678446701998"
@@ -130,9 +134,9 @@
             />
           </svg>
         </router-link>
-      </li>
+      </li> -->
 
-      <li class="comment-button">
+      <!-- <li class="comment-button">
         <router-link to="/comment" active-class="active-link">
           <svg
             t="1678447131079"
@@ -151,9 +155,9 @@
             />
           </svg>
         </router-link>
-      </li>
+      </li> -->
 
-      <li class="banlist-button">
+      <!-- <li class="banlist-button">
         <router-link to="/banlist" active-class="active-link">
           <svg
             t="1678447429367"
@@ -173,7 +177,7 @@
             />
           </svg>
         </router-link>
-      </li>
+      </li> -->
 
       <li class="userinfo-button">
         <router-link to="/userinfo">
@@ -252,7 +256,7 @@ export default {}
     margin-top: -22px;
   }
   svg:hover path {
-    fill: #dd5341;
+    fill: #ec5c56;
   }
   .separator svg:hover path {
     fill: #515151;
@@ -267,7 +271,7 @@ export default {}
     transform: rotate(90deg);
   }
   .active-link svg path {
-    fill: #dd5341;
+    fill: #ec5c56;
   }
 }
 </style>
