@@ -12,10 +12,10 @@ import {defineAsyncComponent} from 'vue'
 // const router = useRouter()
 
 const CarouselCom = defineAsyncComponent(() =>
-  import('../components/MovieReco/CarouselCom.vue')
+  import('../components/HomePage/CarouselCom.vue')
 )
 const InTheater = defineAsyncComponent(() =>
-  import('../components/MovieReco/InTheater.vue')
+  import('../components/HomePage/InTheater.vue')
 )
 
 // import HotmovCom from '../components/HotMovies/HotmovCom.vue'

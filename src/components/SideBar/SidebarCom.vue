@@ -31,7 +31,7 @@
 
       <!-- recommend button -->
       <li class="recomend-button">
-        <router-link to="/recomend" active-class="active-link">
+        <router-link to="/top250TVs" active-class="active-link">
           <svg
             t="1678434938812"
             class="icon"
@@ -92,8 +92,27 @@
       </li>
 
       <!-- register button -->
-      <li class="register-button">
-        <router-link to="/register" active-class="active-link">
+      <li class="register-button" >
+        <router-link v-if="storedUsername" to="/userinfo" active-class="active-link">
+          <svg
+            t="1678435300022"
+            class="icon"
+            viewBox="0 0 1024 1024"
+            version="1.1"
+            xmlns="http://www.w3.org/2000/svg"
+            p-id="16022"
+            id="mx_n_1678435300022"
+            width="30"
+            height="30"
+          >
+            <path
+              d="M512 78.769231C272.541538 78.769231 78.769231 272.541538 78.769231 512c0 115.003077 44.898462 219.372308 117.76 296.96 25.6 27.175385 55.138462 51.2 87.04 71.286154C349.735385 921.6 428.110769 945.230769 512 945.230769s162.264615-24.024615 228.430769-64.984615c31.901538-20.086154 61.44-43.716923 87.04-71.286154 72.861538-77.587692 117.76-181.956923 117.76-296.96 0-239.458462-193.772308-433.230769-433.230769-433.230769z m0 771.938461c-77.587692 0-149.267692-26.387692-206.375385-70.498461 36.627692-77.193846 115.396923-130.363077 206.375385-130.363077s169.747692 53.563077 206.375385 130.363077C661.267692 824.32 589.587692 850.707692 512 850.707692z m-82.707692-378.092307c0-45.686154 37.021538-82.707692 82.707692-82.707693s82.707692 37.021538 82.707692 82.707693-37.021538 82.707692-82.707692 82.707692-82.707692-37.021538-82.707692-82.707692z m357.612307 236.701538c-33.083077-53.563077-81.132308-96.886154-138.633846-123.667692 25.6-30.72 40.96-70.104615 40.96-113.033846 0-97.673846-79.556923-177.230769-177.230769-177.23077s-177.230769 79.556923-177.230769 177.23077c0 42.929231 15.36 82.313846 40.96 113.033846-57.501538 26.781538-105.550769 70.104615-138.633846 123.667692C196.923077 653.784615 173.292308 585.649231 173.292308 512c0-186.683077 152.024615-338.707692 338.707692-338.707692s338.707692 152.024615 338.707692 338.707692c0 73.649231-23.630769 141.784615-63.803077 197.316923z"
+              fill="#ffffff"
+              p-id="16023"
+            />
+          </svg>
+        </router-link>
+        <router-link v-else to="/logindefault" active-class="active-link">
           <svg
             t="1678435300022"
             class="icon"
@@ -114,7 +133,6 @@
         </router-link>
       </li>
 
-
       <!-- <li class="wishlist-button">
         <router-link to="/wishlist" active-class="active-link">
           <svg
@@ -134,7 +152,7 @@
             />
           </svg>
         </router-link>
-      </li> -->
+      </li>-->
 
       <!-- <li class="comment-button">
         <router-link to="/comment" active-class="active-link">
@@ -155,7 +173,7 @@
             />
           </svg>
         </router-link>
-      </li> -->
+      </li>-->
 
       <!-- <li class="banlist-button">
         <router-link to="/banlist" active-class="active-link">
@@ -177,9 +195,9 @@
             />
           </svg>
         </router-link>
-      </li> -->
+      </li>-->
 
-      <li class="userinfo-button">
+      <!-- <li class="userinfo-button">
         <router-link to="/userinfo">
           <svg
             t="1678447833639"
@@ -208,13 +226,27 @@
             />
           </svg>
         </router-link>
-      </li>
+      </li> -->
     </ul>
   </div>
 </template>
 
 <script>
-export default {}
+import { inject,computed,onMounted ,ref} from 'vue'
+import { useStore } from 'vuex';
+export default {
+  setup() {
+    // const storedUsername = ref('');
+    // onMounted(()=>{
+    //   storedUsername.value = localStorage.getItem('username')
+    // })
+    const store = useStore();
+    const storedUsername = computed(() => store.state.profile.isLogin);
+    return {
+      storedUsername,
+    }
+  },
+}
 </script>
 
 <style lang="less" scoped>
@@ -265,7 +297,7 @@ export default {}
     fill: #fff;
   }
   .userinfo-button svg {
-    transition: all .5s;
+    transition: all 0.5s;
   }
   .userinfo-button svg:hover {
     transform: rotate(90deg);

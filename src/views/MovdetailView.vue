@@ -4,7 +4,7 @@
     <div class="flex relative my-movinfo">
       <img :src="detailList.image" alt class="rounded-2xl my-imgheight" />
       <div class="ml-20">
-        <h1 class="text-8xl font-semibold">{{detailList.title}}</h1>
+        <h1 class="text-8xl font-semibold">{{detailList.fullTitle}}</h1>
         <!-- the role of stars -->
         <div class="text-4xl mt-6 flex items-center">
           <span class="mr-3">
@@ -33,7 +33,7 @@
           <span class="mx-5 text-gray-400">|</span>
           <span>{{detailList.runtimeStr}}</span>
         </div>
-        <!-- the role of countries -->
+        <!-- the role of countries and languages -->
         <div class="text-4xl mt-6 flex items-center">
           <span class="mr-3">
             <span class="text-gray-500">Countries:</span>
@@ -44,15 +44,19 @@
             <span class="text-gray-500">Language:</span>
             {{detailList.languages}}
           </span>
-          <!-- <span class="mx-5 text-gray-400">|</span>
-          <span>
-            <span class="text-gray-500">Length:</span> {{detailList.runtimeStr}}
-          </span>-->
         </div>
         <!-- The director -->
         <div class="text-4xl mt-20 flex">
           <span class="text-gray-500 mr-3">Directors:</span>
-          {{detailList.directors}}
+          <ul class="my-director-ul">
+            <li
+              class="my-director"
+              v-for="(director, index) in detailList.directorList"
+              :key="index"
+            >
+              <span @click="toDirector(director.id)">{{director.name}}</span>
+            </li>
+          </ul>
         </div>
         <!-- The awards -->
         <!-- <div class="text-4xl mt-6 flex">
@@ -67,8 +71,10 @@
         <!-- Buttons -->
         <div class="mt-20 ml-40 absolute my-infobuttons">
           <!-- add to wishlist button -->
-          <button class="my-button-wishlist">
+          <button class="my-button-wishlist" @click="addWishlist">
+            <!-- 未加入收藏夹的svg -->
             <svg
+              v-if="toggleWish"
               t="1678708914663"
               class="inline icon"
               viewBox="0 0 1024 1024"
@@ -95,30 +101,57 @@
                 p-id="9709"
               />
             </svg>
-            Wish List
-          </button>
-          <!-- add a review button -->
-          <button class="ml-20 my-button-wishlist">
+            <!-- 加入收藏夹的svg -->
             <svg
-              t="1678709135419"
-              class="inline mr-3 icon"
+              v-else
+              t="1681047346226"
+              class="inline icon"
               viewBox="0 0 1024 1024"
               version="1.1"
               xmlns="http://www.w3.org/2000/svg"
-              p-id="11525"
-              width="26"
-              height="26"
+              p-id="2393"
+              width="32"
+              height="32"
             >
               <path
-                d="M552.83712 821.8112a25.6 25.6 0 0 0 25.6 25.6h389.18144c14.14144 0 25.6-11.45856 25.6-25.6s-11.45856-25.6-25.6-25.6h-389.18144a25.6 25.6 0 0 0-25.6 25.6z m414.78144 113.13152H393.48224c-14.14144 0-25.6 11.45856-25.6 25.6s11.45856 25.6 25.6 25.6h574.13632c14.14144 0 25.6-11.45856 25.6-25.6s-11.45856-25.6-25.6-25.6zM412.64128 840.96c0.29696-0.3072 0.512-0.6656 0.79872-0.99328 0.64512-0.59392 1.37216-1.18784 1.95584-1.78176l410.66496-410.65472c0.01024 0 0.02048-0.01024 0.03072-0.02048l0.02048-0.03072 76.58496-76.58496c32.12288-32.12288 49.8176-74.83392 49.8176-120.25856s-17.70496-88.13568-49.8176-120.25856l-22.70208-22.70208c-32.12288-32.13312-74.84416-49.8176-120.25856-49.8176s-88.12544 17.69472-120.25856 49.8176l-487.30112 487.31136c-0.58368 0.57344-1.14688 1.30048-1.72032 1.91488-0.32768 0.29696-0.70656 0.52224-1.03424 0.83968a25.8048 25.8048 0 0 0-2.75456 3.35872l-0.27648 0.33792c-0.09216 0.14336-0.21504 0.26624-0.29696 0.4096-57.78432 71.69024-109.01504 329.3184-114.85184 359.424a25.60512 25.60512 0 0 0 31.21152 29.73696c28.98944-7.09632 278.528-69.39648 347.38176-127.77472 0.96256-0.7168 1.93536-1.40288 2.80576-2.27328z m-208.90624-245.11488l377.25184-377.25184 190.80192 190.8224-377.2416 377.2416-190.81216-190.81216z m471.94112-471.9616c22.45632-22.44608 52.30592-34.816 84.06016-34.816s61.60384 12.36992 84.04992 34.816l22.71232 22.71232c22.44608 22.44608 34.816 52.29568 34.816 84.04992s-12.36992 61.60384-34.816 84.04992l-58.5216 58.5216-190.80192-190.8224 58.50112-58.51136zM171.73504 636.25216l182.85568 182.86592c-55.66464 30.9248-174.42816 68.096-264.93952 92.09856 20.16256-94.13632 52.6848-217.86624 82.08384-274.96448z"
-                fill="#ffffff"
-                p-id="11526"
+                d="M964.693333 229.333333a55.466667 55.466667 0 0 1 0 78.08L472.106667 794.666667a56.533333 56.533333 0 0 1-33.92 16h-7.466667a55.253333 55.253333 0 0 1-37.546667-16.213334L59.093333 464.853333a55.253333 55.253333 0 0 1 0-77.866666 55.893333 55.893333 0 0 1 78.933334 0l294.4 289.706666 453.333333-448a56.32 56.32 0 0 1 78.933333 0.64z"
+                fill="#e6e6e6"
+                p-id="2394"
               />
             </svg>
-            My Review
+            Wish List
+          </button>
+          <!-- play trailder -->
+          <button class="ml-20 my-button-wishlist" @click="getTrailer">
+            <svg
+              t="1680486809082"
+              class="inline icon"
+              viewBox="0 0 1024 1024"
+              version="1.1"
+              xmlns="http://www.w3.org/2000/svg"
+              p-id="7666"
+              width="29"
+              height="29"
+            >
+              <path
+                d="M423.687947 757.47897a100.195631 100.195631 0 0 1-100.195631-101.197587V366.716009a100.195631 100.195631 0 0 1 153.299316-85.166286l232.453863 145.283665a100.195631 100.195631 0 0 1 0 170.332573L476.791632 741.447669a100.195631 100.195631 0 0 1-52.101729 15.029345z m0-410.802087a21.041083 21.041083 0 0 0-10.019563 3.005869 20.039126 20.039126 0 0 0-10.019563 17.033257v289.565374a20.039126 20.039126 0 0 0 31.060646 17.033257l232.453863-145.283665a20.039126 20.039126 0 0 0 0-34.066514L433.70751 349.682752a19.03717 19.03717 0 0 0-10.019563-4.007825z"
+                fill="#e6e6e6"
+                p-id="7667"
+              />
+              <path
+                d="M512.862059 1023.999349A511.999674 511.999674 0 0 1 313.472753 40.078252a511.999674 511.999674 0 0 1 398.778611 942.840888 508.993805 508.993805 0 0 1-199.389305 41.080209z m0-943.842844C274.396457 80.156505 81.018889 273.534073 81.018889 511.999674s193.377568 431.84317 431.84317 431.84317 431.84317-194.379524 431.843169-431.84317S750.325704 80.156505 512.862059 80.156505z"
+                fill="#e6e6e6"
+                p-id="7668"
+              />
+            </svg>
+            Play Trailer
           </button>
           <!-- share button -->
-          <button class="float-right mr-10 mt-3 absolute my-button-share">
+          <button
+            class="float-right mr-10 mt-3 absolute my-button-share"
+            v-popover="popoverRef"
+            v-click-outside="onClickOutside"
+          >
             <svg
               t="1678709578048"
               class="icon"
@@ -138,38 +171,114 @@
           </button>
         </div>
       </div>
+      <!-- 预告片弹窗开始 -->
+      <v-dialog v-model="showDialog" @v-click-outside="closeTrailer">
+        <iframe
+          class="youtube"
+          v-if="trailerState.trailerUrl"
+          :src="trailerState.trailerUrl"
+          width="560"
+          height="315"
+          frameborder="0"
+        ></iframe>
+      </v-dialog>
+      <!-- 预告片弹窗结束 -->
+      <!-- 分享弹窗开始 -->
+      <el-popover ref="popoverRef" trigger="click" title="Share" virtual-triggering persistent>
+        <div class="share-svg">
+          <svg
+            t="1681730506827"
+            class="icon"
+            viewBox="0 0 1024 1024"
+            version="1.1"
+            xmlns="http://www.w3.org/2000/svg"
+            p-id="2734"
+            id="mx_n_1681730506828"
+            width="32"
+            height="32"
+            @click="toTwitter"
+          >
+            <path
+              d="M1024 512c0-282.763636-229.236364-512-512-512C229.236364 0 0 229.236364 0 512s229.236364 512 512 512C794.763636 1024 1024 794.763636 1024 512zM236.311273 693.946182c8.843636 1.117091 17.873455 1.722182 26.996364 1.722182 53.015273 0.093091 101.794909-19.037091 140.474182-51.153455-49.524364-1.163636-91.275636-36.165818-105.658182-84.200727 6.888727 1.442909 14.010182 2.280727 21.271273 2.327273 10.333091 0.046545 20.293818-1.349818 29.789091-4.049455-51.758545-11.450182-90.763636-60.555636-90.763636-119.063273 0-0.512 0-1.024 0-1.536 15.266909 9.216 32.674909 14.801455 51.246545 15.639273C279.365818 431.709091 259.397818 394.472727 259.397818 352.581818c0-22.155636 5.585455-42.821818 15.313455-60.509091 55.808 73.774545 139.170909 122.740364 233.146182 128.837818-1.954909-8.797091-2.932364-17.966545-2.932364-27.322182 0-66.141091 50.641455-118.923636 113.105455-117.899636 32.535273 0.558545 61.952 15.499636 82.571636 38.958545 25.786182-4.933818 49.989818-14.429091 71.819636-27.694545-8.424727 27.601455-26.391273 50.594909-49.757091 64.977455 22.900364-2.56 44.683636-8.610909 64.977455-17.780364-15.173818 23.598545-34.350545 44.218182-56.459636 60.695273 0.232727 5.12 0.325818 10.24 0.325818 15.36 0 157.044364-113.803636 338.152727-321.861818 338.059636C345.832727 748.311273 286.347636 728.296727 236.311273 693.946182z"
+              p-id="2735"
+            />
+          </svg>
+          <svg
+            t="1681730535261"
+            class="icon"
+            viewBox="0 0 1024 1024"
+            version="1.1"
+            xmlns="http://www.w3.org/2000/svg"
+            p-id="3640"
+            width="32"
+            height="32"
+            @click="toFacebook"
+          >
+            <path
+              d="M1024 512c0-282.763636-229.236364-512-512-512C229.236364 0 0 229.236364 0 512s229.236364 512 512 512C794.763636 1024 1024 794.763636 1024 512zM374.504727 512 374.504727 414.021818l60.043636 0L434.548364 354.769455c0-79.918545 23.877818-137.495273 111.383273-137.495273l104.075636 0 0 97.745455-73.262545 0c-36.724364 0-45.056 24.389818-45.056 49.943273l0 49.058909 112.919273 0L629.201455 512l-97.512727 0 0 295.517091L434.548364 807.517091 434.548364 512 374.504727 512z"
+              p-id="3641"
+            />
+          </svg>
+          <svg
+            t="1681740594756"
+            class="icon"
+            viewBox="0 0 1024 1024"
+            version="1.1"
+            xmlns="http://www.w3.org/2000/svg"
+            p-id="4319"
+            width="32"
+            height="32"
+            @click="toTelegram"
+          >
+            <path
+              d="M512 16C238 16 16 238 16 512s222 496 496 496 496-222 496-496S786 16 512 16z m243.6 339.8l-81.4 383.6c-6 27.2-22.2 33.8-44.8 21l-124-91.4-59.8 57.6c-6.6 6.6-12.2 12.2-25 12.2l8.8-126.2 229.8-207.6c10-8.8-2.2-13.8-15.4-5l-284 178.8-122.4-38.2c-26.6-8.4-27.2-26.6 5.6-39.4l478.2-184.4c22.2-8 41.6 5.4 34.4 39z"
+              p-id="4320"
+            />
+          </svg>
+        </div>
+      </el-popover>
+      <!-- 分享弹窗结束 -->
     </div>
     <hr class="my-20" />
-    <!-- Cast part start-->
+    <!-- Cast part start注释开始 连接API放开-->
     <div class="movieCast">
       <h1 class="text-white text-7xl font-semibold mb-12">Cast</h1>
       <el-scrollbar class="my-castpart">
         <ul class="scrollbar-flex-content flex items-start">
           <li
-            v-for="(actor,index) in actorList"
+            v-for="(actor,index) in detailList.actorList"
             :key="index"
             v-show="index<10"
             class="scrollbar-demo-item flex-col"
           >
-            <img :src="actor.image" class="my-cast-img hover:opacity-75 transition ease-in-out" alt />
+            <img
+              :src="actor.image"
+              class="my-cast-img hover:opacity-75 transition ease-in-out"
+              @click="toDirector(actor.id)"
+            />
             <span class="text-white text-4xl mt-5">{{actor.name}}</span>
             <span class="text-white text-4xl mt-2">({{actor.asCharacter}})</span>
           </li>
         </ul>
       </el-scrollbar>
     </div>
-    <!-- Cast part end-->
-    <!-- Similar part start -->
+    <!-- Cast part end注释结束-->
+    <!-- Similar part start注释开始 连接API放开-->
     <div class="movSimilar">
       <h1 class="text-white text-7xl font-semibold mb-12 mt-20">Related</h1>
       <el-scrollbar class="my-similarpart">
         <ul class="scrollbar-flex-content">
           <li
-            v-for="(similar,index) in similarList"
+            v-for="(similar,index) in detailList.similars"
             :key="index"
             class="scrollbar-demo-item2 flex-col"
           >
-            <img :src="similar.image" class="hover:opacity-75 transition ease-in-out" alt />
+            <img
+              :src="similar.image"
+              class="hover:opacity-75 transition ease-in-out"
+              @click="toDetail(similar.id)"
+              alt
+            />
             <div class="my-similar-div mt-5">
               <span class="text-white text-4xl mx-3 float-left my-similar-title">{{similar.title}}</span>
               <span class="text-3xl mx-3 mr-5 float-right text-yellow-400">{{similar.imDbRating}}</span>
@@ -178,37 +287,85 @@
         </ul>
       </el-scrollbar>
     </div>
-    <!-- Similar part end -->
+    <!-- Similar part end注释结束-->
 
-    <!-- review part start -->
+    <!-- review part start 注释开始 -->
     <div class="my-commentPart">
       <h1 class="text-white text-7xl font-semibold mb-12 mt-20">Review</h1>
-      <el-input
-        v-model="textarea"
-        maxlength="30"
-        placeholder="Please input"
-        show-word-limit
-        type="textarea"
-      />
-      <button class="my-button-submit">Submit</button>
+      <!-- star rating -->
+      <div class="demo-rate-block">
+        <el-rate v-model="value" size="small" clearable :colors="colors" allow-half />
+        <span class="rateText">{{value*2}}</span>
+      </div>
+      <!-- comment textarea -->
+      <form @submit.prevent="addComment">
+        <el-input
+          v-model="state.commentText"
+          maxlength="500"
+          placeholder="Please input"
+          show-word-limit
+          type="textarea"
+          clearable
+        />
+        <button class="my-button-submit">Submit</button>
+      </form>
+
+      <!-- comment list -->
+      <ul class="mt-36">
+        <transition-group name="list" tag="ul">
+          <li class="my-comList" v-for="(comment, index) in state.comments" :key="index">
+            <img class="avator" :src="comment.image_url" alt />
+            <div class="com_usertext">
+              <small v-if="state.user_id==comment.user_id">{{ comment.user_name }}</small>
+              <small
+                v-if="state.user_id!=comment.user_id"
+                class="my-comment-name"
+                @click="toOtherWishList(comment.id)"
+              >{{ comment.user_name }}</small>
+              <span>{{comment.imDbRating}}</span>
+              <p class="my-comment-text">{{ comment.comment }}</p>
+            </div>
+            <div
+              class="deletdiv"
+              v-if="state.user_id==comment.user_id"
+              @click="deleteCom(index)"
+            >Delete</div>
+            <div
+              class="bandiv"
+              v-if="state.user_id!=comment.user_id"
+              @click="banCom(index, comment.user_id)"
+            >Ban</div>
+          </li>
+        </transition-group>
+      </ul>
     </div>
-    <!-- review part end -->
+    <!-- review part end 注释结束-->
   </div>
 </template>
 
 
 
 <script>
-import { ref, onMounted } from 'vue'
+import {
+  ref,
+  unref,
+  onMounted,
+  reactive,
+  inject,
+  watch,
+  onBeforeUnmount,
+} from 'vue'
 import axios from 'axios'
-
+import { ElNotification } from 'element-plus'
+import { useStore } from 'vuex'
 import { useRouter } from 'vue-router'
+import { ClickOutside as vClickOutside } from 'element-plus'
 
 export default {
   name: 'MovdetailView',
   components: {},
   setup() {
-    const detailList = ref({
+    const detailList1 = ref({
       id: 'tt1375666',
       title: 'Inception',
       originalTitle: '',
@@ -552,42 +709,492 @@ export default {
       tvEpisodeInfo: null,
       errorMessage: '',
     })
-    const actorList = ref([])
-    const similarList = ref([])
-    const textarea = ref('')
-    const text = ref('')
+
+    const directorList = ref([
+      { id: 'nm0634240', name: 'Christopher Nolan' },
+      { id: 'nm0634241', name: 'Christopher Nolan1' },
+      { id: 'nm0634242', name: 'Christopher Nolan2' },
+      // { id: 'nm0634243', name: 'Christopher Nolan3' },
+    ])
+
+    let user = JSON.parse(localStorage.getItem('user'))
+
     const movieId = ref('')
+
+    // 更换wish list的svg
+    const toggleWish = ref()
+
+    const router = useRouter()
+    // 跳转到编剧页面
+    function toDirector(id) {
+      console.log('This is director id:', id)
+      router.push({
+        name: 'director',
+        params: { id: id },
+      })
+    }
+
+    // rating part start
+    //这个value是rating的value
+    const value = ref(null)
+    const colors = ref(['#99A9BF', '#F7BA2A', '#FF9900']) // same as { 2: '#99A9BF', 4: { value: '#F7BA2A', excluded: true }, 5: '#FF9900' }
+    // rating part end
+
+    //评论区部分
+    const state = reactive({
+      comments: [],
+      commentText: '',
+      avator: '',
+      user_id: '',
+      user_name: '',
+    })
+
+    // 这是添加评论的事件
+    function addComment() {
+      let newV = value.value * 2
+
+      if (state.user_id == '') {
+        ElNotification({
+          title: 'Warning',
+          message: 'You have to log in first!',
+          type: 'warning',
+        })
+      } else {
+        if (newV == 0 || state.commentText == '') {
+          console.log('未输入任何信息，不允许提交！')
+          ElNotification({
+            title: 'Warning',
+            message: 'You have to both rate and comment!',
+            type: 'warning',
+          })
+        } else {
+          console.log('不为空')
+          let newComment = {
+            comment: state.commentText,
+            user_name: state.user_name,
+            image_url: state.avator,
+            imDbRating: newV,
+            user_id: state.user_id,
+          }
+          state.comments.unshift(newComment)
+
+          try {
+            // 发送上传请求
+            axios
+              .post('/moapi/comment/add_comment', {
+                // 在这里传递需要提交的数据
+                comment: state.commentText,
+                movie_id: movieId.value,
+                user_id: state.user_id,
+                imDbRating: newV,
+              })
+              .then((res) => {
+                console.log('这是res:', res.data)
+                ElNotification({
+                  title: 'Success!',
+                  message: 'Comment success!',
+                  type: 'success',
+                })
+              })
+          } catch (error) {
+            console.error(error)
+          }
+          state.commentText = ''
+          value.value = 0
+        }
+      }
+    }
+
+    // 链接API就把下面的打开的开始部分
+    // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👇
+    const detailList = ref({
+      image: '',
+      fullTitle: '',
+      countries: '',
+      languages: '',
+
+      plot: '',
+      imDbRating: '',
+      genres: '',
+      releaseDate: '',
+      runtimeStr: '',
+      actorList: [],
+      directorList: [],
+      similars: [],
+    })
+
+
+
+    const videoUrl = ref('')
+    const text = ref('')
+    const trailerState = reactive({
+      trailerUrl: null,
+      imdbId: null,
+    })
+    const showDialog = ref(false)
+
+    // 跳转到对应的movdetail页面
+    function toDetail(id) {
+      console.log('loggggg', id)
+
+      router.push({
+        name: 'movdetail',
+        params: { id: id },
+      })
+    }
+
+    // 关闭预告片事件
+    function closeTrailer() {
+      showDialog.value = false
+      showShare.value = false
+      console.log(showDialog)
+    }
+    // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👆
+
     onMounted(() => {
+      const store = useStore()
       const $router = useRouter()
       movieId.value = $router.currentRoute.value.params.id
+      state.user_id = user ? user.id : ''
+      state.user_name = user ? user.user_name : ''
+      state.avator = user ? user.image_url : ''
       console.log('$router:', movieId.value)
+      console.log('这是user:', user)
+      // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👇
       axios
         .get('https://imdb-api.com/en/API/Title/k_4zq1ilzi/' + movieId.value)
         .then((result) => {
-          detailList.value = result.data
-          // console.log('reslut',detailList.value);
-          // console.log('actorList1',detailList.value.actorList);
-          // console.log('similars1',detailList.value.similars);
-          detailList.value.actorList.forEach((element) => {
-            actorList.value.push(element)
+          detailList.value.fullTitle = result.data.fullTitle
+          detailList.value.countries = result.data.countries
+          detailList.value.languages = result.data.languages
+          detailList.value.plot = result.data.plot
+          detailList.value.image = result.data.image
+          detailList.value.imDbRating = result.data.imDbRating
+          detailList.value.genres = result.data.genres
+          detailList.value.releaseDate = result.data.releaseDate
+          detailList.value.runtimeStr = result.data.runtimeStr
+          detailList.value.awards = result.data.awards
+
+
+          result.data.actorList.forEach((element) => {
+            detailList.value.actorList.push(element)
           })
-          detailList.value.similars.forEach((element) => {
-            similarList.value.push(element)
+          result.data.similars.forEach((element) => {
+            detailList.value.similars.push(element)
           })
+
+          result.data.directorList.forEach((element) => {
+            detailList.value.directorList.push(element)
+          })
+
+
+          // 关于传history的axios
+          let isLogin = store.getters['getLogin']
+          console.log('islogin', isLogin)
+          if (isLogin) {
+            let moviedetail = result.data
+            moviedetail.user_id = user.id
+            moviedetail.movie_id = moviedetail.id
+            console.log('detail', moviedetail)
+            axios
+              .post('/moapi/user_edit/add_history', moviedetail)
+              .then((res) => {
+                console.log('这里是传history的result', res)
+              })
+          }
         })
-      //     // console.log('api',apiList);
+      // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👆
 
-      // console.log('value', detailList.value) 【this is for try】
+      // 关于评论的axios
+      axios
+        .get(
+          '/moapi/comment/show_comment' +
+            `?user_id=` +
+            state.user_id +
+            `&movie_id=` +
+            movieId.value
+        )
+        .then((result) => {
+          if (result.data.comments.length > 0) {
+            result.data.comments.forEach((item) => {
+              state.comments.unshift(item)
+            })
+            console.log('这是展示评论的result:', result)
+            console.log('这是state.comments:', state.comments)
+          }
+        })
 
-      // console.log('actorList2',actorList.value);
-      // console.log('similars2',similarList.value);
+      // 关于展示此电影是否被收藏的状态
+      axios
+        .get(
+          '/moapi/user_edit/like_or_not' +
+            `?user_id=` +
+            state.user_id +
+            `&movie_id=` +
+            movieId.value
+        )
+        .then((result) => {
+          console.log('此电影是否被收藏？', result.data.message)
+          if (result.data.message == 'success') {
+            console.log('此电影已被收藏')
+            toggleWish.value = false
+            console.log('towish', toggleWish)
+          } else {
+            console.log('此电影未被收藏')
+            toggleWish.value = true
+          }
+        })
+
+      // 关闭弹窗1
+      document.addEventListener('click', bodyCloseMenus)
     })
+
+    // // 关闭弹窗2
+    const bodyCloseMenus = () => {
+      if (trailerState.trailerUrl != null) {
+        trailerState.trailerUrl = null
+      }
+    }
+
+    // 关闭弹窗3
+    onBeforeUnmount(() => {
+      document.removeEventListener('click', bodyCloseMenus)
+    })
+
+    // 获取预告片的api
+    const getTrailer = async () => {
+      trailerState.imdbId = movieId.value
+      console.log('getTrailer', trailerState.imdbId)
+      try {
+        const response = await axios.get(
+          `https://imdb-api.com/en/API/YouTubeTrailer/k_4zq1ilzi/${trailerState.imdbId}`
+        )
+        if (response.data.videoUrl) {
+          let urlList = response.data.videoUrl.split('watch?v=')
+          let pre_url = urlList[0]
+          let key = urlList[1]
+          // console.log('获取预告片pre_url',pre_url);
+          // console.log(key);
+          let new_url = pre_url + 'embed/' + key
+          console.log(new_url)
+          trailerState.trailerUrl = new_url
+          showDialog.value = true
+        }
+      } catch (error) {
+        console.error('ero', error)
+      }
+    }
+
+    // 关于分享电影的事件
+    const buttonRef = ref()
+    const popoverRef = ref()
+    const onClickOutside = () => {
+      unref(popoverRef).popperRef?.delayHide?.()
+    }
+    function toTwitter() {
+      let text = 'I found a great movie in MarSee! Come to see more!'
+      let twitterURL = ''
+      twitterURL =
+        'https://twitter.com/intent/tweet?text=' +
+        text +
+        '&url=' +
+        window.location.href
+      console.log('url', twitterURL)
+      window.open(twitterURL)
+    }
+    function toFacebook() {
+      let text = 'MarSee!'
+
+      let faceBookURL = 'https://www.facebook.com/sharer.php?t='
+      let local = window.location.href
+      faceBookURL = faceBookURL + text + '&u=' + local
+      console.log('url', faceBookURL)
+      window.open(faceBookURL)
+    }
+    function toTelegram() {
+      let text = 'I found a great movie in MarSee! Come to see more!'
+      let faceBookURL = ''
+      faceBookURL =
+        'https://t.me/share/url?url=' +
+        window.location.href +
+        '&text=' +
+        text +
+        '&to='
+      console.log('url', faceBookURL)
+      window.open(faceBookURL)
+    }
+
+    // 关于删除评论的axios
+    const deleteCom = (index) => {
+      if (state.user_id == '') {
+        ElNotification({
+          title: 'Warning',
+          message: 'You have to log in first!',
+          type: 'warning',
+        })
+      } else {
+        try {
+          axios
+            .get(
+              '/moapi/comment/delete_comment' +
+                `?user_id=` +
+                state.user_id +
+                `&movie_id=` +
+                movieId.value
+            )
+            .then((result) => {
+              console.log('这是删除评论的result:', result)
+              state.comments.splice(index, 1)
+              if (result.data.message == 'success') {
+                ElNotification({
+                  title: 'Success',
+                  message: 'Delete the comment success!',
+                  type: 'success',
+                })
+              }
+            })
+        } catch (error) {
+          console.error(error)
+        }
+      }
+    }
+
+    // 关于添加ban user的axios
+    const banCom = (index, banId) => {
+      if (state.user_id == '') {
+        ElNotification({
+          title: 'Warning',
+          message: 'You have to log in first!',
+          type: 'warning',
+        })
+      } else {
+        console.log('banid', banId)
+        try {
+          axios
+            .get(
+              '/moapi/comment/add_banned_list' +
+                `?user_id=` +
+                state.user_id +
+                `&banned_user_id=` +
+                banId
+            )
+            .then((result) => {
+              console.log('这是添加ban的result:', result)
+              let res = state.comments.filter((item) => {
+                return item.user_id != banId
+              })
+              state.comments = res
+              console.log('new common', res)
+              console.log('new comments', state.comments)
+
+              // state.comments.splice(index, 1)
+              if (result.data.message == 'success') {
+                ElNotification({
+                  title: 'Success',
+                  message: 'Ban the user success!',
+                  type: 'success',
+                })
+              }
+            })
+        } catch (error) {
+          console.error(error)
+        }
+      }
+    }
+
+    // 跳转到其他人的wishlist页面
+    function toOtherWishList(id) {
+      console.log('loggggg', id)
+
+      router.push({
+        name: 'otherWishList',
+        params: { id: id },
+      })
+    }
+
+    // 关于添加到收藏夹的axios
+    const addWishlist = async () => {
+      if (state.user_id == '') {
+        ElNotification({
+          title: 'Warning',
+          message: 'You have to log in first!',
+          type: 'warning',
+        })
+      } else {
+        console.log('toggleWish:', toggleWish)
+        if (toggleWish.value) {
+          try {
+            const wishlist = await axios.get(
+              '/moapi/user_edit/add_liked_list' +
+                `?user_id=` +
+                state.user_id +
+                `&movie_id=` +
+                movieId.value
+            )
+            if (wishlist.status == 200) {
+              ElNotification({
+                title: 'Add Success',
+                message: 'Add to wish list success!',
+                type: 'success',
+              })
+            }
+          } catch (error) {
+            console.error('ero', error)
+          }
+        } else {
+          try {
+            const wishlist = await axios.get(
+              '/moapi/user_edit/delete_liked_list' +
+                `?user_id=` +
+                state.user_id +
+                `&movie_id=` +
+                movieId.value
+            )
+            if (wishlist.status == 200) {
+              ElNotification({
+                title: 'Remove Success',
+                message: 'Remove from wish list success!',
+                type: 'success',
+              })
+            }
+          } catch (error) {
+            console.error('ero', error)
+          }
+        }
+        toggleWish.value = !toggleWish.value
+      }
+    }
+
+    // 链接API就把下面的打开的结束部分
+
     return {
       detailList,
-      actorList,
-      similarList,
-      textarea,
+      toDirector,
+      value,
+      colors,
+      state,
+      addComment,
+      addWishlist,
+      toggleWish,
+      deleteCom,
+      banCom,
+      directorList,
+      toDirector,
+
+      detailList,
+      videoUrl,
       text,
+      toDetail,
+      trailerState,
+      getTrailer,
+      closeTrailer,
+      buttonRef,
+      popoverRef,
+      onClickOutside,
+      toTwitter,
+      toFacebook,
+      toTelegram,
+      toOtherWishList,
     }
   },
 }
@@ -602,10 +1209,18 @@ span {
   height: 500px;
 }
 .my-button-share {
-  right: -300px;
+  position: absolute;
+  right: 0px;
 }
 .my-infobuttons {
+  width: 60%;
+  // background-color: pink;
   bottom: 0;
+}
+.shareDiv {
+  width: 300px;
+  height: 300px;
+  background-color: pink;
 }
 .my-button-wishlist {
   width: 180px;
@@ -630,6 +1245,28 @@ hr {
   height: 1px;
   background-color: rgb(81, 80, 78);
   border: none;
+}
+// 导演样式
+.my-director-ul {
+  display: flex;
+  li {
+    margin-right: 15px;
+  }
+}
+.my-director:hover {
+  cursor: pointer;
+  color: #d9a24e;
+  border-bottom: 1px solid #d9a24e;
+}
+
+// share dialog start
+.share-svg {
+  display: flex;
+  svg:hover {
+    cursor: pointer;
+    transform: scale(1.2);
+    transition: transform 0.3s ease-in-out;
+  }
 }
 // basic info part end
 
@@ -721,5 +1358,137 @@ hr {
   border-radius: 5px;
   background-color: #d6850b;
 }
-// review part start
+.my-button-submit:active {
+  transform: translateY(2px);
+}
+.youtube {
+  position: absolute;
+  // width: 1200px;
+  // height: 600px;
+  height: 115%;
+  width: 100%;
+  z-index: 999;
+  left: 0px;
+  top: 0px;
+}
+// rating part
+.demo-rate-block {
+  position: relative;
+  padding: 30px 0;
+  text-align: center;
+  border-right: solid 1px var(--el-border-color);
+  display: inline-block;
+  width: 320px;
+  box-sizing: border-box;
+  // background-color: purple;
+}
+.demo-rate-block:last-child {
+  border-right: none;
+}
+.demo-rate-block .demonstration {
+  display: block;
+  color: var(--el-text-color-secondary);
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+/deep/ .el-rate .el-rate__icon {
+  font-size: 50px;
+}
+/deep/ .demo-rate-block {
+  border-right: none;
+  text-align: left;
+}
+.rateText {
+  position: absolute;
+  right: 0px;
+  bottom: 39px;
+  font-size: 25px;
+  font-weight: 600;
+  color: #edaa54;
+  // background-color: pink;
+}
+
+// comment list 评论列表样式
+.my-comList {
+  position: relative;
+  display: flex;
+  margin-bottom: 30px;
+  // background-color: pink;
+}
+.avator {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+.com_usertext {
+  margin-left: 20px;
+  font-size: 20px;
+  small {
+    color: rgb(204, 207, 209);
+  }
+  span {
+    margin-left: 10px;
+    color: #edaa54;
+  }
+}
+.bandiv {
+  display: none;
+  position: absolute;
+  right: 30px;
+  top: 23px;
+  color: rgb(188, 183, 183);
+  font-size: 20px;
+  // background-color: purple;
+}
+.deletdiv {
+  display: none;
+  position: absolute;
+  right: 18px;
+  top: 23px;
+  color: rgb(188, 183, 183);
+  font-size: 20px;
+}
+.my-comList:hover .bandiv {
+  display: block;
+}
+.my-comList:hover .deletdiv {
+  display: block;
+}
+.bandiv:hover {
+  color: white;
+  cursor: pointer;
+}
+.deletdiv:hover {
+  color: white;
+  cursor: pointer;
+}
+.my-comment-name:hover {
+  color: #d6850b;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.my-comment-text {
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+// 删除列表的过渡动画
+.v-enter,
+.v-leave-to {
+  opacity: 0;
+  transform: translateY(70px);
+}
+.v-enter-active,
+.v-leave-active {
+  opacity: 1;
+  transition: all 3s ease;
+}
+.v-move {
+  /*下面的 .v-move和.v-leave-active 配合使用，能够实现列表后续的元素渐渐飘上来的效果*/
+  transition: all 2s ease;
+}
+.v-leave-active {
+  position: absolute;
+}
+// review part end
 </style>

@@ -1,193 +1,133 @@
 <template>
-  <div class="title">
-    Here show your Banned List
+  <div class="title">Here show your Banned List</div>
+
+  <div class="bannedList">
+    <el-scrollbar height="450px">
+      <ul>
+        <li v-for="(ban, index) in bannedList" :key="index">
+          <span class="content">
+            <img class="image" :src="ban.image_url" alt />
+            <span class="user_name">{{ban.user_name}}</span>
+
+            <span class="remove" @click="removeBan(index, ban.id)">Remove</span>
+          </span>
+        </li>
+      </ul>
+    </el-scrollbar>
   </div>
-
-  <!-- Each Page for 7 Items-->
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value1" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value2" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Super Man</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value3" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman 5</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value4" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman 3</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value5" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman 2</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value6" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman 5</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-
-  <div class="each-line">
-    <el-row>
-      <el-col :span="6">
-        <el-switch class="first-switch" active-text="Banned"
-                   inactive-text="Not Banned" inline-prompt v-model="value7" active-color="#ff4949"
-                   inactive-color="#000000"></el-switch>
-      </el-col>
-      <!--  Change link at here  -->
-      <router-link to="movieDetail">
-        <el-col>
-          <div class="first-line">Batman 6</div>
-        </el-col>
-      </router-link>
-    </el-row>
-  </div>
-
-  <!-- Change the page number at here -->
-  <div class="pagination">
-    <el-pagination background layout="prev, pager, next" :total="70"/>
-  </div>
-
 </template>
 
 
 <script>
-export default {
+import axios from 'axios'
+import { ref, onMounted } from 'vue'
+import { ElNotification } from 'element-plus'
 
-  // Get the like boolean data from here
-  data() {
+
+export default {
+  setup() {
+    const bannedList = ref([])
+    let user = JSON.parse(localStorage.getItem('user'))
+
+    const removeBan = (index, banId) => {
+      try {
+        axios
+          .get(
+            '/moapi/comment/delete_banned_list' +
+              `?user_id=` +
+              user.id +
+              `&banned_user_id=` +
+              banId
+          )
+          .then((result) => {
+            console.log('这是移出banned list的result:', result)
+            bannedList.value.splice(index, 1)
+            if (result.data.message == 'success') {
+              ElNotification({
+                title: 'Remove Success',
+                message: 'You have remove the banned user from banned list!',
+                type: 'success',
+              })
+            }
+          })
+      } catch (error) {
+        console.error(error)
+      }
+    }
+
+    onMounted(() => {
+      axios
+        .get('/moapi/comment/show_banned_list' + `?user_id=` + user.id)
+        .then((result) => {
+          console.log(result)
+          result.data.user_list.forEach((element) => {
+            bannedList.value.push(element)
+          })
+        })
+
+      console.log('This is the value of bannedList', bannedList.value)
+    })
+
     return {
-      value1: true,
-      value2: true,
-      value3: true,
-      value4: true,
-      value5: true,
-      value6: true,
-      value7: true,
+      bannedList,
+      removeBan,
     }
   },
 }
 </script>
 
-<style scoped>
-
-.pagination {
-  margin-top: 80px;
-  margin-left: 25%;
-  margin-right: 25%;
-
-}
-
+<style lang="less" scoped>
 .title {
+  margin-left: 60px;
   margin-right: 30%;
   padding-top: 6%;
   font-size: 30px;
-  font-family: "Raleway", "sans-serif";
+  font-family: 'Raleway', 'sans-serif';
   color: #c6c6cd;
 }
 
-.first-switch {
-  float: left;
-  margin-top: 50px;
+.bannedList {
+  width: 90%;
+  margin: auto;
+  margin-top: 20px;
+  li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 50px;
+    margin: 10px;
+    text-align: center;
+    border-radius: 4px;
+    // background: rgba(93, 92, 92, 0.438);
+  }
 }
-
-.first-line {
-  float: left;
-  margin-top: 55px;
-  font-size: 15px;
-  font-family: "Raleway", "sans-serif";
-  color: #c6c6cd;
+.content {
+  display: flex;
+  align-items: center;
 }
-
-.other-line {
-  float: left;
-  margin-top: 30px;
-  font-size: 12px;
-  font-family: "Raleway", "sans-serif";
-  color: #c6c6cd;
+.image {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
 }
-
-.each-line {
-
-  border-bottom-width: 1px;
-  border-bottom-style: solid;
-  border-bottom-color: #dd5239;
-  width: 80%;
-  margin-left: 10%;
+.user_name {
+  margin-left: 30px;
+  color: white;
+  font-size: 23px;
+}
+.remove {
+  display: none;
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  color: rgb(188, 183, 183);
+  font-size: 18px;
+}
+li:hover .remove {
+  display: block;
+  cursor: pointer;
+}
+.remove:hover {
+  color: white;
 }
 </style>

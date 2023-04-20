@@ -116,7 +116,7 @@ export default {
           let param = new URLSearchParams()
           param.append('username', that.username)
           param.append('password', that.password)
-          that.axios.post('/api/login', param).then(({ data }) => {
+          that.axios.post('/moapi/login', param).then(({ data }) => {
             if (data.flag) {
               that.username = ''
               that.password = ''

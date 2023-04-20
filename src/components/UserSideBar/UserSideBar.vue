@@ -29,19 +29,24 @@
         <router-link to="/modifyInfo">
           <div class="icon-user">
             <svg
-              t="1678742397455"
+              t="1679085744001"
               class="icon"
               viewBox="0 0 1024 1024"
               version="1.1"
               xmlns="http://www.w3.org/2000/svg"
-              p-id="2514"
-              width="50"
-              height="50"
+              p-id="3969"
+              width="42"
+              height="42"
             >
               <path
-                d="M396.72 320.592a141.184 141.184 0 0 1-99.824 15.92 277.648 277.648 0 0 0-45.344 74.576 141.216 141.216 0 0 1 37.52 95.952 141.248 141.248 0 0 1-41.728 100.32 274.4 274.4 0 0 0 49.952 86.224 141.264 141.264 0 0 1 107.168 14.176 141.216 141.216 0 0 1 63.984 79.296 274.72 274.72 0 0 0 86.816-1.92 141.248 141.248 0 0 1 66.016-86.304 141.216 141.216 0 0 1 101.856-15.488 277.648 277.648 0 0 0 41.92-76.544 141.184 141.184 0 0 1-36.128-94.4c0-34.912 12.768-67.68 34.816-92.96a274.736 274.736 0 0 0-38.192-70.032 141.264 141.264 0 0 1-105.792-14.56 141.312 141.312 0 0 1-67.168-90.912 274.4 274.4 0 0 0-92.784 0.016 141.152 141.152 0 0 1-63.088 76.64z m22.56-116.656c57.312-16 119.024-16.224 178.016 1.216a93.44 93.44 0 0 0 142.288 86.736 322.64 322.64 0 0 1 79.104 142.656 93.328 93.328 0 0 0-41.76 77.84 93.36 93.36 0 0 0 42.88 78.592 322.832 322.832 0 0 1-34.208 85.232 323.392 323.392 0 0 1-47.968 63.568 93.392 93.392 0 0 0-92.352 0.64 93.408 93.408 0 0 0-46.688 83.616 322.704 322.704 0 0 1-171.424 3.84 93.376 93.376 0 0 0-46.704-78.544 93.408 93.408 0 0 0-95.184 1.008A322.432 322.432 0 0 1 192 589.28a93.408 93.408 0 0 0 49.072-82.24c0-34.128-18.304-64-45.632-80.288a323.392 323.392 0 0 1 31.088-73.328 322.832 322.832 0 0 1 56.704-72.256 93.36 93.36 0 0 0 89.488-2.144 93.328 93.328 0 0 0 46.56-75.088z m92.208 385.28a68.864 68.864 0 1 0 0-137.76 68.864 68.864 0 0 0 0 137.76z m0 48a116.864 116.864 0 1 1 0-233.76 116.864 116.864 0 0 1 0 233.76z"
-                p-id="2515"
+                d="M482.88 112l-17.28 90.688-20.64 4.512a309.696 309.696 0 0 0-99.776 41.088l-18.688 11.84-73.28-55.04-44.64 44.64 51.904 76.416-11.392 17.76a310.016 310.016 0 0 0-41.568 99.584l-4.8 21.6-90.72 12.896v63.104l90.688 17.312 4.512 20.64a309.984 309.984 0 0 0 41.088 99.776l11.84 18.688-55.04 73.28 44.64 44.64 76.416-51.904 17.76 11.392a310.016 310.016 0 0 0 99.584 41.568l21.6 4.8 12.896 90.72h63.104l17.312-90.688 20.64-4.512a309.984 309.984 0 0 0 99.776-41.088l18.688-11.84 73.28 55.04 44.64-44.64-51.904-76.416 11.392-17.76a310.016 310.016 0 0 0 41.568-99.584l4.8-21.6 90.72-12.896V482.88l-90.688-17.312-4.512-20.64a309.984 309.984 0 0 0-41.088-99.776l-11.84-18.688 55.04-73.28-44.64-44.64-76.416 51.904-17.76-11.392a310.144 310.144 0 0 0-99.584-41.568l-21.6-4.8-12.896-90.72H482.88zM410.56 149.856l19.424-101.856h171.584l14.624 102.624c28 8.064 54.848 19.328 80.128 33.568l85.792-58.304 121.344 121.344-62.272 82.88c14.08 25.408 25.152 52.352 32.96 80.416l101.888 19.424v171.584l-102.624 14.624a373.92 373.92 0 0 1-33.568 80.128l58.304 85.792-121.344 121.344-82.88-62.272c-25.408 14.08-52.352 25.152-80.416 32.96l-19.424 101.888h-171.584l-14.624-102.624a373.92 373.92 0 0 1-80.128-33.568L241.92 898.112l-121.344-121.344 62.272-82.88a373.824 373.824 0 0 1-32.96-80.416L48 594.048v-171.584l102.624-14.624c8.064-27.968 19.328-54.848 33.568-80.128L125.888 241.92l121.344-121.344 82.88 62.272a373.856 373.856 0 0 1 80.416-32.96z"
                 fill="#dd5239"
+                p-id="3970"
+              />
+              <path
+                d="M512 704a192 192 0 1 1 0-384 192 192 0 0 1 0 384z m0-64a128 128 0 1 0 0-256 128 128 0 0 0 0 256z"
+                fill="#dd5239"
+                p-id="3971"
               />
             </svg>
           </div>
@@ -77,23 +82,23 @@
         <router-link to="/myCollection">
           <div class="icon-user">
             <svg
-              t="1678746437320"
+              t="1679085354522"
               class="icon"
               viewBox="0 0 1024 1024"
               version="1.1"
               xmlns="http://www.w3.org/2000/svg"
-              p-id="5886"
-              width="44"
-              height="44"
+              p-id="2782"
+              width="40"
+              height="40"
             >
               <path
-                d="M509.606998 143.114488c9.082866 0 17.327644 4.840238 20.996197 12.331863l97.262184 197.441814c5.613858 11.403724 16.663518 19.358907 29.438473 21.216207l223.738737 32.552393c8.420787 1.215688 15.604396 6.851035 18.23327 14.254655 2.520403 7.18361 0.595564 15.062044-5.084808 20.586874L730.253304 601.611947c-8.949836 8.751315-12.994965 21.171182-10.916631 33.370015l38.011732 222.060515c1.325182 7.737218-2.165316 15.426341-8.905834 19.978007-4.088108 2.741437-8.861832 4.155646-13.812587 4.155646-4.022617 0-7.999185-0.972141-11.425214-2.740414L528.149307 775.671215c-5.768377-3.006474-12.155854-4.552689-18.542308-4.552689-6.364965 0-12.727882 1.547239-18.518772 4.552689L296.254819 878.348736c-3.559059 1.855254-7.602142 2.828418-11.668761 2.828418-4.861728 0-9.723455-1.459235-13.546527-4.022617-6.961552-4.684696-10.475586-12.419867-9.127891-20.155039l38.011732-222.016513c2.078335-12.198833-1.988284-24.619724-10.939143-33.370015L125.02397 441.443038c-5.635347-5.492084-7.55814-13.348006-5.061272-20.453844 2.63092-7.481392 9.812483-13.116739 18.298761-14.332427l223.674269-32.552393c12.839423-1.857301 23.867594-9.813506 29.481452-21.216207l97.194646-197.396789C492.325403 147.965983 500.590648 143.114488 509.606998 143.114488M509.606998 104.904235c-24.043602 0-45.922912 13.226233-56.177464 33.95637L356.189863 336.302419l-223.674269 32.54216c-22.983457 3.304256-42.100864 18.718317-49.481971 39.659255-7.381108 21.048385-1.812275 44.23241 14.431687 60.033281l163.916257 160.125931-38.011732 222.016513c-3.868097 22.408359 6.03239 44.819788 25.458835 57.94676 10.69662 7.116071 23.204491 10.784624 35.757388 10.784624 10.298554 0 20.663622-2.475378 30.055526-7.337105l194.987926-102.7205L704.662463 912.072815c9.369392 4.861728 19.712971 7.337105 29.990035 7.337105 12.57541 0 25.082258-3.668553 35.778878-10.784624 19.426445-13.126972 29.305443-35.538401 25.460882-57.94676l-38.012755-222.016513 163.937746-160.125931c16.22145-15.812127 21.810748-38.984896 14.408151-60.033281-7.402597-20.940938-26.51898-36.353976-49.503461-39.659255L663.04767 336.302419l-97.240695-197.441814C555.619962 118.131491 533.695626 104.904235 509.606998 104.904235L509.606998 104.904235z"
+                d="M512 720.416l232.096 171.904a19.2 19.2 0 0 0 16.864 2.88c9.536-2.88 14.592-12.224 11.84-20.864l-88.96-281.6 237.344-176.96a16.48 16.48 0 0 0 6.816-13.152c0-9.152-7.904-16.928-18.112-16.96l-292-0.448-88.48-277.12a17.568 17.568 0 0 0-11.776-11.264c-9.856-2.976-20.16 2.304-23.04 11.264l-88.48 277.12-292 0.48a18.624 18.624 0 0 0-14.624 6.944 16.096 16.096 0 0 0 3.328 23.136l237.376 176.96-88.992 281.6a15.904 15.904 0 0 0 2.72 14.688c6.048 7.744 17.856 9.312 25.984 3.296L512 720.416z m-194.016 223.36a83.008 83.008 0 0 1-114.56-15.424 79.904 79.904 0 0 1-13.28-73.28l75.296-238.24-200.864-149.76a80.096 80.096 0 0 1-15.424-113.92 82.624 82.624 0 0 1 64.864-31.456l245.312-0.384 74.304-232.672c13.6-42.56 59.52-66.112 102.56-53.024A81.536 81.536 0 0 1 590.4 88.64l74.304 232.64 245.312 0.416c45.184 0.064 82.08 36.16 82.016 81.024a80.48 80.48 0 0 1-32.576 64.352l-200.864 149.76 75.296 238.24c13.568 42.976-11.072 88.352-54.496 101.408a83.2 83.2 0 0 1-73.344-12.736L512 800.064l-194.016 143.68z"
                 fill="#dd5239"
-                p-id="5887"
+                p-id="2783"
               />
             </svg>
           </div>
-          <div class="word-user" tabindex="4">My-Collection</div>
+          <div class="word-user" tabindex="4">My-WishList</div>
         </router-link>
       </li>
 
@@ -107,8 +112,8 @@
               version="1.1"
               xmlns="http://www.w3.org/2000/svg"
               p-id="2771"
-              width="40"
-              height="40"
+              width="35"
+              height="35"
             >
               <path
                 d="M199.04 289.472a384 384 0 0 0 535.488 535.488L198.976 289.536zM289.408 199.04l535.552 535.552A384 384 0 0 0 289.536 199.04zM512 1024A512 512 0 1 1 512 0a512 512 0 0 1 0 1024z"
@@ -122,18 +127,108 @@
       </li>
 
       <router-link to="/">
-        <el-button class="search-button" type="primary" color="#1d1d1d">Back</el-button>
+        <!-- <el-button class="search-button my-back" type="primary" color="#1d1d1d">Back</el-button> -->
+        <div class="sidebar-btn">
+          <p class="btn-text">Back</p>
+        </div>
       </router-link>
 
-      <router-link to="/">
-        <el-button class="search-button" type="primary" color="#1d1d1d">Log Off</el-button>
-      </router-link>
+      <div class="sidebar-btn" @click="logOff">
+        <p class="btn-text">Log Off</p>
+      </div>
+
+      <div class="sidebar-btn" @click="dialogVisible = true">
+        <p class="btn-text">Unsubscribe</p>
+      </div>
+
+      <!-- this is the dialog part -->
+      <el-dialog v-model="dialogVisible" title="Notice" width="30%" :before-close="handleClose">
+        <span class="dia-span">Are you sure you want to unsubscribe your account?</span>
+        <template #footer>
+          <span class="dialog-footer">
+            <el-button @click="dialogVisible = false">Cancel</el-button>
+            <el-button type="primary" @click="confirm">Confirm</el-button>
+          </span>
+        </template>
+      </el-dialog>
     </ul>
   </div>
 </template>
 
 <script>
-export default {}
+import { ref } from 'vue'
+import { useRouter } from 'vue-router'
+import axios from 'axios'
+import { ElNotification } from 'element-plus'
+import { ElMessageBox } from 'element-plus'
+import { useStore } from 'vuex';
+
+export default {
+  setup() {
+    const store = useStore();
+
+    const router = useRouter()
+    const dialogVisible = ref(false)
+    let user = JSON.parse(localStorage.getItem('user'))
+
+    // this is the function of logOff
+    function logOff() {
+      localStorage.removeItem('username')
+      localStorage.removeItem('user')
+      store.commit('updateLogin', false);
+
+      console.log('logoff方法实现了')
+      ElNotification({
+        title: 'Log off',
+        message: 'You have log off the account.',
+        type: 'info',
+      })
+      // router.push({
+      //   path: '/logindefault',
+      // })
+      // window.location.reload(true);
+      router.replace({ path: '/logindefault' }).catch(() => {})
+    }
+
+    // this is the function of unsubscribe
+    const handleClose = (done) => {
+      ElMessageBox.confirm('Are you sure to close this dialog?')
+        .then(() => {
+          done()
+        })
+        .catch(() => {
+          // catch error
+        })
+    }
+    function confirm() {
+      axios
+        .get('/moapi/user_auth/cancel_user' + `?user_id=` + user.id)
+        .then((result) => {
+          console.log('这是确认删除的result', result)
+          dialogVisible.value = false
+          localStorage.removeItem('username')
+          localStorage.removeItem('user')
+          store.commit('updateLogin', false);
+
+          if (result.data.message == 'success') {
+            ElNotification({
+              title: 'unsubscribe Success',
+              message: 'You have unsubscribed your account!',
+              type: 'success',
+            })
+          }
+          router.replace({ path: '/logindefault' }).catch(() => {})
+        })
+    }
+
+    return {
+      logOff,
+      dialogVisible,
+      handleClose,
+      confirm,
+    }
+  },
+}
 </script>
 
 <style lang="less" scoped>
@@ -145,9 +240,10 @@ export default {}
   flex-direction: column;
   align-items: flex-start;
   background-color: #3d3f41;
-  height: 1080px;
+  height: 600px;
   width: 30%;
   z-index: 3;
+  text-align: center;
 
   .sidebar-buttons li {
     display: inline-block;
@@ -167,7 +263,12 @@ export default {}
 
   .word-user {
     font-family: 'Orbitron', 'sans-serif';
+    color: white;
+    font-size: 17px;
+  }
 
+  .word-user:hover {
+    font-family: 'Orbitron', 'sans-serif';
     color: #dd5239;
     font-size: 17px;
   }
@@ -185,15 +286,57 @@ export default {}
     color: white;
   }
 }
-.search-button {
+
+.sidebar-btn {
   display: inline-block;
   width: 70%;
   height: 40px;
-  // background-color: pink;
-  margin-top: 60px;
+  line-height: 40px;
   font-size: 20px;
-  border-width: 2px;
-  border-color: #dd5239;
+  color: #dd5239;
   font-family: 'Orbitron', 'sans-serif';
+  background-color: #1d1d1d !important;
+  border: 1px #dd5239 dashed;
+  margin: auto;
+  margin-top: 20px;
+}
+
+.sidebar-btn:hover .btn-text {
+  cursor: pointer;
+  transform: scale(1.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.sidebar-btn:active {
+  transform: translateY(2px);
+}
+
+.unsubscribe {
+  font-size: 20px;
+  color: #dd5239;
+  font-family: 'Orbitron', 'sans-serif';
+}
+
+// this is the dialog part
+/deep/ .el-dialog {
+  background-color: rgba(85, 83, 83, 0.789);
+}
+/deep/ .el-dialog__title {
+  color: rgb(215, 215, 215);
+  font-size: 35px;
+  font-weight: 600;
+}
+/deep/ .el-button {
+  color: white;
+}
+.el-button:hover {
+  color: rgb(5, 41, 77);
+}
+/deep/ .el-message-box {
+  background-color: rgba(85, 83, 83, 0.622) !important;
+}
+.dia-span {
+  font-size: 30px;
+  color: rgb(215, 215, 215);
 }
 </style>
