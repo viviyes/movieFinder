@@ -58,9 +58,9 @@
           required
         />
 
-        <!-- question 的区域 -->
+        <!-- question part -->
         <form>
-          <!-- 这里是question1的区域 -->
+          <!-- This is the question 1 part -->
           <label for="question1">Question 1:</label>
           <el-select
             v-model="value1"
@@ -85,7 +85,7 @@
             required
           />
 
-          <!-- 这里是question2的区域 -->
+          <!-- This is the question 2 part -->
           <label for="question2">Question 2:</label>
           <el-select
             v-model="value2"
@@ -110,7 +110,7 @@
             required
           />
 
-          <!-- 这里是question3的区域 -->
+          <!-- This is the question 3 part -->
           <label for="question3">Question 3:</label>
           <el-select
             v-model="value3"
@@ -136,7 +136,7 @@
             required
           />
         </form>
-        <!-- 提交按钮 -->
+        <!-- submit btn -->
         <input type="submit" value="Submit" @click.prevent="submitRegister" />
         <router-link
           to="/logindefault/login"
@@ -148,7 +148,7 @@
 </template>
 
 <script>
-import { ref, reactive, inject } from 'vue'
+import { ref, reactive } from 'vue'
 import { useRouter } from 'vue-router'
 import axios from 'axios'
 import { ElNotification } from 'element-plus'
@@ -156,16 +156,14 @@ import { ElNotification } from 'element-plus'
 export default {
   setup() {
     const regform = reactive({
-      // 使用 reactive 函数创建响应式对象
       username: '',
       email: '',
       phone: '',
       password: '',
       confirmPassword: '',
     })
-    // const state = inject('globalState')
 
-    const result = ref(null) // 创建一个响应式变量
+    const result = ref(null) 
 
     const router = useRouter()
 
@@ -196,7 +194,6 @@ export default {
       },
     ]
     const quesform = reactive({
-      // 使用 reactive 函数创建响应式对象
       answer1: '',
       answer2: '',
       answer3: '',
@@ -225,10 +222,7 @@ export default {
         }
         try {
           console.log('question_1', value1.value)
-
-          // 发送注册请求
           const response = await axios.post('/moapi/user_auth/register', {
-            // 在这里传递需要提交的数据
             user_name: regform.username,
             email: regform.email,
             phone_num: regform.phone,
@@ -241,9 +235,6 @@ export default {
             answer_2: quesform.answer2,
             answer_3: quesform.answer3,
           })
-          // localStorage.setItem('username', regform.username);
-          // const storedUsername = localStorage.getItem('username');
-          // console.log('storedUsername',storedUsername);
 
           result.value = response.data
           if (result.value.message == 'success') {
@@ -254,7 +245,7 @@ export default {
               type: 'success',
             })
 
-            // 跳转到首页
+            // go to home page
             router.push({ path: '/logindefault/login' })
           } else if (response.status == 201) {
             console.log(555)
@@ -263,7 +254,7 @@ export default {
               message: 'This email has existed!',
               type: 'warning',
             })
-          } // 更新响应式变量的值
+          } 
         } catch (error) {
           console.error(error)
           ElNotification({
@@ -272,7 +263,6 @@ export default {
           })
         }
       } else {
-        // 请填写完整
         ElNotification({
           title: 'Warning',
           message: 'Only phone number is optional !',
@@ -281,7 +271,6 @@ export default {
       }
     }
     return {
-      // state,
       regform,
       quesform,
       submitRegister,
@@ -296,7 +285,6 @@ export default {
 </script>
 
 <style lang="less" scoped>
-// Import the fonts from Google
 @import url('https://fonts.googleapis.com/css2?family=Raleway');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron');
 
@@ -308,7 +296,6 @@ export default {
   position: relative;
   margin: 50px auto;
   width: 500px;
-  // background-color: #3c3b3a;
   background-color: #25252a;
   border-radius: 5px;
   padding: 20px;
@@ -375,7 +362,6 @@ input[type='submit']:active {
   bottom: 25px;
   right: 30px;
   font-size: 14px;
-  // text-decoration: underline;
   border-bottom: 1px solid #fff;
 }
 .my-clicklogin:hover {
@@ -383,15 +369,13 @@ input[type='submit']:active {
   border-bottom: 1px solid #2980b9;
 }
 
-// question部分开始
+// question part start
 /deep/ .el-input__wrapper {
   width: 460px;
   background-color: #20202089;
-  //   border: 1px solid #2e2c2c;
 }
 /deep/ .el-input__inner {
   color: white;
   font-weight: 600;
 }
-// question部分结束
 </style>

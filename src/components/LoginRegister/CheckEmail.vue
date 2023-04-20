@@ -118,7 +118,7 @@ export default {
         console.log(result.value)
 
         if (result.value.token) {
-          console.log('准备跳转主页')
+          console.log('ready to go to home page')
           localStorage.setItem('user', JSON.stringify(result.value.user))
           localStorage.setItem('username', result.value.user.user_name)
           router.push({ path: '/userinfo' })
@@ -165,7 +165,7 @@ export default {
             }
           })
       } else {
-        console.log('email 为空')
+        console.log('email is empty')
         ElNotification({
           title: 'Warning',
           message: 'Email can not be empty.',

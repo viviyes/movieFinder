@@ -47,6 +47,7 @@
       </div>
       <!-- year part end -->
     </div>
+
     <!-- order btn part -->
     <div class="my-order">
       <div class="po-asce" @click="po_asce">
@@ -117,8 +118,7 @@
 import { onMounted, reactive, ref } from 'vue'
 import axios from 'axios'
 import { useRouter } from 'vue-router'
-import { showLoading, hideLoading } from '../../loading';
-
+import { showLoading, hideLoading } from '../../loading'
 
 export default {
   name: 'MoreChoice',
@@ -142,7 +142,6 @@ export default {
     }
 
     const activebtn1 = ref(true)
-
 
     const generList = [
       { name: 'Adventure' },
@@ -258,7 +257,7 @@ export default {
     const apiParam = reactive(['', '', '', '', ''])
 
     function axiosGet() {
-showLoading();
+      showLoading()
       axios
         .get(
           'https://imdb-api.com/API/AdvancedSearch/k_4zq1ilzi?' +
@@ -274,7 +273,7 @@ showLoading();
             apiParam[4]
         )
         .then((result) => {
-          hideLoading();
+          hideLoading()
           console.log('axiosGet function', result)
           movieInfo.movieList = result.data.results
         })
@@ -358,7 +357,7 @@ showLoading();
       axiosGet,
       rating_asce,
       po_asce,
-      activebtn1
+      activebtn1,
     }
   },
 }
@@ -469,7 +468,6 @@ li {
 //result part start
 .resultPart {
   color: #edaa54;
-  //   background-color: pink;
   width: 1200px;
   margin: auto;
 }
@@ -479,9 +477,9 @@ img {
 }
 .my-movtitle {
   width: 70%;
-  overflow: hidden; /* 隐藏容器溢出内容 */
-  display: -webkit-box; /* 将容器设置为块级弹性容器 */
-  -webkit-box-orient: vertical; /* 设置块级容器的方向为垂直方向 */
-  -webkit-line-clamp: 2; /* 显示两行文本 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 </style>

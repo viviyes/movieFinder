@@ -25,7 +25,7 @@
 </template>
 
 <script>
-import { ref, reactive, inject } from 'vue'
+import { ref, reactive } from 'vue'
 import { useRouter } from 'vue-router'
 import axios from 'axios'
 import { ElNotification } from 'element-plus'
@@ -36,13 +36,12 @@ export default {
     const store = useStore()
 
     const logform = reactive({
-      // 使用 reactive 函数创建响应式对象
       email: '',
       password: '',
     })
 
     const router = useRouter()
-    const result = ref(null) // 创建一个响应式变量
+    const result = ref(null) 
     const submitLogin = async () => {
       if (logform.email == '' || logform.password == '') {
         ElNotification({
@@ -52,9 +51,7 @@ export default {
           })
       } else {
         try {
-          // 发送登录请求
           const response = await axios.post('/moapi/user_auth/login', {
-            // 在这里传递需要提交的数据
             email: logform.email,
             password: logform.password,
           })
@@ -67,7 +64,7 @@ export default {
             return
           }
           result.value = response.data
-          console.log('这是result的值', result.value)
+          console.log('This is the alue of result', result.value)
           ElNotification({
             title: 'Success',
             message: 'Log in success!',
@@ -75,7 +72,7 @@ export default {
           })
 
           if (result.value.token) {
-            console.log('准备跳转userinfo页面')
+            console.log('ready to go to userinfo page')
             localStorage.setItem('user', JSON.stringify(result.value.user))
             localStorage.setItem('username', result.value.user.user_name)
             localStorage.setItem(
@@ -83,10 +80,8 @@ export default {
               result.value.user.register_time
             )
             store.commit('updateLogin', true)
-            // 跳转到userinfo
             router.push({ path: '/userinfo' })
-            //
-          } // 更新响应式变量的值
+          }
         } catch (error) {
           console.error(error)
         }
@@ -104,7 +99,6 @@ export default {
 
 
 <style lang="less" scoped>
-// Import the fonts from Google
 @import url('https://fonts.googleapis.com/css2?family=Raleway');
 @import url('https://fonts.googleapis.com/css2?family=Orbitron');
 
@@ -117,7 +111,6 @@ export default {
   margin: 50px auto;
   margin-bottom: 0;
   width: 500px;
-  // background-color: #3c3b3a;
   background-color: #25252a;
   border-radius: 5px;
   padding: 20px;
@@ -159,8 +152,6 @@ input[type='password'] {
 
 input[type='submit'] {
   background-color: #3498db;
-  //   background-color: #3498dba8;
-  //   background-color: #81444b;
   color: #fff;
   padding: 5px 10px;
   border: none;
@@ -179,7 +170,6 @@ input[type='submit']:active {
 }
 
 .my-clickreg {
-  //   float: right;
   position: absolute;
   right: 20px;
   bottom: 30px;
@@ -187,8 +177,6 @@ input[type='submit']:active {
   border-bottom: 1px solid #fff;
 }
 .my-clickreset {
-  //   text-align: center;
-  //   background-color: #fff;
   color: rgb(118, 114, 114);
   border-bottom: 1px solid rgb(118, 114, 114);
   font-size: 19px;
