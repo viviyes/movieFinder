@@ -215,7 +215,7 @@ export default {
         if (regform.password != regform.confirmPassword) {
           ElNotification({
             title: 'Warning',
-            message: 'Confirm password does not match!',
+            message: 'Confirm password is not matching!',
             type: 'warning',
           })
           return

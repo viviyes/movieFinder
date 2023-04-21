@@ -224,13 +224,12 @@ export default {
                 router.push({ path: '/logindefault/login' })
                 ElNotification({
                   title: 'Congratulations!',
-                  message: 'You have changed the password.',
+                  message: 'You have changed the password!',
                   type: 'success',
                 })
               }
             })
         } catch (error) {
-          console.log('the answer is wrong')
           ElNotification({
             title: 'Error',
             message: 'The answer is wrong, failed to change the password.',
@@ -238,10 +237,9 @@ export default {
           })
         }
       } else {
-        console.log('password is not the same')
         ElNotification({
           title: 'Warning',
-          message: 'The password is not the same.',
+          message: 'The password is not matching!',
           type: 'warning',
         })
       }

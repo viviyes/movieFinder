@@ -31,9 +31,9 @@ const routes = [
         component: () => import('../components/MovRecom/Top250TVs.vue')
       },
       {
-        path: '/inTheater',
-        name: 'inTheater',
-        component: () => import('../components/MovRecom/InTheater.vue')
+        path: '/comingSoon',
+        name: 'comingSoon',
+        component: () => import('../components/MovRecom/ComingSoon.vue')
       },
       {
         path: '/moreChoice',

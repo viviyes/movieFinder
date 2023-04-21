@@ -10,7 +10,7 @@
           <router-link to="/top250movies" active-class="active-link">Top 250 Movies</router-link>
         </li>
         <li>
-          <router-link to="/inTheater" active-class="active-link">Comming Soon</router-link>
+          <router-link to="/comingSoon" active-class="active-link">Coming Soon</router-link>
         </li>
         <li>
           <router-link to="/moreChoice" active-class="active-link">More Choice</router-link>

@@ -177,7 +177,6 @@ export default {
       localStorage.removeItem('user')
       store.commit('updateLogin', false);
 
-      console.log('logoff方法实现了')
       ElNotification({
         title: 'Log off',
         message: 'You have log off the account.',
@@ -209,7 +208,7 @@ export default {
           if (result.data.message == 'success') {
             ElNotification({
               title: 'unsubscribe Success',
-              message: 'You have unsubscribed your account!',
+              message: 'You have unsubscribed your account.',
               type: 'success',
             })
           }

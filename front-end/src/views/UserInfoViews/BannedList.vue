@@ -44,7 +44,7 @@ export default {
             if (result.data.message == 'success') {
               ElNotification({
                 title: 'Remove Success',
-                message: 'You have remove the banned user from banned list!',
+                message: 'You have removed the banned user from banned list!',
                 type: 'success',
               })
             }

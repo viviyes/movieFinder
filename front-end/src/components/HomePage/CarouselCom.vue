@@ -211,7 +211,6 @@ export default {
 
     const router = useRouter()
     function toDetail(id) {
-      console.log('loggggg', id)
       router.push({
         name: 'movdetail',
         params: { id: id },
