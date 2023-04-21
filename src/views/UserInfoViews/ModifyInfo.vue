@@ -74,41 +74,9 @@ import { ref, onMounted, reactive } from 'vue'
 import { ElNotification } from 'element-plus'
 import axios from 'axios'
 
-// export default {
-//   created() {
-//     this.getuserInfo()
-//   },
-//   data() {
-//     return {
-//       // Change default with
-//       username: '',
-//       phonenum: '',
-//       password: '',
-//       repeatpassword: '',
-//       email: '',
-//       user: {},
-//     }
-//   },
-//   methods: {
-//     onSubmit() {
-//       console.log(this.username)
-//       console.log(this.password)
-//       console.log(this.email)
-//     },
-//     getuserInfo() {
-//       let user = JSON.parse(localStorage.getItem('user'))
-//       this.user = user
-//       console.log(user)
-//       this.username = user.user_name
-//       this.phonenum = user.phone_num
-//       this.email = user.email
-//     },
-//   },
-// }
 export default {
   setup() {
     const changeform = reactive({
-      // 使用 reactive 函数创建响应式对象
       user_id: '',
       user_name: '',
       phone_num: '',
@@ -130,21 +98,17 @@ export default {
       changeform.phone_num = userObj.phone_num
       changeform.user_id = userObj.id
       email.value = userObj.email
-      // changeform.log('-----------', userObj)
     }
 
     onMounted(() => {
       getuserInfo()
     })
 
-    // 这个按钮提交更改后的信息
+    // change the info after submit
     function onSubmit() {
-          console.log('dataaaaaaa',changeform);
-
       if (
         changeform.user_name||
         changeform.phone_num
-        
       ) {
         if((changeform.old_password&&changeform.new_password=="")||(changeform.old_password==""&&changeform.new_password)){
             ElNotification({
@@ -177,7 +141,6 @@ export default {
               userObj.phone_num=changeform.phone_num;
 
               localStorage.setItem('user', JSON.stringify(userObj))
-              console.log(res)
               ElNotification({
                 title: 'Success',
                 message: 'Modify success!',
@@ -187,14 +150,12 @@ export default {
             })
         }
         catch (error) {
-          console.log(error)
           ElNotification({
             title: 'Error',
             message: 'The old password is wrong',
             type: 'error',
           })
         }
-        
       } else {
         ElNotification({
           title: 'Warning',
@@ -249,9 +210,7 @@ export default {
   margin-top: 55px;
   font-size: 15px;
   font-family: 'Raleway', 'sans-serif';
-  // color: white;
   color: #c6c6cd;
-  // border-bottom: 1px solid #fff;
 }
 
 .first-input {
@@ -275,14 +234,11 @@ export default {
 }
 
 .each-line {
-  // border-bottom-width: 1px;
-  // border-bottom-style: solid;
-  // border-bottom-color: #dd5239;
   width: 83%;
   margin-left: 10%;
 }
 
-/* 调整input的样式 */
+// the css of input
 /deep/ .el-input--small .el-input__inner {
   width: 450px;
   background-color: #2b2a2aab;
@@ -301,7 +257,6 @@ export default {
 }
 /deep/ .el-input {
   --el-input-placeholder-color: #8e8e8f;
-  // --el-input-focus-border: #dd5239;
   --el-input-focus-border-color: #669ce4d6;
   font-size: 15px;
 }

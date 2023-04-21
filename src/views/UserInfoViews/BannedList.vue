@@ -40,7 +40,6 @@ export default {
               banId
           )
           .then((result) => {
-            console.log('这是移出banned list的result:', result)
             bannedList.value.splice(index, 1)
             if (result.data.message == 'success') {
               ElNotification({
@@ -59,13 +58,10 @@ export default {
       axios
         .get('/moapi/comment/show_banned_list' + `?user_id=` + user.id)
         .then((result) => {
-          console.log(result)
           result.data.user_list.forEach((element) => {
             bannedList.value.push(element)
           })
         })
-
-      console.log('This is the value of bannedList', bannedList.value)
     })
 
     return {
@@ -98,7 +94,6 @@ export default {
     margin: 10px;
     text-align: center;
     border-radius: 4px;
-    // background: rgba(93, 92, 92, 0.438);
   }
 }
 .content {

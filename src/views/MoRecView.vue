@@ -27,9 +27,6 @@ import { ref } from 'vue'
 
 export default {
   name: 'MoRecoView',
-  components: {
-    // InTheater,
-  },
 
   setup() {
     const generList = [
@@ -142,7 +139,6 @@ li {
 }
 .active-link {
   color: #f53812;
-  // border-bottom: 1px solid red;
 }
 // nav part end
 </style>

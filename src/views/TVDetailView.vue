@@ -59,11 +59,6 @@
             </li>
           </ul>
         </div>
-        <!-- The awards -->
-        <!-- <div class="text-4xl mt-6 flex">
-          <span class="text-gray-500 mr-3">Awards:</span>
-          {{detailList.awards}}
-        </div>-->
         <!-- The storyline -->
         <div class="text-4xl mt-6 flex">
           <span class="text-gray-500 mr-3">Storyline:</span>
@@ -73,7 +68,7 @@
         <div class="mt-20 ml-40 absolute my-infobuttons">
           <!-- add to wishlist button -->
           <button class="my-button-wishlist" @click="addWishlist">
-            <!-- 未加入收藏夹的svg -->
+            <!-- not added svg -->
             <svg
               v-if="toggleWish"
               t="1678708914663"
@@ -102,7 +97,7 @@
                 p-id="9709"
               />
             </svg>
-            <!-- 加入收藏夹的svg -->
+            <!-- added svg -->
             <svg
               v-else
               t="1681047346226"
@@ -172,7 +167,7 @@
           </button>
         </div>
       </div>
-      <!-- 预告片弹窗开始 -->
+      <!-- trailter dialog start -->
       <v-dialog v-model="showDialog" @v-click-outside="closeTrailer">
         <iframe
           class="youtube"
@@ -183,8 +178,9 @@
           frameborder="0"
         ></iframe>
       </v-dialog>
-      <!-- 预告片弹窗结束 -->
-      <!-- 分享弹窗开始 -->
+      <!-- trailter dialog end -->
+
+      <!-- share dialog start -->
       <el-popover ref="popoverRef" trigger="click" title="Share" virtual-triggering persistent>
         <div class="share-svg">
           <svg
@@ -238,10 +234,10 @@
           </svg>
         </div>
       </el-popover>
-      <!-- 分享弹窗结束 -->
+      <!-- share dialog end -->
     </div>
     <hr class="my-20" />
-    <!-- Cast part start注释开始 连接API放开-->
+    <!-- Cast part start-->
     <div class="movieCast">
       <h1 class="text-white text-7xl font-semibold mb-12">Cast</h1>
       <el-scrollbar class="my-castpart">
@@ -263,8 +259,8 @@
         </ul>
       </el-scrollbar>
     </div>
-    <!-- Cast part end注释结束-->
-    <!-- Similar part start注释开始 连接API放开-->
+    <!-- Cast part end-->
+    <!-- Similar part start-->
     <div class="movSimilar">
       <h1 class="text-white text-7xl font-semibold mb-12 mt-20">Related</h1>
       <el-scrollbar class="my-similarpart">
@@ -288,9 +284,9 @@
         </ul>
       </el-scrollbar>
     </div>
-    <!-- Similar part end注释结束-->
+    <!-- Similar part end-->
 
-    <!-- review part start 注释开始 -->
+    <!-- review part start-->
     <div class="my-commentPart">
       <h1 class="text-white text-7xl font-semibold mb-12 mt-20">Review</h1>
       <!-- star rating -->
@@ -340,28 +336,18 @@
         </transition-group>
       </ul>
     </div>
-    <!-- review part end 注释结束-->
+    <!-- review part end-->
   </div>
 </template>
 
 
 
 <script>
-import {
-  ref,
-  unref,
-  onMounted,
-  reactive,
-  inject,
-  watch,
-  onBeforeUnmount,
-} from 'vue'
+import { ref, unref, onMounted, reactive, onBeforeUnmount } from 'vue'
 import axios from 'axios'
 import { ElNotification } from 'element-plus'
 import { useStore } from 'vuex'
 import { useRouter } from 'vue-router'
-import { ClickOutside as vClickOutside } from 'element-plus'
-
 export default {
   name: 'TVdetailView',
   components: {},
@@ -370,11 +356,11 @@ export default {
 
     const movieId = ref('')
 
-    // 更换wish list的svg
+    // switch svg of wish list
     const toggleWish = ref()
 
     const router = useRouter()
-    // 跳转到编剧页面
+    //go to director page
     function toDirector(id) {
       console.log('This is director id:', id)
       router.push({
@@ -384,12 +370,12 @@ export default {
     }
 
     // rating part start
-    //这个value是rating的value
+    //the value of rating
     const value = ref(null)
     const colors = ref(['#99A9BF', '#F7BA2A', '#FF9900']) // same as { 2: '#99A9BF', 4: { value: '#F7BA2A', excluded: true }, 5: '#FF9900' }
     // rating part end
 
-    //评论区部分
+    //review part
     const state = reactive({
       comments: [],
       commentText: '',
@@ -398,7 +384,7 @@ export default {
       user_name: '',
     })
 
-    // 这是添加评论的事件
+    // the function of add comment
     function addComment() {
       let newV = value.value * 2
 
@@ -410,14 +396,12 @@ export default {
         })
       } else {
         if (newV == 0 || state.commentText == '') {
-          console.log('未输入任何信息，不允许提交！')
           ElNotification({
             title: 'Warning',
             message: 'You have to both rate and comment!',
             type: 'warning',
           })
         } else {
-          console.log('不为空')
           let newComment = {
             comment: state.commentText,
             user_name: state.user_name,
@@ -428,17 +412,14 @@ export default {
           state.comments.unshift(newComment)
 
           try {
-            // 发送上传请求
             axios
               .post('/moapi/comment/add_comment', {
-                // 在这里传递需要提交的数据
                 comment: state.commentText,
                 movie_id: movieId.value,
                 user_id: state.user_id,
                 imDbRating: newV,
               })
               .then((res) => {
-                console.log('这是res:', res.data)
                 ElNotification({
                   title: 'Success!',
                   message: 'Comment success!',
@@ -454,8 +435,6 @@ export default {
       }
     }
 
-    // 链接API就把下面的打开的开始部分
-    // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👇
     const detailList = ref({
       image: '',
       fullTitle: '',
@@ -485,23 +464,20 @@ export default {
     })
     const showDialog = ref(false)
 
-    // 跳转到对应的movdetail页面
+    // go to moviedetail page
     function toTVDetail(id) {
-      console.log('loggggg', id)
-
       router.push({
         name: 'tvdetail',
         params: { id: id },
       })
     }
 
-    // 关闭预告片事件
+    // the functin of close trailer
     function closeTrailer() {
       showDialog.value = false
       showShare.value = false
       console.log(showDialog)
     }
-    // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👆
 
     onMounted(() => {
       const store = useStore()
@@ -510,9 +486,6 @@ export default {
       state.user_id = user ? user.id : ''
       state.user_name = user ? user.user_name : ''
       state.avator = user ? user.image_url : ''
-      console.log('$router:', movieId.value)
-      console.log('这是user:', user)
-      // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👇
       axios
         .get('https://imdb-api.com/en/API/Title/k_4zq1ilzi/' + movieId.value)
         .then((result) => {
@@ -543,24 +516,21 @@ export default {
             tvSeriesInfo.creatorList.push(element)
           })
 
-          // 关于传history的axios
+          // the axios of upload history
           let isLogin = store.getters['getLogin']
-          console.log('islogin', isLogin)
           if (isLogin) {
             let moviedetail = result.data
             moviedetail.user_id = user.id
             moviedetail.movie_id = moviedetail.id
-            console.log('detail', moviedetail)
             axios
               .post('/moapi/user_edit/add_history', moviedetail)
               .then((res) => {
-                console.log('这里是传history的result', res)
+                console.log('the result of upload the history', res)
               })
           }
         })
-      // 🌟🌟🌟🌟🌟🌟🌟🌟🌟👆
 
-      // 关于评论的axios
+      // the axios about comment
       axios
         .get(
           '/moapi/comment/show_comment' +
@@ -574,12 +544,10 @@ export default {
             result.data.comments.forEach((item) => {
               state.comments.unshift(item)
             })
-            console.log('这是展示评论的result:', result)
-            console.log('这是state.comments:', state.comments)
           }
         })
 
-      // 关于展示此电影是否被收藏的状态
+      // the state of wether the movie is added to wish list
       axios
         .get(
           '/moapi/user_edit/like_or_not' +
@@ -589,37 +557,32 @@ export default {
             movieId.value
         )
         .then((result) => {
-          console.log('此电影是否被收藏？', result.data.message)
           if (result.data.message == 'success') {
-            console.log('此电影已被收藏')
             toggleWish.value = false
-            console.log('towish', toggleWish)
           } else {
-            console.log('此电影未被收藏')
             toggleWish.value = true
           }
         })
 
-      // 关闭弹窗1
+      // close trailter1
       document.addEventListener('click', bodyCloseMenus)
     })
 
-    // // 关闭弹窗2
+    // close trailer2
     const bodyCloseMenus = () => {
       if (trailerState.trailerUrl != null) {
         trailerState.trailerUrl = null
       }
     }
 
-    // 关闭弹窗3
+    // close trailer 3
     onBeforeUnmount(() => {
       document.removeEventListener('click', bodyCloseMenus)
     })
 
-    // 获取预告片的api
+    // the api of get trailer
     const getTrailer = async () => {
       trailerState.imdbId = movieId.value
-      console.log('getTrailer', trailerState.imdbId)
       try {
         const response = await axios.get(
           `https://imdb-api.com/en/API/YouTubeTrailer/k_4zq1ilzi/${trailerState.imdbId}`
@@ -628,10 +591,7 @@ export default {
           let urlList = response.data.videoUrl.split('watch?v=')
           let pre_url = urlList[0]
           let key = urlList[1]
-          // console.log('获取预告片pre_url',pre_url);
-          // console.log(key);
           let new_url = pre_url + 'embed/' + key
-          console.log(new_url)
           trailerState.trailerUrl = new_url
           showDialog.value = true
         }
@@ -640,7 +600,7 @@ export default {
       }
     }
 
-    // 关于分享电影的事件
+    // the functin of share the movie
     const buttonRef = ref()
     const popoverRef = ref()
     const onClickOutside = () => {
@@ -679,7 +639,7 @@ export default {
       window.open(faceBookURL)
     }
 
-    // 关于删除评论的axios
+    // the axios about delete the comment
     const deleteCom = (index) => {
       if (state.user_id == '') {
         ElNotification({
@@ -698,7 +658,6 @@ export default {
                 movieId.value
             )
             .then((result) => {
-              console.log('这是删除评论的result:', result)
               state.comments.splice(index, 1)
               if (result.data.message == 'success') {
                 ElNotification({
@@ -714,7 +673,7 @@ export default {
       }
     }
 
-    // 关于添加ban user的axios
+    // the axios about add ban user
     const banCom = (index, banId) => {
       if (state.user_id == '') {
         ElNotification({
@@ -734,15 +693,10 @@ export default {
                 banId
             )
             .then((result) => {
-              console.log('这是添加ban的result:', result)
               let res = state.comments.filter((item) => {
                 return item.user_id != banId
               })
               state.comments = res
-              console.log('new common', res)
-              console.log('new comments', state.comments)
-
-              // state.comments.splice(index, 1)
               if (result.data.message == 'success') {
                 ElNotification({
                   title: 'Success',
@@ -757,17 +711,15 @@ export default {
       }
     }
 
-    // 跳转到其他人的wishlist页面
+    //go to others wish list
     function toOtherWishList(id) {
-      console.log('loggggg', id)
-
       router.push({
         name: 'otherWishList',
         params: { id: id },
       })
     }
 
-    // 关于添加到收藏夹的axios
+    // the axios about add to wish list
     const addWishlist = async () => {
       if (state.user_id == '') {
         ElNotification({
@@ -776,7 +728,6 @@ export default {
           type: 'warning',
         })
       } else {
-        console.log('toggleWish:', toggleWish)
         if (toggleWish.value) {
           try {
             const wishlist = await axios.get(
@@ -820,8 +771,6 @@ export default {
       }
     }
 
-    // 链接API就把下面的打开的结束部分
-
     return {
       detailList,
       toDirector,
@@ -833,9 +782,6 @@ export default {
       toggleWish,
       deleteCom,
       banCom,
-      toDirector,
-
-      detailList,
       videoUrl,
       text,
       toTVDetail,
@@ -868,7 +814,6 @@ span {
 }
 .my-infobuttons {
   width: 60%;
-  // background-color: pink;
   bottom: 0;
 }
 .shareDiv {
@@ -883,7 +828,6 @@ span {
   font-size: 20px;
   font-weight: 600;
   border-radius: 5px;
-  // border: #d19439 1px solid;
   background-color: #d6850b;
 }
 .my-button-wishlist:hover {
@@ -900,7 +844,7 @@ hr {
   background-color: rgb(81, 80, 78);
   border: none;
 }
-// 导演样式
+// the css of director part
 .my-director-ul {
   display: flex;
   li {
@@ -951,7 +895,6 @@ hr {
   display: inline-block;
   height: 30px;
   width: 100%;
-  // background-color: pink;
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
@@ -959,8 +902,7 @@ hr {
 }
 /deep/ .el-scrollbar__thumb {
   height: 10px !important;
-  background-color: white; /* 设置轨道背景色 */
-  // margin-top: 10px;
+  background-color: white;
 }
 // cast part end
 
@@ -976,7 +918,6 @@ hr {
   width: 250px;
   height: auto;
   margin-right: 15px;
-  // text-align: center;
   border-radius: 4px;
   color: var(--el-color-danger);
 }
@@ -987,14 +928,13 @@ hr {
 .my-similar-div {
   height: 30px;
   width: 100%;
-  // background-color: pink;
 }
 .my-similar-title {
   width: 70%;
-  overflow: hidden; /* 隐藏容器溢出内容 */
-  display: -webkit-box; /* 将容器设置为块级弹性容器 */
-  -webkit-box-orient: vertical; /* 设置块级容器的方向为垂直方向 */
-  -webkit-line-clamp: 2; /* 显示两行文本 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 // similar part end
 // review part start
@@ -1058,12 +998,11 @@ hr {
   color: #edaa54;
 }
 
-// comment list 评论列表样式
+// comment list
 .my-comList {
   position: relative;
   display: flex;
   margin-bottom: 30px;
-  // background-color: pink;
 }
 .avator {
   width: 70px;
@@ -1088,7 +1027,6 @@ hr {
   top: 23px;
   color: rgb(188, 183, 183);
   font-size: 20px;
-  // background-color: purple;
 }
 .deletdiv {
   display: none;
@@ -1118,7 +1056,7 @@ hr {
   cursor: pointer;
 }
 
-// 删除列表的过渡动画
+// the ani of delete the list
 .v-enter,
 .v-leave-to {
   opacity: 0;
@@ -1130,7 +1068,6 @@ hr {
   transition: all 3s ease;
 }
 .v-move {
-  /*下面的 .v-move和.v-leave-active 配合使用，能够实现列表后续的元素渐渐飘上来的效果*/
   transition: all 2s ease;
 }
 .v-leave-active {

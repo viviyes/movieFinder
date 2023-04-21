@@ -65,12 +65,10 @@ export default {
     const getuserInfo = () => {
       let user = JSON.parse(localStorage.getItem('user'))
       state.user = user
-      console.log('这是currentuserinfo页面的user',user)
       state.username = user.user_name;
       state.phonenum = user.phone_num;
       state.email = user.email;
       state.register_time = user.register_time;
-      console.log('这是currentuserinfo页面的state',state);
     };
 
     onMounted(() => {
@@ -101,14 +99,12 @@ export default {
   float: left;
   margin-top: 55px;
   font-size: 15px;
-  /* font-family: "Raleway", "sans-serif"; */
   color: white;
 }
 .other-line {
   float: left;
   margin-top: 30px;
   font-size: 16px;
-  /* font-family: "Raleway", "sans-serif"; */
   color: white;
 }
 

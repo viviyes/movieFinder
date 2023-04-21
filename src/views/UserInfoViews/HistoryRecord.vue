@@ -13,7 +13,7 @@
             :key="index"
             class="my-items scrollbar-demo-item2 flex-col"
           >
-            <!-- 图片和口罩div -->
+            <!-- the div of img and mask -->
             <div class="maskimg">
               <div class="my-mask-father">
                 <div class="my-mask">
@@ -25,14 +25,17 @@
                 </div>
               </div>
 
-              <!-- class="my-img hover:opacity-75 transition ease-in-out" -->
               <img :src="history.movie.image" class="my-img" alt />
             </div>
 
-            <!-- 电影标题div -->
+            <!-- the div of movie title -->
             <div class="my-similar-div mt-5">
-              <span class="text-white text-4xl mx-3 float-left my-similar-title">{{history.movie.title}}</span>
-              <span class="text-3xl mx-3 mr-5 float-right text-yellow-400">{{history.movie.imDbRating}}</span>
+              <span
+                class="text-white text-4xl mx-3 float-left my-similar-title"
+              >{{history.movie.title}}</span>
+              <span
+                class="text-3xl mx-3 mr-5 float-right text-yellow-400"
+              >{{history.movie.imDbRating}}</span>
             </div>
           </li>
         </ul>
@@ -47,36 +50,27 @@ import axios from 'axios'
 import { useRouter } from 'vue-router'
 import { ElNotification } from 'element-plus'
 
-
 export default {
   name: 'PopularmovCom',
   setup() {
     let user = JSON.parse(localStorage.getItem('user'))
     const movieId = ref('')
 
-
     const historyList = ref([])
 
     onMounted(() => {
-      console.log('打印一下movieid',movieId.value);
-      // 这是连接展示history的api
       axios
         .get('/moapi/user_edit/show_history' + `?user_id=` + user.id)
         .then((result) => {
-          console.log('这是show history的result', result)
           result.data.movies.forEach((element) => {
             historyList.value.push(element)
           })
         })
-
-      console.log('这是history List的value', historyList.value)
     })
 
-
-    // 这是把电影移出历史记录的点击事件
+    // the function of remove movie from history
     const removeItem = (index, movie_id) => {
-      historyList.value.splice(index, 1) // 在 setup 函数内部操作响应式数据
-      console.log('打印当前电影的id',movie_id);
+      historyList.value.splice(index, 1)
       try {
         axios
           .get(
@@ -101,10 +95,8 @@ export default {
       }
     }
 
-
     const router = useRouter()
     function toDetail(id) {
-      console.log('loggggg', id)
       router.push({
         name: 'movdetail',
         params: { id: id },
@@ -121,11 +113,9 @@ export default {
 
 <style lang="less" scoped>
 .PopularmovCom {
-  // width: 95%;
   width: 95%;
   height: 95%;
   margin: auto;
-  // background-color: pink;
   padding-top: 15px;
 }
 .title {
@@ -141,16 +131,15 @@ img {
 }
 .my-similar-title {
   width: 70%;
-  overflow: hidden; /* 隐藏容器溢出内容 */
-  display: -webkit-box; /* 将容器设置为块级弹性容器 */
-  -webkit-box-orient: vertical; /* 设置块级容器的方向为垂直方向 */
-  -webkit-line-clamp: 2; /* 显示两行文本 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 
-// 小窗口内滚动条部分
+// small part scroll bar part
 .my-similarpart {
   height: 500px;
-  // background-color: blue;
 }
 .maskimg {
   position: relative;
@@ -204,9 +193,7 @@ img {
   width: 13px;
 }
 /deep/ .el-scrollbar__thumb {
-  // height: 100px !important;
   width: 500px !important;
-  background-color: white; /* 设置轨道背景色 */
-  // margin-top: 10px;
+  background-color: white;
 }
 </style>

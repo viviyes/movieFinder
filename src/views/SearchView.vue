@@ -29,24 +29,20 @@
     <div class="m-auto flex-auto grid grid-cols-1 sm:grid-cols-4 gap-4">
       <!-- The movie item part -->
       <div class="movie-item" v-for="(movie,index) in searchMovieList" :key="index">
-        <!-- <router-link to="`/movdetail?id=${movie.id}`" > -->
         <div class="text-white" @click="toDetail(movie.id)">
           <img :src="movie.image" class="hover:opacity-75 transition ease-in-out" alt />
           <span class="text-4xl mx-3 my-2.5 float-left my-movtitle">{{movie.title}}</span>
         </div>
-        <!-- </router-link> -->
       </div>
     </div>
   </div>
 </template>
 
 <script>
-import { ref, reactive, inject } from 'vue'
+import { ref } from 'vue'
 import axios from 'axios'
 import { useRouter } from 'vue-router'
-import { showLoading, hideLoading } from '../loading';
-
-
+import { showLoading, hideLoading } from '../loading'
 
 export default {
   name: 'SearchView',
@@ -59,7 +55,6 @@ export default {
     const searchNameList = ref([])
 
     function submitBtn() {
-      console.log(keyword.value)
       keywordCopy.value = keyword.value
       searchMovieList.value = []
       searchNameList.value = []
@@ -70,12 +65,10 @@ export default {
         )
         .then((result) => {
           hideLoading()
-          toggleResult.value = true;
-          console.log('search all result',result);
+          toggleResult.value = true
           let filterMovie = result.data.results.filter((item) => {
             return item.resultType != 'Name'
           })
-          console.log('这是过滤的电影类型', filterMovie)
           filterMovie.forEach((element) => {
             searchMovieList.value.push(element)
           })
@@ -83,22 +76,15 @@ export default {
           let filterName = result.data.results.filter((item) => {
             return item.resultType == 'Name'
           })
-          console.log('这是过滤的名字类型', filterName)
           filterName.forEach((element) => {
             searchNameList.value.push(element)
           })
-
-          console.log('这是searchNameList', searchNameList)
-
-          console.log('这是searchNameList[0]', searchNameList.value[0].id)
-
           axios
             .get(
               'https://imdb-api.com/en/API/Name/k_4zq1ilzi/' +
                 searchNameList.value[0].id
             )
             .then((result) => {
-              console.log('这是name请求的result', result)
               result.data.knownFor.forEach((element) => {
                 searchMovieList.value.push(element)
               })
@@ -106,10 +92,8 @@ export default {
         })
     }
 
-
     const router = useRouter()
     function toDetail(id) {
-      console.log('loggggg', id)
       router.push({
         name: 'movdetail',
         params: { id: id },
@@ -185,7 +169,7 @@ input[type='text']:focus::placeholder {
   border-radius: 10px;
   cursor: pointer;
   p {
-    user-select: none; /* 不可选中 */
+    user-select: none;
     font-family: 'Orbitron', 'sans-serif';
     font-weight: 600;
     color: #dd5239;
@@ -194,12 +178,12 @@ input[type='text']:focus::placeholder {
 }
 
 .searchBtn:hover p {
-  transform: scale(1.2); /* 鼠标悬浮时放大1.2倍 */
-  transition: transform 0.3s ease-in-out; /* 添加过渡效果 */
+  transform: scale(1.2);
+  transition: transform 0.3s ease-in-out;
 }
 
 .searchBtn:active {
-  transform: translateY(2px); /* 点击时向下平移1像素 */
+  transform: translateY(2px);
 }
 
 // result part start
@@ -220,9 +204,9 @@ img {
 }
 .my-movtitle {
   width: 100%;
-  overflow: hidden; /* 隐藏容器溢出内容 */
-  display: -webkit-box; /* 将容器设置为块级弹性容器 */
-  -webkit-box-orient: vertical; /* 设置块级容器的方向为垂直方向 */
-  -webkit-line-clamp: 2; /* 显示两行文本 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
 </style>

@@ -21,7 +21,7 @@
                   :key="index"
                   class="my-items scrollbar-demo-item2 flex-col"
                 >
-                  <!-- 图片和口罩div -->
+                  <!-- the div of img and mask -->
                   <div class="maskimg">
                     <div class="my-mask-father">
                       <div class="my-mask">
@@ -31,11 +31,10 @@
                       </div>
                     </div>
 
-                    <!-- class="my-img hover:opacity-75 transition ease-in-out" -->
                     <img :src="collection.image" class="my-img" alt />
                   </div>
 
-                  <!-- 电影标题div -->
+                  <!-- the div of movie title -->
                   <div class="my-similar-div mt-5">
                     <span
                       class="text-white text-4xl mx-3 float-left my-similar-title"
@@ -76,23 +75,20 @@ export default {
       })
     }
 
-
     onMounted(() => {
-      // 这是展示wish list的api
       const $router = useRouter()
       commentUserId.value = $router.currentRoute.value.params.id
-      console.log(commentUserId.value);
+      console.log(commentUserId.value)
       axios
-        .get('/moapi/user_edit/show_liked_list' + `?user_id=` + commentUserId.value)
+        .get(
+          '/moapi/user_edit/show_liked_list' + `?user_id=` + commentUserId.value
+        )
         .then((result) => {
-          console.log('这是展示wish list的result', result)
           result.data.movies.forEach((element) => {
             Collections.value.unshift(element)
           })
           avatar.value = result.data.image_url
           user_name.value = result.data.user_name
-
-          console.log('这是Collections list的value', Collections.value)
         })
     })
 
@@ -125,7 +121,6 @@ export default {
 }
 .user {
   width: 50%;
-  //   background-color: purple;
   text-align: center;
   margin: auto;
 }
@@ -146,7 +141,6 @@ export default {
   font-weight: bold;
   color: white;
   font-family: 'Orbitron', 'sans-serif';
-  // background-color: pink;
   margin: 10px auto;
 }
 
@@ -167,32 +161,23 @@ export default {
   color: #c6c6cd;
 }
 
-// img {
-//   height: 350px;
-//   width: 280px;
-// }
 .my-similar-title {
   width: 70%;
-  overflow: hidden; /* 隐藏容器溢出内容 */
-  display: -webkit-box; /* 将容器设置为块级弹性容器 */
-  -webkit-box-orient: vertical; /* 设置块级容器的方向为垂直方向 */
-  -webkit-line-clamp: 2; /* 显示两行文本 */
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
 }
-
-// 小窗口内滚动条部分
 .my-similarpart {
   height: 600px;
-//   background-color: blue;
 }
 .my-ul {
-    margin: auto;
-    // background-color: purple;
-    padding-left: 7px;
-    padding-right: 7px;
-    padding-top: 10px;
-    width: 1100px;
+  margin: auto;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 10px;
+  width: 1100px;
 }
-
 .maskimg {
   position: relative;
   width: 100%;
@@ -235,12 +220,9 @@ export default {
   width: 13px;
 }
 /deep/ .el-scrollbar__thumb {
-  // height: 100px !important;
   width: 500px !important;
-  background-color: white; /* 设置轨道背景色 */
-  // margin-top: 10px;
+  background-color: white;
 }
-
 .seeDetail:hover {
   color: #d9a24e;
 }

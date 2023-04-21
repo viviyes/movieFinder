@@ -183,10 +183,6 @@ export default {
         message: 'You have log off the account.',
         type: 'info',
       })
-      // router.push({
-      //   path: '/logindefault',
-      // })
-      // window.location.reload(true);
       router.replace({ path: '/logindefault' }).catch(() => {})
     }
 
@@ -250,7 +246,6 @@ export default {
     width: 80%;
     height: 50px;
     line-height: 50px;
-    // background-color: pink;
     margin-top: 30px;
     border-bottom-color: #515151;
     border-bottom-style: solid;

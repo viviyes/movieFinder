@@ -1,7 +1,6 @@
 import { createStore } from "vuex";
 const store = createStore({
     state: {
-        // 用户信息对象 
         profile: {
             isLogin: false,
             token: ''
@@ -25,7 +24,7 @@ if (localStorage.getItem('vuex-state')) {
     store.replaceState(JSON.parse(localStorage.getItem('vuex-state')));
   }
   
-  // 在 mutation 执行后保存 state 到 localStorage
+  // save state to localStorage after mutation
   store.subscribe((mutation, state) => {
     localStorage.setItem('vuex-state', JSON.stringify(state));
   });

@@ -1,28 +1,26 @@
 import { createRouter, createWebHashHistory } from 'vue-router'
-// import HomeView from '../views/HomeView.vue'
 
 const routes = [
-  // 跳转到home首页
+  //go to home page
   {
     path: '/',
     name: 'home',
-    // component: HomeView
     component: () => import('../views/HomeView.vue')
   },
-  // 跳转到搜索页
+  //go to search page
   {
     path: '/search',
     name: 'search',
     component: () => import('../views/SearchView.vue')
   },
-  // 跳转到推荐页
+  //go to recomend page
   {
     path: '/recomend',
     name: 'recomend',
     component: () => import('../views/MoRecView.vue'),
     children: [
       {
-        // 子路由
+        // child router
         path: '/top250movies',
         name: 'top250movies',
         component: () => import('../components/MovRecom/Top250Movies.vue')
@@ -44,7 +42,7 @@ const routes = [
       },
     ]
   },
-  // 跳转到注册页
+  // go to register page
   {
     path: '/logindefault',
     name: 'logindefault',
@@ -69,31 +67,31 @@ const routes = [
       },
     ]
   },
-  // 跳转到movieDetail页 电影详情
+  // go to movieDetail page
   {
     path: '/movdetail/:id',
     name: 'movdetail',
     component: () => import('../views/MovdetailView.vue')
   },
-  // 跳转到TVDetail页电视剧详情
+  // go to TVDetail page
   {
     path: '/TVdetail/:id',
     name: 'tvdetail',
     component: () => import('../views/TVDetailView.vue')
   },
   {
-    // 跳转到导演页面
+    // go to director page
     path: '/director/:id',
     name: 'director',
     component: () => import('../views/DirectorView.vue')
   },
   {
-    // 跳转到其他人的wishlist页面
+    // go to others wishlist page
     path: '/otherWishList/:id',
     name: 'otherWishList',
     component: () => import('../views/OtherWIshList.vue')
   },
-  // 跳转到userinfo页
+  // go to userinfo page
   {
     path: '/userinfo',
     name: 'userinfo',
@@ -132,7 +130,7 @@ const routes = [
 const router = createRouter({
   history: createWebHashHistory(),
   routes,
-  scrollBehavior(to, from, savedPosition) {
+  scrollBehavior(savedPosition) {
     if (savedPosition) {
       return savedPosition;
     } else {

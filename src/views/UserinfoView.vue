@@ -1,10 +1,7 @@
 <template>
   <div class="background">
-    <!-- 上方背景图部分 -->
+    <!-- background img -->
     <div class="image-mars">
-      <!-- :on-success="handleAvatarSuccess"
-      :before-upload="beforeAvatarUpload"-->
-      <!-- <img class="image-detail" src="../static/UserSideBar/MarsBackground2.png" /> -->
       <div class="user">
         <el-upload class="user-image" action :http-request="upload" :show-file-list="false">
           <img v-if="imageUrl" :src="imageUrl" class="avatar" />
@@ -40,21 +37,6 @@ export default {
     }
   },
   methods: {
-    // handleAvatarSuccess(res, file) {
-    //   this.imageUrl = URL.createObjectURL(file.raw)
-    // },
-    // beforeAvatarUpload(file) {
-    //   const isJPG = file.type === 'image/jpeg'
-    //   const isLt2M = file.size / 1024 / 1024 < 2
-
-    //   if (!isJPG) {
-    //     this.$message.error('File format can only be the jpg')
-    //   }
-    //   if (!isLt2M) {
-    //     this.$message.error('File can not bigger than 2MB')
-    //   }
-    //   return isJPG && isLt2M
-    // },
     getuserInfo() {
       let user = JSON.parse(localStorage.getItem('user'))
       this.user = user
@@ -79,7 +61,7 @@ export default {
             axios
               .put(
                 `/moapi/user_edit/edit_image`,
-                null, //要传的参数
+                null,
                 {
                   headers: {
                     user_id: this.user.id,
@@ -104,7 +86,6 @@ export default {
 @import url('https://fonts.googleapis.com/css2?family=Raleway');
 
 .background {
-  // position: relative;
   width: 85%;
   margin: 3% auto;
 }
@@ -119,7 +100,6 @@ export default {
 }
 .user {
   width: 50%;
-  // background-color: purple;
   text-align: center;
   margin: auto;
 }
@@ -127,7 +107,6 @@ export default {
   width: 150px;
   height: 150px;
   margin: 3% auto;
-  // border: 1px dashed #d9d9d9;
   border-radius: 6px;
   cursor: pointer;
   position: relative;
@@ -144,13 +123,11 @@ export default {
   font-weight: bold;
   color: white;
   font-family: 'Orbitron', 'sans-serif';
-  // background-color: pink;
   margin: 10px auto;
 }
 
 .user-image:hover {
   border: 1px dashed #d9d9d9;
-  // border-color: #409eff;
 }
 
 .avatar-uploader-icon {
@@ -168,7 +145,6 @@ export default {
 }
 
 .child {
-  // margin-top: -1080px;
   margin-left: 2%;
   width: 70%;
   height: 600px;

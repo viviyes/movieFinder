@@ -6,9 +6,9 @@ let loading;
 const startLoading = () => {
   loading = ElLoading.service({
     lock: true,
-    text: 'loading...',//可以自定义文字
-    spinner:'el-icon-loading',//自定义加载图标类名
-    background: 'rgba(0, 0, 0, 0.7)'//遮罩层背景色
+    text: 'loading...',
+    spinner:'el-icon-loading',
+    background: 'rgba(0, 0, 0, 0.7)'
   });
 };
 
