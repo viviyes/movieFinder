@@ -1,10 +1,9 @@
-hello
-1. first clone code from github to your vscode
-2. change branch to your branch
-3. remember to set up environment (npm install)
-4. commit your code to your branch
 
+1.  Go to the /front-end/ from 9900H14AMARS : cd front-end
+2.  Install all required backages: npm install
+3.  Run: npm run serve
 
-注意点：
-1. 在main.js中要引入初始化css
-1. 页面宽度为1080px。
+4. visit
+  - Local:   http://localhost:8080/
+  or
+  - Network: http://172.20.10.7:8080/

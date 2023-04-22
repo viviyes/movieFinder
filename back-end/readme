@@ -1,0 +1,5 @@
+
+1.  Go to the /back-end/ from 9900H14AMARS: cd back-end
+2.  Install all required backages: pip3 install -r requirements.txt
+3.  Run: python3 app.py
+4.  After start backend service successfully, you can run front part.
