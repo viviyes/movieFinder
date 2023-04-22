@@ -1,0 +1,16 @@
+For back end:
+1.  Go to the /back-end/ from 9900H14AMARS: cd back-end
+2.  Install all required backages: pip3 install -r requirements.txt
+3.  Run: python3 app.py
+4.  After start backend service successfully, you can run front part.
+
+
+For front end:
+1.  Go to the /front-end/ from 9900H14AMARS : cd front-end
+2.  Install all required backages: npm install
+3.  Run: npm run serve
+
+4. visit
+  - Local:   http://localhost:8080/
+  or
+  - Network: http://172.20.10.7:8080/
